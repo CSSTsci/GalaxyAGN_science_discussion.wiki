@@ -11,7 +11,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 * ### Topic Review
 
-* It is organized in Series. Roughly one series per semester, 5 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address before Dec 16, 2020**):
+* It is organized in Series. Roughly one series per semester, 6 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address before Dec 16, 2020**):
 
 > 1. Morphology, structure and kinematics ([Dingyi Zhao](mailto:1901110228@pku.edu.cn)): e.g., [XXX](mailto:XX@pku.edu.cn)
 > 2. Quasar survey ([Yuming Fu](mailto:fuym@pku.edu.cn)): 
