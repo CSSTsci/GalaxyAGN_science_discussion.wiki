@@ -2,30 +2,30 @@
 
 ## Time of the discussion
 
-It happens every week from 1:30-3:00 pm every Tuesday since Dec 28, 2020 on webex.
-Webex link: 
+It happens every week from X:X0-X:00 pm every XXXday (to be determined) since the week of Dec 28, 2020 on webex.
+Webex link: XXX
 
 ## Form of the discussion
 
-Every discussion has two sections: one for a topic review and the other for a project introduction with ~25 min talk + 10 min discussion each. **Every student and postdoc should give at least one topic review or project introduction.**
+Every discussion has two sections: one for a topic review and the other for a project introduction with ~25 min talk + 10 min discussion each. **We encourage every student and postdoc give at least one topic review or project introduction during one series.**
 
 * ### Topic Review
 
 * It is organized in Series. Roughly one series per semester, 5 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address before Dec 16, 2020**):
 
-> 1. Morphology, structure and kinematics ([Zhiwei Pan](mailto:1901110222@pku.edu.cn)): e.g., [XXX](mailto:XX@pku.edu.cn)
+> 1. Morphology, structure and kinematics ([Dingyi Zhao](mailto:1901110228@pku.edu.cn)): e.g., [XXX](mailto:XX@pku.edu.cn)
 > 2. Quasar survey ([Yuming Fu](mailto:fuym@pku.edu.cn)): 
-> 3. Measure the masses of AGN host galaxies: methods and uncertainties ([Dong Yang](mailto:yd_astro@pku.edu.cn)):
-> 4. Feedback of baryons and black holes ([Dingyi Zhao](mailto:1901110228@pku.edu.cn)):
-> 5. Environmental effects ([Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)):
-> 6. Photo-z ([Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):
+> 3. Measure the masses of AGN host galaxies: methods and uncertainties ([Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)):
+> 4. Feedback of baryons and black holes ([Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):
+> 5. Environmental effects ([Dong Yang](mailto:yd_astro@pku.edu.cn)):
+> 6. Photo-z ([Zhiwei Pan](mailto:1901110222@pku.edu.cn)):
 
 * Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 weeks in advance to the LOC (the name right after the topic). 
 
 
 * ### Project Introduction
 
-> * The students and postdocs sign up at the beginning of each series for a slot via [this link](xxx) **before Dec 16, 2020**.
+> * The students and postdocs sign up at the beginning of each series for a slot via [this link](https://doodle.com/poll/xu6gtngiwh5sdsbc?utm_source=poll&utm_medium=link) **before Dec 16, 2020**.
 
 > * The presenter can either use it as an opportunity to start a new project (开题报告), or give a comprehensive introduction of his/her on-going project. In either case, the content of the talk need to present a self-consistent and complete picture of the project, including the elements of "what, why, how". In other words, the presenter need to view it as a formal conference presentation, instead of the "casual talks" given in traditional group meetings which might be full of technical details that are uninteresting to most people. The goal is for you to practice telling an interesting and convincing story of one's project.
 
