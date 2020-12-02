@@ -20,7 +20,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 > 5. Environmental effects ([Dong Yang](mailto:yd_astro@pku.edu.cn)):
 > 6. Photo-z ([Zhiwei Pan](mailto:1901110222@pku.edu.cn)):
 
-* Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 weeks in advance to the LOC (the name right after the topic). 
+* Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
 
 
 * ### Project Introduction
