@@ -11,14 +11,14 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 * ### Topic Review
 
-* It is organized in Series. Roughly one series per semester, 5 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name before Dec 16, 2020**):
+* It is organized in Series. Roughly one series per semester, 5 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address before Dec 16, 2020**):
 
-> 1. Morphology, structure and kinematics (Zhiwei): e.g., [XXX](mailto:)
-> 2. Quasar survey (Yuming): 
-> 3. Measure the masses of AGN host galaxies: methods and uncertainties (Dong):
-> 4. Feedback of baryons and black holes (Dingyi):
-> 5. Environmental effects (Yuanqi):
-> 6. Photo-z (Luwenjia):
+> 1. Morphology, structure and kinematics ([Zhiwei Pan](mailto:1901110222@pku.edu.cn)): e.g., [XXX](mailto:XX@pku.edu.cn)
+> 2. Quasar survey ([Yuming Fu](mailto:fuym@pku.edu.cn)): 
+> 3. Measure the masses of AGN host galaxies: methods and uncertainties ([Dong Yang](mailto:yd_astro@pku.edu.cn)):
+> 4. Feedback of baryons and black holes ([Dingyi Zhao](mailto:1901110228@pku.edu.cn)):
+> 5. Environmental effects ([Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)):
+> 6. Photo-z ([Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):
 
 * Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 weeks in advance to the LOC (the name right after the topic). 
 
@@ -32,4 +32,4 @@ Every discussion has two sections: one for a topic review and the other for a pr
 SOC members: Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA) and Xuebing Wu (PKU, KIAA).
 
 LOC members: 
-Changhao Chen (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), Dingyi Zhao (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA) and Wenjia Zhoulu (NJU).
+[Changhao Chen](mailto:cch0720@mail.ustc.edu.cn) (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), [Dingyi Zhao](mailto:1901110228@pku.edu.cn) (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA) and [Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn) (NJU).
