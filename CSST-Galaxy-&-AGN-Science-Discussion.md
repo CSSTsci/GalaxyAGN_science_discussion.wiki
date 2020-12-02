@@ -11,7 +11,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 * ### Topic Review
 
-* It is organized in Series. Roughly one series per semester, 6 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Dec 16, 2020**):
+* It is organized in Series. Roughly one series per semester, 6 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Dec 15, 2020**):
 
 > 1. Morphology, structure and kinematics ([Dingyi Zhao](mailto:1901110228@pku.edu.cn)): e.g., [Edwin Powell Hubble](mailto:XX@pku.edu.cn)
 > 2. Quasar survey ([Yuming Fu](mailto:fuym@pku.edu.cn)): 
@@ -25,7 +25,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 * ### Project Introduction
 
-> * The students and postdocs sign up at the beginning of each series for a slot via [this link](https://doodle.com/poll/xu6gtngiwh5sdsbc?utm_source=poll&utm_medium=link) **before Dec 16, 2020**.
+> * The students and postdocs sign up at the beginning of each series for a slot via [this link](https://doodle.com/poll/xu6gtngiwh5sdsbc?utm_source=poll&utm_medium=link) **before Dec 15, 2020**.
 
 > * The presenter can either use it as an opportunity to start a new project (开题报告), or give a comprehensive introduction of his/her on-going project. In either case, the content of the talk need to present a self-consistent and complete picture of the project, including the elements of "what, why, how". In other words, the presenter need to view it as a formal conference presentation, instead of the "casual talks" given in traditional group meetings which might be full of technical details that are uninteresting to most people. The goal is for you to practice telling an interesting and convincing story of one's project.
 
