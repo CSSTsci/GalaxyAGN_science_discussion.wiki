@@ -15,7 +15,7 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>>>* Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI
 >>>>* Multi-color photoemtry system
->>>>>* Filter information
+>>>>>* Band information
     <table>
         <tr>
             <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>limiting magnitude</th> <th>LM of deep field</th>
@@ -41,7 +41,29 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
             <th>y</th> <th></th> <th></th> <th>24.4</th> <th>25.7</th>
         </tr>
     </table>
->>>>>* Filter information
+>>>>>* [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)
+>>>>* Slitless spectroscopy system
+>>>>>* Band information
+    <table>
+        <tr>
+            <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>resolution R</th> <th>LM(mean/accumulated)</th> 
+            <th>LM of deep field (mean/accumulated)</th>
+        </tr>
+        <tr>
+            <th>GU</th> <th>255-410</th> <th>0.5</th> <th>287</th> <th>20.5/23.1</th> <th>21.8/24.1</th> 
+        </tr>
+        <tr>
+            <th>GV</th> <th>400-640</th> <th>0.55</th> <th>232</th> <th>21.0/23.4</th> <th>22.2/24.6</th> 
+        </tr>
+        <tr>
+            <th>GI</th> <th>620-1000</th> <th>0.55</th> <th>207</th> <th>21.0/23.5(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 20.3/-(900-970)</th> 
+           <th>22.1/24.6(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;21.4/-(900-970)</th>
+        </tr>
+    </table>
+      mean:各个波长分辨单元平均
+      accumulated:波段区间累积星等
+>>> 2.Multi-channel imaging system (多通道成像仪) 
+
 
 # System Design
 
