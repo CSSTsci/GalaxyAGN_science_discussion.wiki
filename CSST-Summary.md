@@ -14,6 +14,7 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>> 1.Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块) 
 >>>>* Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI
+
 >>>>* Multi-color photoemtry system
 >>>>>* Band information
     <table>
@@ -61,7 +62,8 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
         </tr>
     </table>
       mean:各个波长分辨单元平均
-      accumulated:波段区间累积星等
+      accumulated:波段区间累积星等   
+
 >>> 2.Multi-channel imaging system (多通道成像仪) 
 
 
