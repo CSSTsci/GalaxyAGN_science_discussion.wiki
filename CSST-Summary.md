@@ -9,7 +9,7 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>> 3.field of view (市场面积):<1.7 deg^2   
 
 >* ## Backend Modules
->>* [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/modules.png)
+>>* [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
 
 
 
