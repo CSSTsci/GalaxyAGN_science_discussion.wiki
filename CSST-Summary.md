@@ -66,7 +66,11 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>> 2. Multi-channel imaging system (多通道成像仪) 
 
 >>> 3. Integral Field Spectrograph (积分视场光谱仪) 
-
+>>>>* Field of view (市场面积): 6 arcsec * 6 arcsec   
+>>>>* Spatial resolution: 0.2 arcsec  
+>>>>* Wavelength coverage: 0.35-1.0um  
+>>>>* Spectroscopy resolution: R=1000 (0.35um)  
+>>>>* Efficiency: 40%
 
 # System Design
 
