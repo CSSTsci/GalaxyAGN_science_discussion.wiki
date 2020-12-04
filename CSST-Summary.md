@@ -4,14 +4,14 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >* ## Major Optics System 
 >>* [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
 >>* Technical Indexs:   
-1.Clear aperture of major mirror (主镜通光口径): 2,000 mm   
-2.Focal length (焦距):28,000 mm   
-3.Field of view (市场面积):<1.7 deg^2   
+1. Clear aperture of major mirror (主镜通光口径): 2,000 mm   
+2. Focal length (焦距):28,000 mm   
+3. Field of view (市场面积):<1.7 deg^2   
 
 >* ## Backend Modules
 >>* [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
 >>* Modules Introduction:
->>> 1.Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块) 
+>>> 1. Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块) 
 >>>>* Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI
 
@@ -57,14 +57,15 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
             <th>GV</th> <th>400-640</th> <th>0.55</th> <th>232</th> <th>21.0/23.4</th> <th>22.2/24.6</th> 
         </tr>
         <tr>
-            <th>GI</th> <th>620-1000</th> <th>0.55</th> <th>207</th> <th>21.0/23.5(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 20.3/-(900-970)</th> 
-           <th>22.1/24.6(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;21.4/-(900-970)</th>
+            <th>GI</th> <th>620-1000</th> <th>0.55</th> <th>207</th> <th>21.0/23.5(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 20.3/-(900-970)</th>   <th>22.1/24.6(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;21.4/-(900-970)</th>
         </tr>
     </table>
       mean:各个波长分辨单元平均
       accumulated:波段区间累积星等   
 
->>> 2.Multi-channel imaging system (多通道成像仪) 
+>>> 2. Multi-channel imaging system (多通道成像仪) 
+
+>>> 3. Integral Field Spectrograph (积分视场光谱仪) 
 
 
 # System Design
