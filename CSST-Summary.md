@@ -1,1 +1,1 @@
-## This is a brief summary of CSST, which will introduce the major parameters, CSST instruments, major topics, and so. Welcome everyone to edit this page!
+## This is a brief summary of CSST, which will introduce the major parameters, CSST instruments, major topics, and so on. Welcome everyone to edit this page!
