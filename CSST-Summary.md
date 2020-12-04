@@ -3,15 +3,19 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 # Overview
 >* ## Major Optics System 
 >>* [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
->>* Technical Indexs:
->>> 1.Clear aperture of major mirror (主镜通光口径): 2,000 mm   
->>> 2.Focal length (焦距):28,000 mm   
->>> 3.Field of view (市场面积):<1.7 deg^2   
+>>* Technical Indexs:   
+1.Clear aperture of major mirror (主镜通光口径): 2,000 mm   
+2.Focal length (焦距):28,000 mm   
+3.Field of view (市场面积):<1.7 deg^2   
 
 >* ## Backend Modules
 >>* [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
 >>* Modules Introduction:
->>> 1.Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)  
+>>> 1.Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块) 
+>>>>* Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI
+>>>>* Multi-color photoemtry system
+>>>>>* Filter information
     <table>
         <tr>
             <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>limiting magnitude</th> <th>LM of deep field</th>
@@ -37,7 +41,7 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
             <th>y</th> <th></th> <th></th> <th>24.4</th> <th>25.7</th>
         </tr>
     </table>
-
+>>>>>* Filter information
 
 # System Design
 
