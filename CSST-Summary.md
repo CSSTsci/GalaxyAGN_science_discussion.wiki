@@ -11,14 +11,64 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >* ## Backend Modules
 >>* [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
 >>* Modules Introduction:
->>> 1.Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)
-波段名称	波长范围	像质（80%能量集中度半径）	模块效率1
-NUV	0.255~0.32m	≤0.135″	≥0.26
-u	0.32~0.40m	≤0.135″	≥0.32
-g	0.40~0.55m	≤0.135″	≥0.58
-r	0.55~0.69m	≤0.135″	≥0.63
-i	0.69~0.83m	≤0.145″	≥0.62
-z	0.83~1.0m	≤0.165″	≥0.25
+>>> 1.Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)  
+    <table>
+        <tr>
+            <th>band</th>
+            <th>wavelength range (nm)</th>
+            <th>efficiency (>)</th>
+            <th>limiting magnitude</th>
+            <th>LM of deep field</th>
+        </tr>
+         <tr>
+            <th>NUV</th>
+            <th>255-320</th>
+            <th>0.26</th>
+            <th>25.4</th>
+            <th>26.7</th>
+        </tr>
+        <tr>
+            <th>u</th>
+            <th>320-400</th>
+            <th>0.32</th>
+            <th>25.4</th>
+            <th>26.7</th>
+        </tr>
+        <tr>
+            <th>g</th>
+            <th>400-550</th>
+            <th>0.58</th>
+            <th>26.3</th>
+            <th>27.5</th>
+        </tr>
+        <tr>
+            <th>r</th>
+            <th>550-690</th>
+            <th>0.63</th>
+            <th>26.0</th>
+            <th>27.2</th>        </tr>
+        <tr>
+            <th>i</th>
+            <th>690-830</th>
+            <th>0.62</th>
+            <th>25.9</th>
+            <th>27.0</th>
+        </tr>
+        <tr>
+            <th>z</th>
+            <th>830-1000</th>
+            <th>0.25</th>
+            <th>25.2</th>
+            <th>26.4</th>
+        </tr>
+        <tr>
+            <th>y</th>
+            <th></th>
+            <th></th>
+            <th>24.4</th>
+            <th>25.7</th>
+        </tr>
+    </table>
 
 
 # System Design
