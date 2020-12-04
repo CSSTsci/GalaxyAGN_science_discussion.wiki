@@ -80,6 +80,11 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 
 
 # Observational Ability
+>* ## Multi-color photometry and slitless spectroscopy survey module 
+>>* ### Survey tasks overview  
+>>>* #### Early scientific observation (早期科学观测)：2 months for important proposals.
+
+
 
 # Scientific Targets
 
