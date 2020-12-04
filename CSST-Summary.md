@@ -14,59 +14,27 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>> 1.Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)  
     <table>
         <tr>
-            <th>band</th>
-            <th>wavelength range (nm)</th>
-            <th>efficiency (>)</th>
-            <th>limiting magnitude</th>
-            <th>LM of deep field</th>
-        </tr>
-         <tr>
-            <th>NUV</th>
-            <th>255-320</th>
-            <th>0.26</th>
-            <th>25.4</th>
-            <th>26.7</th>
+            <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>limiting magnitude</th> <th>LM of deep field</th>
         </tr>
         <tr>
-            <th>u</th>
-            <th>320-400</th>
-            <th>0.32</th>
-            <th>25.4</th>
-            <th>26.7</th>
+            <th>NUV</th> <th>255-320</th> <th>0.26</th> <th>25.4</th> <th>26.7</th>
         </tr>
         <tr>
-            <th>g</th>
-            <th>400-550</th>
-            <th>0.58</th>
-            <th>26.3</th>
-            <th>27.5</th>
+            <th>u</th> <th>320-400</th> <th>0.32</th> <th>25.4</th> <th>26.7</th>
         </tr>
         <tr>
-            <th>r</th>
-            <th>550-690</th>
-            <th>0.63</th>
-            <th>26.0</th>
-            <th>27.2</th>        </tr>
-        <tr>
-            <th>i</th>
-            <th>690-830</th>
-            <th>0.62</th>
-            <th>25.9</th>
-            <th>27.0</th>
+            <th>g</th> <th>400-550</th> <th>0.58</th> <th>26.3</th> <th>27.5</th>
         </tr>
         <tr>
-            <th>z</th>
-            <th>830-1000</th>
-            <th>0.25</th>
-            <th>25.2</th>
-            <th>26.4</th>
+            <th>r</th> <th>550-690</th> <th>0.63</th> <th>26.0</th> <th>27.2</th>        </tr>
+        <tr>
+            <th>i</th> <th>690-830</th> <th>0.62</th> <th>25.9</th> <th>27.0</th>
         </tr>
         <tr>
-            <th>y</th>
-            <th></th>
-            <th></th>
-            <th>24.4</th>
-            <th>25.7</th>
+            <th>z</th> <th>830-1000</th> <th>0.25</th> <th>25.2</th> <th>26.4</th>
+        </tr>
+        <tr>
+            <th>y</th> <th></th> <th></th> <th>24.4</th> <th>25.7</th>
         </tr>
     </table>
 
