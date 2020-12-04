@@ -11,7 +11,7 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >* ## Backend Modules
 >>* ### [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
 >>* ### Modules Introduction:
->>> 1. Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块) 
+>>> 1. #### Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块) 
 >>>>* Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI
 
@@ -63,14 +63,20 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
       mean:各个波长分辨单元平均
       accumulated:波段区间累积星等   
 
->>> 2. Multi-channel imaging system (多通道成像仪) 
+>>> 2. #### Multi-channel imaging system (多通道成像仪) 
 
->>> 3. Integral Field Spectrograph (积分视场光谱仪) 
+>>> 3. #### Integral Field Spectrograph (积分视场光谱仪) 
 >>>>* Field of view (市场面积): 6 arcsec * 6 arcsec   
 >>>>* Spatial resolution: 0.2 arcsec  
 >>>>* Wavelength coverage: 0.35-1.0um  
 >>>>* Spectroscopy resolution: R=1000 (0.35um)  
 >>>>* Efficiency: 40%
+
+>>> 4. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
+
+>>> 5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
+
+
 
 # System Design
 
