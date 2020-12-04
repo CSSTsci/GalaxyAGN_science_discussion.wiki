@@ -82,8 +82,25 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 # Observational Ability
 >* ## Multi-color photometry and slitless spectroscopy survey module 
 >>* ### Survey tasks overview  
->>>* #### Early scientific observation (早期科学观测)：2 months for important proposals.
-
+>>>* #### Early scientific observation (早期科学观测)：
+>>>>*2 months for important proposals after successful orbit injection.
+>>>* #### Deep multi-color imaging observation (深度多色成像观测)：
+>>>>* 15000 deg^2, focus on |b|>20 & |&beta;|>20
+>>>>* more than 2 scans for each region
+>>>>* exposure time: 150s
+>>>* #### Ultra deep multi-color imaging observation (极深度多色成像观测)：
+>>>>* 400 deg^2
+>>>>* 1 mag deeper
+>>>>* more than 8 scans for each region
+>>>>* exposure time: 250s
+>>>* #### Slitless spectroscopy (无缝光谱观测)：
+>>>>* roughly same with deep multi-color imaging observation
+>>>* #### Deep Slitless spectroscopy (无缝光谱观测)：
+>>>>* roughly same with ultra deep multi-color imaging observation
+>>>* #### Follow-up (后续成像和光谱观测)：
+>>>>* 2500 deg^2, focus on 15<|b|<20
+>>>>* more than 2 scans for each region
+>>>>* exposure time: 150s
 
 
 # Scientific Targets
