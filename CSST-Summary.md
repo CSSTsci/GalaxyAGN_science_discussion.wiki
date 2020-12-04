@@ -2,7 +2,7 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 
 # Overview
 > ## Major Optics System 
-
+![Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
 # System Design
 
 # Observational Ability
