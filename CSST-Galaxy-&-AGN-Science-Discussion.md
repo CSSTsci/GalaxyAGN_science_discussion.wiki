@@ -34,7 +34,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 > * We may have a free discussion about CSST and the major science topics every month.
 
-> * 
+> * [CSST Summary](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 
 
