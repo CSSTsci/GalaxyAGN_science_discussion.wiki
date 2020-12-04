@@ -8,7 +8,8 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>> 2.focal length (焦距):28,000 mm   
 >>> 3.field of view (市场面积):<1.7 deg^2   
 
->* ## Major Optics System 
+>* ## Backend Modules
+[Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
 
 
 
