@@ -102,6 +102,8 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>>>* more than 2 scans for each region
 >>>>* exposure time: 150s
 
+>>* ## Simulation survey
+>>>* [Sky coverage](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/region.png)
 
 # Scientific Targets
 
