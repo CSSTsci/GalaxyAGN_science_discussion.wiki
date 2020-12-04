@@ -1,6 +1,8 @@
 This is a brief summary of CSST based on CSST White Paper v0.3, which will introduce CSST major parameters, instruments, major topics, and so on. Welcome everyone to edit this page!
 
 # Overview
+
+# System Design
 >* ## Major Optics System 
 >>* ### [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
 >>* ### Technical Indexs:   
@@ -76,9 +78,6 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 
 >>> 5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
 
-
-
-# System Design
 
 # Observational Ability
 
