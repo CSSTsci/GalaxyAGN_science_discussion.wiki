@@ -112,7 +112,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 >>* Focus on objects rather than regions: 10h----20 objects; 2h----800 objects
 >>* [Surface luminosity v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/obstime.png) 
 >>* Simulation spectrum
->>>* [Eliptical galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/eliptical.png) 
+>>>* [Elliptical galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/elliptical.png) 
 
 
 # Scientific Targets
