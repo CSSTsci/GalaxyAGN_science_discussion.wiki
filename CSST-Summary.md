@@ -93,8 +93,6 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>>>* exposure time: 250s
 >>>* #### Slitless spectroscopy (无缝光谱观测)：
 >>>>* roughly same with deep multi-color imaging observation
->>>* #### Deep Slitless spectroscopy (无缝光谱观测)：
->>>>* roughly same with ultra deep multi-color imaging observation
 >>>* #### Follow-up (后续成像和光谱观测)：
 >>>>* 2500 deg^2, focus on 15<|b|<20
 >>>>* more than 2 scans for each region
