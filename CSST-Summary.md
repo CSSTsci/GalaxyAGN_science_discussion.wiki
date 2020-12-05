@@ -102,9 +102,16 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>>>* more than 2 scans for each region
 >>>>* exposure time: 150s
 
->>* ## Simulation survey
->>>* [Sky coverage](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/region.png)   
+>>* ### Simulation survey
+>>>* ![Sky coverage](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/region.png)   
 blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field 
+>>>* [Coverage v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/time.png) 
+
+>* ## Multi-channel imaging system 
+>* ## Integral Field Spectrograph 
+>>* Focus on objects rather than regions.
+>>* [Surface luminosity v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/obstime.png) 
+
 
 # Scientific Targets
 
