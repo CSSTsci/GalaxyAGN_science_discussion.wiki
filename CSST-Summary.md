@@ -103,8 +103,8 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>>>* exposure time: 150s
 
 >>* ## Simulation survey
->>>* [Sky coverage](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/region.png)
-blue: 16,800 deg^2 deep field    &emph;red: 400 deg^2 ultra deep field 
+>>>* [Sky coverage](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/region.png)   
+blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field 
 
 # Scientific Targets
 
