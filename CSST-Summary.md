@@ -1,7 +1,5 @@
 This is a brief summary of CSST based on CSST White Paper v0.3, which will introduce CSST major parameters, instruments, major topics, and so on. Welcome everyone to edit this page!
 
-# Overview
-
 # System Design
 >* ## Major Optics System 
 >>* ### [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
@@ -142,3 +140,43 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 
 
 # Scientific research contents
+> ## 1. Cosmology
+>> ### 1.1 Dark Energy
+>>>* #### BAO & RSD: 50,000,000 slitless spectrums of z<1.5 galaxies
+>>>* #### Weak lensing
+>>>* #### Strong lensing:  FRB,SNs,Kilo Nova
+
+>> ### 1.2 Dark Matter
+>>>* #### Particle properties: Cold or warm? Axion? Self-interaction? Galaxy cluster.
+>>>* #### Constrain of cosmology parameters
+
+>> ### 1.3 Neutrino
+>>>* #### Mass 
+
+>> ### 1.4 Gravity
+>>>* #### Modified gravity
+
+>> ### 1.5 Primordial pertubation
+>>>* #### Power spectrum
+
+> ## 2. Galaxies and AGN
+> TBD?
+
+> ## 3. Local Cosmology
+>> ### 3.1 The Frontier, Dark Matter Distribution, and Formation history of Milky Way
+>>>* #### Stellar basic information: Effective temperature, metallicity, log g......
+
+>> ### 3.2 The Multiple Populations and Dynamic Evolution of Stellar Clusters.  
+
+>> ### 3.3 Structure and Dark Matter Distribution of Local Galaxies 
+>>>* #### Finding satellites, dwarf galaxies of local galaxies (e.g. M31)
+>>>* #### Matter distribution of satellites
+>>>* #### Formation history of satellites
+>>>* #### Proper motion catelogue of local objects
+>>>* #### Age-metallicity relation
+
+>> ### 3.4 Extinction Law of Milky Way and Local Galaxies
+
+> ## 4. Others
+>> ### 4.1 Solar System
+>> ### 4.2 Transient Sources and Variable Sources
