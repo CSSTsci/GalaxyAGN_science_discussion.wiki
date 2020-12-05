@@ -108,6 +108,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 >>>* [Coverage v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/time.png) 
 
 >* ## Multi-channel imaging system 
+
 >* ## Integral Field Spectrograph 
 >>* Focus on objects rather than regions: 10h----20 objects; 2h----800 objects
 >>* [Surface luminosity v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/obstime.png) 
@@ -115,8 +116,11 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 >>>* [Elliptical galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/elliptical.png) 
 >>>* [Weak emission line galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/WELG.png) 
 >>>* [Strong emission line galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/SELG.png) 
->>>* [Type I AGN](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/typeIAGN.png) 
+>>>* [Type I AGN](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/TypeIAGN.png) 
 
+>* ## Integral Field Spectrograph Exo-planet imaging coronagraph
+
+>* ## High-sensitivity THz module
 
 # Scientific Targets
 
