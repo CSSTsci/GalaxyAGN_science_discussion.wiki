@@ -121,6 +121,14 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 >* ## Integral Field Spectrograph Exo-planet imaging coronagraph
 
 >* ## High-sensitivity THz module
+    <table>
+        <tr>
+            <th>frequency range</th> <th>bandwidth</th> <th>resolution</th> <th>sensitivity</th>  <th>beam width</th> 
+        </tr>
+        <tr>
+            <th>0.41-0.51 THz</th> <th>2GHz</th> <th>100kHz</th> <th>150mK</th> <th>100''</th> 
+        </tr>
+    </table>
 
 # Scientific Targets
 
