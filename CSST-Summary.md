@@ -120,16 +120,25 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 
 >* ## Integral Field Spectrograph Exo-planet imaging coronagraph
 
->* ## High-sensitivity THz module
-    <table>
+>* ## High-sensitivity THz module    
+>>* ### Parameters
+<table>  
         <tr>
             <th>frequency range</th> <th>bandwidth</th> <th>resolution</th> <th>sensitivity</th>  <th>beam width</th> 
         </tr>
         <tr>
             <th>0.41-0.51 THz</th> <th>2GHz</th> <th>100kHz</th> <th>150mK</th> <th>100''</th> 
         </tr>
-    </table>
+</table>
+
+>>* ### Observing mode: Position switching (位置切换) & On The Fly (OTF)
 
 # Scientific Targets
+
+>* ## Dark Energy, Dark Matter, and the Formation and Evolution of Cosmic Structure (暗能量、暗物质和宇宙结构形成和演化)
+>* ## the Origion and Evolution of Galaxy (星系起源与演化)
+>* ## AGN & the Formation and Evolution of SMBH (活动星系核和超大质量黑洞的形成和演化)
+>* ## Exoplanet, Astrometry, and Solar system (太阳系外行星、天体测量和太阳系天体)
+
 
 # Scientific research contents
