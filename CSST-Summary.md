@@ -4,9 +4,11 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >* ## Major Optics System 
 >>* ### [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
 >>* ### Technical Indexs:   
->>>1. Clear aperture of major mirror (主镜通光口径): 2,000 mm   
->>>2. Focal length (焦距):28,000 mm   
->>>3. Field of view (视场):<1.7 deg^2   
+>>>1. Clear aperture of major mirror (主镜通光口径): 2 m   
+>>>2. Focal length (焦距): 28 m   
+>>>3. Field of view (视场): <1.7 deg^2  
+>>>4. Spatial resolution (R<sub>80</sub>): ~0.15''  
+>>>5. More details
 
 >* ## Backend Modules
 >>* ### [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
