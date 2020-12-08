@@ -8,7 +8,7 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>>2. Focal length (焦距): 28 m   
 >>>3. Field of view (视场): <1.7 deg^2  
 >>>4. Spatial resolution (R<sub>80</sub>): ~0.15''  
->>>5. More details
+>>>5. [More details](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/%E6%A8%A1%E5%9D%97%E4%B8%BB%E8%A6%81%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87.pdf)
 
 >* ## Backend Modules
 >>* ### [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
