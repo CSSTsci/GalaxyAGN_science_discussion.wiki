@@ -6,8 +6,8 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
 >>* ### Technical Indexs:   
 >>>1. Clear aperture of major mirror (主镜通光口径): 2 m   
 >>>2. Focal length (焦距): 28 m   
->>>3. Field of view (视场): <1.7 deg^2  
->>>4. Spatial resolution (R<sub>80</sub>): ~0.15''  
+>>>3. Field of view (视场): >1.7 deg^2  
+>>>4. Spatial resolution (R<sub>80</sub>): ~0.13''  
 >>>5. [More details](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/%E6%A8%A1%E5%9D%97%E4%B8%BB%E8%A6%81%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87.pdf)
 
 >* ## Backend Modules
@@ -35,10 +35,10 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
         <tr>
             <th>r</th> <th>550-690</th> <th>0.63</th> <th>26.0</th> <th>27.2</th>        </tr>
         <tr>
-            <th>i</th> <th>690-830</th> <th>0.62</th> <th>25.9</th> <th>27.0</th>
+            <th>i</th> <th>690-820</th> <th>0.62</th> <th>25.9</th> <th>27.0</th>
         </tr>
         <tr>
-            <th>z</th> <th>830-1000</th> <th>0.25</th> <th>25.2</th> <th>26.4</th>
+            <th>z</th> <th>820-1000</th> <th>0.25</th> <th>25.2</th> <th>26.4</th>
         </tr>
         <tr>
             <th>y</th> <th></th> <th></th> <th>24.4</th> <th>25.7</th>
