@@ -19,6 +19,8 @@ Every discussion has two sections: one for a topic review and the other for a pr
 >> 4. Feedback of baryons and black holes ([Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):
 >> 5. Environmental effects ([Dong Yang](mailto:yd_astro@pku.edu.cn)):
 >> 6. Photo-z ([Zhiwei Pan](mailto:1901110222@pku.edu.cn)):
+>> 7. Cosmological Evolution of Disk Structure ([Si-Yue Yu](mailto:astroyue@outlook.com))
+
 
 > * Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
 
