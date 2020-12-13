@@ -2,7 +2,7 @@
 
 ## Time of the discussion
 
-It happens every week from X:X0-X:00 pm every XXXday (to be determined) since the week of Dec 28, 2020 on webex.
+It happens every week from 1:30-3:00 pm every Tuesday since the week of Dec 28, 2020 on webex.
 Webex link: XXX
 
 ## Form of the discussion
@@ -15,7 +15,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 >> 1. Morphology, structure and kinematics ([Dingyi Zhao](mailto:1901110228@pku.edu.cn)): e.g., [Edwin Powell Hubble](mailto:XX@pku.edu.cn)
 >> 2. Quasar survey ([Yuming Fu](mailto:fuym@pku.edu.cn)): 
->> 3. Measure the masses of AGN host galaxies: methods and uncertainties ([Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)):
+>> 3. Measure the masses of AGN host galaxies: methods and uncertainties ([Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)): [Mingyang](mailto:mingyangzhuang@pku.edu.cn)
 >> 4. Feedback of baryons and black holes ([Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):
 >> 5. Environmental effects ([Dong Yang](mailto:yd_astro@pku.edu.cn)):
 >> 6. Photo-z ([Zhiwei Pan](mailto:1901110222@pku.edu.cn)):
