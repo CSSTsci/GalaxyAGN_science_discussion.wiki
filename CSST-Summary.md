@@ -1,4 +1,4 @@
-This is a brief summary of CSST based on CSST White Paper v0.3, which will introduce CSST major parameters, instruments, major topics, and so on. 
+This is a brief summary of CSST based on CSST White Paper v1.2, which will introduce CSST major parameters, instruments, major topics, and so on. 
 
 # System Design
   - ## Major Optics System 
@@ -14,9 +14,9 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
     - ### [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
     - ### Modules Introduction:    
       1. #### Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)      
-        - Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
+          - Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI  
-        - Multi-color photoemtry system
+          - Multi-color photoemtry system
             - Band information
             <table>
         <tr>
@@ -45,9 +45,9 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
         </tr>
             </table>
 
-       - [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)  
-     - Slitless spectroscopy system          
-          - Band information
+      - [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)  
+    - Slitless spectroscopy system          
+      - Band information
           <table>
         <tr>
             <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>resolution R</th> <th>LM(mean/accumulated)</th> 
