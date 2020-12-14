@@ -19,11 +19,16 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
           - Multi-color photoemtry system
             - Band information
 
-| band | wavelength | efficiency |
-| :-: | :-: | :-: |
-| 1 | 2 | 3 |
+| band | wavelength range ($\mu$m)| efficiency (>) |limiting magnitude| LM of deep field |
+| :-:  | :-:                      | :-:            | :-:              | :-:              | 
+| NUV  | 0.255-0.32               | 0.26           |  25.4            |   26.7           |
+| u    | 320-400              | 0.26           |  25.4            |   26.7           |
+| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
+| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
+| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
+| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
 
-            <table>
+d            <table>
         <tr>
             <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>limiting magnitude</th> <th>LM of deep field</th>
         </tr>
@@ -49,6 +54,7 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
             <th>y</th> <th></th> <th></th> <th>24.4</th> <th>25.7</th>
         </tr>
             </table>
+
 
       - [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)  
     - Slitless spectroscopy system          
