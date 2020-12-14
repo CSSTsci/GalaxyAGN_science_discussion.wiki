@@ -132,7 +132,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
       * #### Power spectrum
 
 2. ## Galaxies and AGN
-    * TBC?
+    * Will be completed latter.
 
 3. ## Local Cosmology
     * ### 3.1 The Frontier, Dark Matter Distribution, and Formation history of Milky Way
