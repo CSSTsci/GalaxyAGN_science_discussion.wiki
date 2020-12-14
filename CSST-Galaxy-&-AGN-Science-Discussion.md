@@ -16,7 +16,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
     2. Quasar survey ([LOC: Yuming Fu](mailto:fuym@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Jin Wu](mailto:wujin_astro@pku.edu.cn)
     3. Measure the masses of AGN host galaxies: methods and uncertainties ([LOC: Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)): [Mingyang](mailto:mingyangzhuang@pku.edu.cn)
     4. Feedback of baryons and black holes ([LOC: Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):[Siwei Zou](mailto:zousiwei@pku.edu.cn),[Xiaoling Yu](mailto:yn_yuxl@163.com),[Ruancun Li](mailto:liruancun@pku.edu.cn)
-    5. Environmental effects ([LOC: Dong Yang](mailto:yd_astro@pku.edu.cn)): [Lulu Zhang](mailto:l.l.zhang@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn),[Dong Yang](mailto:yd_astro@pku.edu.cn),[Siwei Zou](mailto:zousiwei@pku.edu.cn),[Weiwei Xu](mailto:wwxu@pku.edu.cn)
+    5. Environmental effects ([LOC: Dong Yang](mailto:yd_astro@pku.edu.cn)): [Lulu Zhang](mailto:l.l.zhang@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn),[Dong Yang](mailto:yd_astro@pku.edu.cn),[Siwei Zou](mailto:zousiwei@pku.edu.cn),[Weiwei Xu](mailto:wwxu@pku.edu.cn)[Chao Ma](mailto:machao@pku.edu.cn)
     6. Photo-z ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Weiwei Xu](mailto:wwxu@pku.edu.cn)
 
 
