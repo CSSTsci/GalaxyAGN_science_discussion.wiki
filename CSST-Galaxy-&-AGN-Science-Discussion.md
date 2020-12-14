@@ -13,12 +13,12 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 > * It is organized in Series. Roughly one series per semester, 6 topics per series, and 4-7 presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Dec 15, 2020**):
 
->> 1. Morphology, structure and kinematics ([LOC:Dingyi Zhao](mailto:1901110228@pku.edu.cn)): [Niankun Yu](mailto:niankun@pku.edu.cn), [Si-Yue Yu](mailto:astroyue@outlook.com)
->> 2. Quasar survey ([LOC:Yuming Fu](mailto:fuym@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn)
->> 3. Measure the masses of AGN host galaxies: methods and uncertainties ([LOC:Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)): [Mingyang](mailto:mingyangzhuang@pku.edu.cn)
->> 4. Feedback of baryons and black holes ([LOC:Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):
->> 5. Environmental effects ([LOC:Dong Yang](mailto:yd_astro@pku.edu.cn)): [Lulu Zhang](mailto:l.l.zhang@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn)
->> 6. Photo-z ([LOC:Zhiwei Pan](mailto:1901110222@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn)
+>> 1. Morphology, structure and kinematics ([LOC: Dingyi Zhao](mailto:1901110228@pku.edu.cn)): [Niankun Yu](mailto:niankun@pku.edu.cn), [Si-Yue Yu](mailto:astroyue@outlook.com)
+>> 2. Quasar survey ([LOC: Yuming Fu](mailto:fuym@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn)
+>> 3. Measure the masses of AGN host galaxies: methods and uncertainties ([LOC: Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)): [Mingyang](mailto:mingyangzhuang@pku.edu.cn)
+>> 4. Feedback of baryons and black holes ([LOC: Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):
+>> 5. Environmental effects ([LOC: Dong Yang](mailto:yd_astro@pku.edu.cn)): [Lulu Zhang](mailto:l.l.zhang@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn)
+>> 6. Photo-z ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn)
 
 
 > * Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
