@@ -55,11 +55,11 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
 
 
 # Observational Ability
-  1. ## Multi-color photometry and slitless spectroscopy survey module 
-      * ### Survey tasks overview  
-        * #### Early scientific observation (早期科学观测)：
+1. ## Multi-color photometry and slitless spectroscopy survey module   
+     * ### Survey tasks overview  
+       * #### Early scientific observation (早期科学观测)：
           * 2 months for important proposals after successful orbit injection.
-        * #### Deep multi-color imaging observation (深度多色成像观测)：
+       * #### Deep multi-color imaging observation (深度多色成像观测)：
           * 15000 deg^2, focus on |b|>20 & |&beta;|>20
           * more than 2 scans for each region  
           * exposure time: 150s
@@ -80,78 +80,75 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
 blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field 
        * [Coverage v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/time.png) 
 
->* ## Multi-channel imaging system 
+2. ## Multi-channel imaging system 
 
->* ## Integral Field Spectrograph 
->>* Focus on objects rather than regions: 10h----20 objects; 2h----800 objects
->>* [Surface luminosity v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/obstime.png) 
->>* Simulation spectrum
->>>* [Elliptical galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/elliptical.png) 
->>>* [Weak emission line galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/WELG.png) 
->>>* [Strong emission line galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/SELG.png) 
->>>* [Type I AGN](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/TypeIAGN.png) 
+3. ## Integral Field Spectrograph  
+   * Focus on objects rather than regions: 10h----20 objects; 2h----800 objects
+   * [Surface luminosity v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/obstime.png) 
+   * Simulation spectrum
+     * [Elliptical galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/elliptical.png) 
+     * [Weak emission line galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/WELG.png) 
+     * [Strong emission line galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/SELG.png) 
+     * [Type I AGN](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/TypeIAGN.png) 
 
->* ## Integral Field Spectrograph Exo-planet imaging coronagraph
+4. ## Integral Field Spectrograph Exo-planet imaging coronagraph
 
->* ## High-sensitivity THz module    
->>* ### Parameters
-<table>  
-        <tr>
-            <th>frequency range</th> <th>bandwidth</th> <th>resolution</th> <th>sensitivity</th>  <th>beam width</th> 
-        </tr>
-        <tr>
-            <th>0.41-0.51 THz</th> <th>2GHz</th> <th>100kHz</th> <th>150mK</th> <th>100''</th> 
-        </tr>
-</table>
+5. ## High-sensitivity THz module    
+    * ### Parameters
+    | frequency range | bandwidth | resolution | sensitivity | beam width  | 
+    | :-:             | :-:       | :-:        | :-:         | :-:         | 
+    | 0.41-0.51 THz   | 2 GHz     | 100 kHz    |    150 mk   | 100''       |  
 
->>* ### Observing mode: Position switching (位置切换) & On The Fly (OTF)
+    * ### Observing mode: 
+      * Position switching (位置切换) 
+      * On The Fly (OTF)
 
 # Scientific Targets
 
->* ## Dark Energy, Dark Matter, and the Formation and Evolution of Cosmic Structure (暗能量、暗物质和宇宙结构形成和演化)
->* ## the Origion and Evolution of Galaxy (星系起源与演化)
->* ## AGN & the Formation and Evolution of SMBH (活动星系核和超大质量黑洞的形成和演化)
->* ## Exoplanet, Astrometry, and Solar system (太阳系外行星、天体测量和太阳系天体)
+  * ## Dark Energy, Dark Matter, and the Formation and Evolution of Cosmic Structure (暗能量、暗物质和宇宙结构形成和演化)
+  * ## the Origion and Evolution of Galaxy (星系起源与演化)  
+  * ## AGN & the Formation and Evolution of SMBH (活动星系核和超大质量黑洞的形成和演化)
+  * ## Exoplanet, Astrometry, and Solar system (太阳系外行星、天体测量和太阳系天体)
 
 
 # Scientific research contents
-> ## 1. Cosmology
->> ### 1.1 Dark Energy
->>>* #### BAO & RSD: 50,000,000 slitless spectrums of z<1.5 galaxies
->>>* #### Weak lensing
->>>* #### Strong lensing:  FRB,SNs,Kilo Nova
+1. ## Cosmology
+    * ### 1.1. Dark Energy      
+      * #### BAO & RSD: 50,000,000 slitless spectrums of z<1.5 galaxies
+      * #### Weak lensing
+      * #### Strong lensing:  FRB,SNs,Kilo Nova
 
->> ### 1.2 Dark Matter
->>>* #### Particle properties: Cold or warm? Axion? Self-interaction? Galaxy cluster.
->>>* #### Constrain of cosmology parameters
+    * ### 1.2 Dark Matter
+      * #### Particle properties: Cold or warm? Axion? Self-interaction? Galaxy cluster.
+      * #### Constrain of cosmology parameters
 
->> ### 1.3 Neutrino
->>>* #### Mass 
+    * ### 1.3 Neutrino
+      * #### Mass 
 
->> ### 1.4 Gravity
->>>* #### Modified gravity
+    * ### 1.4 Gravity
+      * #### Modified gravity
 
->> ### 1.5 Primordial pertubation
->>>* #### Power spectrum
+    * ### 1.5 Primordial pertubation
+      * #### Power spectrum
 
-> ## 2. Galaxies and AGN
-> TBD?
+2. ## Galaxies and AGN
+    * TBC?
 
-> ## 3. Local Cosmology
->> ### 3.1 The Frontier, Dark Matter Distribution, and Formation history of Milky Way
->>>* #### Stellar basic information: Effective temperature, metallicity, log g......
+3. ## Local Cosmology
+    * ### 3.1 The Frontier, Dark Matter Distribution, and Formation history of Milky Way
+      * #### Stellar basic information: Effective temperature, metallicity, log g......
 
->> ### 3.2 The Multiple Populations and Dynamic Evolution of Stellar Clusters.  
+    * ### 3.2 The Multiple Populations and Dynamic Evolution of Stellar Clusters.  
 
->> ### 3.3 Structure and Dark Matter Distribution of Local Galaxies 
->>>* #### Finding satellites, dwarf galaxies of local galaxies (e.g. M31)
->>>* #### Matter distribution of satellites
->>>* #### Formation history of satellites
->>>* #### Proper motion catelogue of local objects
->>>* #### Age-metallicity relation
+    * ### 3.3 Structure and Dark Matter Distribution of Local Galaxies 
+      * #### Finding satellites, dwarf galaxies of local galaxies (e.g. M31)
+      * #### Matter distribution of satellites
+      * #### Formation history of satellites
+      * #### Proper motion catelogue of local objects
+      * #### Age-metallicity relation
 
->> ### 3.4 Extinction Law of Milky Way and Local Galaxies
+    * ### 3.4 Extinction Law of Milky Way and Local Galaxies
 
-> ## 4. Others
->> ### 4.1 Solar System
->> ### 4.2 Transient Sources and Variable Sources
+4. ## Others
+    * ### 4.1 Solar System
+    * ### 4.2 Transient Sources and Variable Sources
