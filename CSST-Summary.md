@@ -18,103 +18,67 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI  
           - Multi-color photoemtry system
             - Band information
+            
+            | band | wavelength range (&mu;m)| efficiency (>) |limiting magnitude| LM of ultra deep field |
+            | :-:  | :-:                     | :-:            | :-:              | :-:                    | 
+            | NUV  | 0.255-0.32              | 0.26           |  25.4            |   26.7                 |
+            | u    | 0.32-0.4                | 0.32           |  25.4            |   26.7                 |
+            | g    | 0.4-0.55                | 0.58           |  26.3            |   27.5                 |
+            | r    | 0.55-0.69               | 0.63           |  26.0            |   27.2                 |
+            | i    | 0.69-0.82               | 0.62           |  25.9            |   27.0                 |
+            | z    | 0.82-1.0                | 0.25           |  25.2            |   26.4                 |
+            | y    | 0.93-1.0                | 0.25           |  24.4            |   25.7                 |
+            | IR   | 0.9-1.7                 | 0.25           |  24.4            |   25.7                 |
 
-| band | wavelength range (&mu;m)| efficiency (>) |limiting magnitude| LM of deep field |
-| :-:  | :-:                      | :-:            | :-:              | :-:              | 
-| NUV  | 0.255-0.32               | 0.26           |  25.4            |   26.7           |
-| u    | 320-400              | 0.26           |  25.4            |   26.7           |
-| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
-| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
-| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
-| NUV  | 255-320              | 0.26           |  25.4            |   26.7           |
+            - [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)  
+          - Slitless spectroscopy system          
+             - Band information
+            
+            | band | wavelength range (&mu;m)| efficiency (>) | Resolution | LM  | LM of ultra deep field |
+            | :-:  | :-:                     | :-:            | :-:        | :-: | :-:                    |
+            | GU   | 0.255-0.4               | 0.5            | 287        | 22  |  23                    |
+            | GV   | 0.4-0.6                 | 0.55           | 232        | 23  |  24                    |
+            | GI   | 0.6-1.0                 | 0.55           | 207        | 23  |  24                    |
 
-d            <table>
-        <tr>
-            <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>limiting magnitude</th> <th>LM of deep field</th>
-        </tr>
-        <tr>
-            <th>NUV</th> <th>255-320</th> <th>0.26</th> <th>25.4</th> <th>26.7</th>
-        </tr>
-        <tr>
-            <th>u</th> <th>320-400</th> <th>0.32</th> <th>25.4</th> <th>26.7</th>
-        </tr>
-        <tr>
-            <th>g</th> <th>400-550</th> <th>0.58</th> <th>26.3</th> <th>27.5</th>
-        </tr>
-        <tr>
-            <th>r</th> <th>550-690</th> <th>0.63</th> <th>26.0</th> <th>27.2</th>        
-        </tr>
-        <tr>
-            <th>i</th> <th>690-820</th> <th>0.62</th> <th>25.9</th> <th>27.0</th>
-        </tr>
-        <tr>
-            <th>z</th> <th>820-1000</th> <th>0.25</th> <th>25.2</th> <th>26.4</th>
-        </tr>
-        <tr>
-            <th>y</th> <th></th> <th></th> <th>24.4</th> <th>25.7</th>
-        </tr>
-            </table>
+      2. #### Multi-channel imaging system (多通道成像仪) 
+      
+      3. #### Integral Field Spectrograph (积分视场光谱仪)
+          * Field of view (市场面积): 6 arcsec * 6 arcsec   
+          * Spatial resolution: 0.2 arcsec  
+          * Wavelength coverage: 0.35-1.0um  
+          *  Spectroscopy resolution: R=1000 (0.35um)  
+          * Efficiency: 40%
 
+      4. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
 
-      - [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)  
-    - Slitless spectroscopy system          
-      - Band information
-          <table>
-        <tr>
-            <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>resolution R</th> <th>LM(mean/accumulated)</th> 
-            <th>LM of deep field (mean/accumulated)</th>
-        </tr>
-        <tr>
-            <th>GU</th> <th>255-410</th> <th>0.5</th> <th>287</th> <th>20.5/23.1</th> <th>21.8/24.1</th> 
-        </tr>
-        <tr>
-            <th>GV</th> <th>400-640</th> <th>0.55</th> <th>232</th> <th>21.0/23.4</th> <th>22.2/24.6</th> 
-        </tr>
-        <tr>
-            <th>GI</th> <th>620-1000</th> <th>0.55</th> <th>207</th> <th>21.0/23.5(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 20.3/-(900-970)</th>   <th>22.1/24.6(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;21.4/-(900-970)</th>
-        </tr>
-          </table>
-          mean:各个波长分辨单元平均 &emsp;&emsp;accumulated:波段区间累积星等   
-
-    2. #### Multi-channel imaging system (多通道成像仪) 
-
-    3. #### Integral Field Spectrograph (积分视场光谱仪) 
-      * Field of view (市场面积): 6 arcsec * 6 arcsec   
-      * Spatial resolution: 0.2 arcsec  
-      * Wavelength coverage: 0.35-1.0um  
-      * Spectroscopy resolution: R=1000 (0.35um)  
-      * Efficiency: 40%
-
-    4. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
-
-    5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
+      5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
 
 
 # Observational Ability
-  * ## Multi-color photometry and slitless spectroscopy survey module 
-    * ### Survey tasks overview  
-      * #### Early scientific observation (早期科学观测)：
-        * 2 months for important proposals after successful orbit injection.
-      * #### Deep multi-color imaging observation (深度多色成像观测)：
-        * 15000 deg^2, focus on |b|>20 & |&beta;|>20
-        * more than 2 scans for each region  
-        * exposure time: 150s
-      * #### Ultra deep multi-color imaging observation (极深度多色成像观测)：
-        * 400 deg^2
-        * 1 mag deeper
-        * more than 8 scans for each region
-        * exposure time: 250s
-      * #### Slitless spectroscopy (无缝光谱观测)：
-        * roughly same with deep multi-color imaging observation
->>>* #### Follow-up (后续成像和光谱观测)：
->>>>* 2500 deg^2, focus on 15<|b|<20
->>>>* more than 2 scans for each region
->>>>* exposure time: 150s
+  1. ## Multi-color photometry and slitless spectroscopy survey module 
+      * ### Survey tasks overview  
+        * #### Early scientific observation (早期科学观测)：
+          * 2 months for important proposals after successful orbit injection.
+        * #### Deep multi-color imaging observation (深度多色成像观测)：
+          * 15000 deg^2, focus on |b|>20 & |&beta;|>20
+          * more than 2 scans for each region  
+          * exposure time: 150s
+        * #### Ultra deep multi-color imaging observation (极深度多色成像观测)：
+          * 400 deg^2
+          * 1 mag deeper
+          * more than 8 scans for each region
+          * exposure time: 250s
+        * #### Slitless spectroscopy (无缝光谱观测)：
+          * roughly same with deep multi-color imaging observation
+        * #### Follow-up (后续成像和光谱观测)：
+          * 2500 deg^2, focus on 15<|b|<20
+          * more than 2 scans for each region
+          * exposure time: 150s
 
->>* ### Simulation survey
->>>* ![Sky coverage](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/region.png)   
+     * ### Simulation survey
+       * ![Sky coverage](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/region.png)   
 blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field 
->>>* [Coverage v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/time.png) 
+       * [Coverage v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/time.png) 
 
 >* ## Multi-channel imaging system 
 
