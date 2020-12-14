@@ -19,7 +19,7 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
           - Multi-color photoemtry system
             - Band information
 
-| band | wavelength range ($\mu$m)| efficiency (>) |limiting magnitude| LM of deep field |
+| band | wavelength range (&mu;m)| efficiency (>) |limiting magnitude| LM of deep field |
 | :-:  | :-:                      | :-:            | :-:              | :-:              | 
 | NUV  | 0.255-0.32               | 0.26           |  25.4            |   26.7           |
 | u    | 320-400              | 0.26           |  25.4            |   26.7           |
