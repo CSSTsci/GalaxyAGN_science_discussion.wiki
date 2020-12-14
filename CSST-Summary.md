@@ -1,25 +1,24 @@
 This is a brief summary of CSST based on CSST White Paper v0.3, which will introduce CSST major parameters, instruments, major topics, and so on. 
 
 # System Design
->* ## Major Optics System 
->>* ### [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
->>* ### Technical Indexs:   
->>>1. Clear aperture of major mirror (主镜通光口径): 2 m   
->>>2. Focal length (焦距): 28 m   
->>>3. Field of view (视场): >1.7 deg^2  
->>>4. Spatial resolution (R<sub>80</sub>): ~0.13''  
->>>5. [More details](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/%E6%A8%A1%E5%9D%97%E4%B8%BB%E8%A6%81%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87.pdf)
+  - ## Major Optics System 
+    - ### [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
+    - ### Technical Indexs:   
+      - Clear aperture of major mirror (主镜通光口径): 2 m   
+      - Focal length (焦距): 28 m   
+      - Field of view (视场): >1.7 deg^2  
+      - Spatial resolution (R<sub>80</sub>): ~0.13''  
+      - [More details](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/%E6%A8%A1%E5%9D%97%E4%B8%BB%E8%A6%81%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87.pdf)
 
->* ## Backend Modules
->>* ### [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
->>* ### Modules Introduction:
->>> 1. #### Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块) 
->>>>* Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI
-
->>>>* Multi-color photoemtry system
->>>>>* Band information
-    <table>
+  - ## Backend Modules
+    - ### [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
+    - ### Modules Introduction:    
+      1. #### Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)      
+        - Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
+          &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI  
+        - Multi-color photoemtry system
+            - Band information
+            <table>
         <tr>
             <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>limiting magnitude</th> <th>LM of deep field</th>
         </tr>
@@ -33,7 +32,8 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
             <th>g</th> <th>400-550</th> <th>0.58</th> <th>26.3</th> <th>27.5</th>
         </tr>
         <tr>
-            <th>r</th> <th>550-690</th> <th>0.63</th> <th>26.0</th> <th>27.2</th>        </tr>
+            <th>r</th> <th>550-690</th> <th>0.63</th> <th>26.0</th> <th>27.2</th>        
+        </tr>
         <tr>
             <th>i</th> <th>690-820</th> <th>0.62</th> <th>25.9</th> <th>27.0</th>
         </tr>
@@ -43,11 +43,11 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
         <tr>
             <th>y</th> <th></th> <th></th> <th>24.4</th> <th>25.7</th>
         </tr>
-    </table>
->>>>>* [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)
->>>>* Slitless spectroscopy system
->>>>>* Band information
-    <table>
+            </table>
+       - [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)  
+     - Slitless spectroscopy system          
+          - Band information
+          <table>
         <tr>
             <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>resolution R</th> <th>LM(mean/accumulated)</th> 
             <th>LM of deep field (mean/accumulated)</th>
@@ -61,14 +61,13 @@ This is a brief summary of CSST based on CSST White Paper v0.3, which will intro
         <tr>
             <th>GI</th> <th>620-1000</th> <th>0.55</th> <th>207</th> <th>21.0/23.5(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 20.3/-(900-970)</th>   <th>22.1/24.6(600-900) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;21.4/-(900-970)</th>
         </tr>
-    </table>
-      mean:各个波长分辨单元平均
-      accumulated:波段区间累积星等   
+          </table>
+          mean:各个波长分辨单元平均 &emsp;&emsp;accumulated:波段区间累积星等   
 
->>> 2. #### Multi-channel imaging system (多通道成像仪) 
+    2. #### Multi-channel imaging system (多通道成像仪) 
 
->>> 3. #### Integral Field Spectrograph (积分视场光谱仪) 
->>>>* Field of view (市场面积): 6 arcsec * 6 arcsec   
+    3. #### Integral Field Spectrograph (积分视场光谱仪) 
+      * Field of view (市场面积): 6 arcsec * 6 arcsec   
 >>>>* Spatial resolution: 0.2 arcsec  
 >>>>* Wavelength coverage: 0.35-1.0um  
 >>>>* Spectroscopy resolution: R=1000 (0.35um)  
