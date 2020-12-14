@@ -18,6 +18,11 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI  
           - Multi-color photoemtry system
             - Band information
+
+| band | wavelength | efficiency |
+| :-: | :-: | :-: |
+| 1 | 2 | 3 |
+
             <table>
         <tr>
             <th>band</th> <th>wavelength range (nm)</th> <th>efficiency (>)</th> <th>limiting magnitude</th> <th>LM of deep field</th>
