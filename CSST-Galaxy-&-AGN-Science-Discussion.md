@@ -20,21 +20,21 @@ Every discussion has two sections: one for a topic review and the other for a pr
     6. Photo-z ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn)
 
 
-> * Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
+  * Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
 
 
 * ### Project Introduction
 
-> * The students and postdocs sign up at the beginning of each series for a slot via [this link](https://doodle.com/poll/xu6gtngiwh5sdsbc?utm_source=poll&utm_medium=link) **before Dec 15, 2020**.
+  * The students and postdocs sign up at the beginning of each series for a slot via [this link](https://doodle.com/poll/xu6gtngiwh5sdsbc?utm_source=poll&utm_medium=link) **before Dec 15, 2020**.
 
-> * The presenter can either use it as an opportunity to start a new project (开题报告), or give a comprehensive introduction of his/her on-going project. In either case, the content of the talk need to present a self-consistent and complete picture of the project, including the elements of "what, why, how". In other words, the presenter need to view it as a formal conference presentation, instead of the "casual talks" given in traditional group meetings which might be full of technical details that are uninteresting to most people. The goal is for you to practice telling an interesting and convincing story of one's project.
+  * The presenter can either use it as an opportunity to start a new project (开题报告), or give a comprehensive introduction of his/her on-going project. In either case, the content of the talk need to present a self-consistent and complete picture of the project, including the elements of "what, why, how". In other words, the presenter need to view it as a formal conference presentation, instead of the "casual talks" given in traditional group meetings which might be full of technical details that are uninteresting to most people. The goal is for you to practice telling an interesting and convincing story of one's project.
 
 
 * ### Free Discussion
 
-> * We may have a free discussion about CSST and the major science topics every month.
+  * We may have a free discussion about CSST and the major science topics every month.
 
-> * [CSST Summary](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
+  * [CSST Summary](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 
 
