@@ -1,5 +1,6 @@
 This is a brief summary of CSST based on CSST White Paper v1.2, which will introduce CSST major parameters, instruments, major topics, and so on. 
 
+# Contents
 <!-- TOC -->
 
 - [System Design](#system-design)
@@ -17,7 +18,7 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
 <!-- /TOC -->
 
 
-# 1. System Design
+# System Design
   * ## Major Optics System 
     - ### [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
     - ### Technical Indexs:   
@@ -70,23 +71,23 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
 
       * ![Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/MCI_path.jpg)
       
-      1. #### Integral Field Spectrograph (积分视场光谱仪)
+      3. #### Integral Field Spectrograph (积分视场光谱仪)
           * Field of view (视场面积): 6 arcsec * 6 arcsec   
           * Spatial resolution: 0.2 arcsec  
           * Wavelength coverage: 0.35-1.0um  
           *  Spectroscopy resolution: R=1000 (0.35um)  
           * Efficiency: 40%
 
-      2. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
+      4. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
           * High image contrast: 10<sup>8</sup>
           * Field of view (视场面积): 10 arcsec * 10 arcsec   
           * Spatial resolution: 0.13 arcsec  
           * Wavelength coverage: 0.6-1.6um  
   
-      3. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
+      5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
 
 
-# 2. Observational Ability
+# Observational Ability
 1. ## Multi-color photometry and slitless spectroscopy survey module   
      * ### Survey tasks overview  
        * #### Early scientific observation (早期科学观测)：
@@ -145,7 +146,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
       * Position switching (位置切换) 
       * On The Fly (OTF)
 
-# 3. Scientific Targets
+# Scientific Targets
 
   * ## Dark Energy, Dark Matter, and the Formation and Evolution of Cosmic Structure (暗能量、暗物质和宇宙结构形成和演化)
   * ## the Origion and Evolution of Galaxy (星系起源与演化)  
@@ -153,7 +154,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
   * ## Exoplanet, Astrometry, and Solar system (太阳系外行星、天体测量和太阳系天体)
 
 
-# 4. Scientific research contents
+# Scientific research contents
 1. ## Cosmology
     * ### 1.1. Dark Energy      
       * #### BAO & RSD: 50,000,000 slitless spectrums of z<1.5 galaxies
