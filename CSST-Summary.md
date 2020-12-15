@@ -59,7 +59,11 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
           * Efficiency: 40%
 
       4. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
-
+          * High image contrast: 10<sup>8</sup>
+          * Field of view (视场面积): 10 arcsec * 10 arcsec   
+          * Spatial resolution: 0.13 arcsec  
+          * Wavelength coverage: 0.6-1.6um  
+  
       5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
 
 
@@ -79,6 +83,8 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
           * exposure time: 250s
         * #### Slitless spectroscopy (无缝光谱观测)：
           * roughly same with deep multi-color imaging observation
+        * #### Deep Slitless spectroscopy (无缝光谱观测)：
+          * roughly same with ultra deep multi-color imaging observation
         * #### Follow-up (后续成像和光谱观测)：
           * 2500 deg^2, focus on 15<|b|<20
           * more than 2 scans for each region
@@ -90,8 +96,11 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
        * [Coverage v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/time.png) 
 
 2. ## Multi-channel imaging system 
-
-
+    * ### Major task
+      * Photometry with high accuracy flux calibration
+      * Ultra deep field in UV
+      * Static universe & Time domain
+    * ### Three modes
 
 3. ## Integral Field Spectrograph  
    * Focus on objects rather than regions: 
