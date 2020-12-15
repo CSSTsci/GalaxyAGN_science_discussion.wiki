@@ -16,6 +16,7 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
       1. #### Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)      
           - Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
           &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;  40%(3bands, 12 gratings): GU, GV, GI  
+          - ![Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.jpg) 
           - Multi-color photoemtry system
             - Band information
             
@@ -29,8 +30,7 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
             | z    | 0.82-1.0                | 0.25           |  25.2            |   26.4                 |
             | y    | 0.93-1.0                | 0.25           |  24.4            |   25.7                 |
             | IR   | 0.9-1.7                 | 0.25           |  24.4            |   25.7                 |
-
-            - [Filter Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/filter.png)  
+ 
           - Slitless spectroscopy system          
              - Band information
             
@@ -81,9 +81,23 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
        * [Coverage v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/time.png) 
 
 2. ## Multi-channel imaging system 
+     * three **simultaneous** channels
+     * FOV: 7.5' &times; 7.5'
+     * Band information
+  
+    | band | wavelength range (&mu;m)| LM  | 
+    | :-:  | :-:                     | :-: | 
+    | CBU  | 0.255-0.43              | 29  |
+    | CBV  | 0.43-0.7                | 30  |
+    | CBI  | 0.7-1                   | 29  |
+
+
 
 3. ## Integral Field Spectrograph  
-   * Focus on objects rather than regions: 10h----20 objects; 2h----800 objects
+   * Focus on objects rather than regions: 
+      * 10h----20 objects
+      * 2h----800 objects
+   * Resolution: 1000 
    * [Surface luminosity v.s. Time](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/obstime.png) 
    * Simulation spectrum
      * [Elliptical galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/elliptical.png) 
