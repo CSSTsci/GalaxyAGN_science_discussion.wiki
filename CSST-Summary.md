@@ -50,6 +50,8 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
       | CBU  | 0.255-0.43              | 29  |
       | CBV  | 0.43-0.7                | 30  |
       | CBI  | 0.7-1                   | 29  |
+
+      * ![Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/MCI_path.jpg)
       
       3. #### Integral Field Spectrograph (积分视场光谱仪)
           * Field of view (视场面积): 6 arcsec * 6 arcsec   
