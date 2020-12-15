@@ -180,8 +180,8 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 
 2. ## Galaxies and AGN
     * ### 2.1. Morphology and structure of galaxies     
-      * #### auto-classification of galaxy morpholoies
-      * #### decomposition and evolution of galaxy structures
+      * #### Auto-classification of galaxy morpholoies
+      * #### Decomposition and evolution of galaxy structures
       * #### Multi-band study of galaxies
       * #### Dwarf galaxies 
       * #### Galaxy components: bar, spiral arm, stellar cluster...
@@ -194,7 +194,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
       * #### Strong emission line galaxies and special galaxies
       * #### Environment effects on galaxies on different scale
       * #### Galaxy group and galaxy cluster
-      * #### relationship within galactic gas, galaxy properties, and environment.
+      * #### Relationship within galactic gas, galaxy properties, and environment.
 
     * ### 2.3 High-redshift galaxy and cosmic reionization
       * #### High-redshift Lyman alpha emitter galaxies
@@ -205,13 +205,13 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
     * ### 2.4 AGN & SMBH
       * #### Quick construction of Large AGN and quasar sample  
       * #### Statistic properties and cosmic evolution
-      * #### coevolution of galaxy and SMBH
+      * #### Coevolution of galaxy and SMBH
       * #### Structure, physics, radiation mechanisms，and variability of AGN and quasar
       * #### Special AGN and quasar:
         * AGN merger
         * High-redshift quasars
         * SMBH in dwarf galaxies
-        * lensed quasars
+        * Lensed quasars
         * Narrow Line Seyfert I Galaxies (NLSIs)
 
 
