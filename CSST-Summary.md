@@ -1,7 +1,24 @@
 This is a brief summary of CSST based on CSST White Paper v1.2, which will introduce CSST major parameters, instruments, major topics, and so on. 
 
-# System Design
-  - ## Major Optics System 
+<!-- TOC -->
+
+- [System Design](#system-design)
+  - [Major Optics System](#major-optics-system)
+  - [Backend Modules](#Backend-Modules)
+- [Observational Ability](#observational-ability)
+  - [Multi-color photometry and slitless spectroscopy survey module](#Multi-color-photometry-and-slitless-spectroscopy-survey-module)
+  - [Multi-channel imaging system](#Multi-channel-imaging-system)
+  - [Integral Field Spectrograph](#Integral-Field-Spectrograph)
+  - [Exo-planet imaging coronagraph](#Exo-planet-imaging-coronagraph)
+  - [High-sensitivity THz module](#High-sensitivity-THz-module)
+- [Scientific Targets](#scientific-targets)
+- [Scientific research contents](#scientific-research-contents)
+
+<!-- /TOC -->
+
+
+# 1. System Design
+  * ## Major Optics System 
     - ### [Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/optics.png)
     - ### Technical Indexs:   
       - Clear aperture of major mirror (主镜通光口径): 2 m   
@@ -10,7 +27,7 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
       - Spatial resolution (R<sub>80</sub>): ~0.13''  
       - [More details](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/%E6%A8%A1%E5%9D%97%E4%B8%BB%E8%A6%81%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87.pdf)
 
-  - ## Backend Modules
+  * ## Backend Modules
     - ### ![Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
     - ### Modules Introduction:    
       1. #### Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)      
@@ -53,23 +70,23 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
 
       * ![Optical Paths](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/MCI_path.jpg)
       
-      3. #### Integral Field Spectrograph (积分视场光谱仪)
+      1. #### Integral Field Spectrograph (积分视场光谱仪)
           * Field of view (视场面积): 6 arcsec * 6 arcsec   
           * Spatial resolution: 0.2 arcsec  
           * Wavelength coverage: 0.35-1.0um  
           *  Spectroscopy resolution: R=1000 (0.35um)  
           * Efficiency: 40%
 
-      4. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
+      2. #### Exo-planet imaging coronagraph (系外行星成像星冕仪) 
           * High image contrast: 10<sup>8</sup>
           * Field of view (视场面积): 10 arcsec * 10 arcsec   
           * Spatial resolution: 0.13 arcsec  
           * Wavelength coverage: 0.6-1.6um  
   
-      5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
+      3. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
 
 
-# Observational Ability
+# 2. Observational Ability
 1. ## Multi-color photometry and slitless spectroscopy survey module   
      * ### Survey tasks overview  
        * #### Early scientific observation (早期科学观测)：
@@ -116,7 +133,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
      * [Strong emission line galaxy](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/SELG.png) 
      * [Type I AGN](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/TypeIAGN.png) 
 
-4. ## Integral Field Spectrograph Exo-planet imaging coronagraph
+4. ## Exo-planet imaging coronagraph
 
 5. ## High-sensitivity THz module    
     * ### Parameters
@@ -128,7 +145,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
       * Position switching (位置切换) 
       * On The Fly (OTF)
 
-# Scientific Targets
+# 3. Scientific Targets
 
   * ## Dark Energy, Dark Matter, and the Formation and Evolution of Cosmic Structure (暗能量、暗物质和宇宙结构形成和演化)
   * ## the Origion and Evolution of Galaxy (星系起源与演化)  
@@ -136,7 +153,7 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
   * ## Exoplanet, Astrometry, and Solar system (太阳系外行星、天体测量和太阳系天体)
 
 
-# Scientific research contents
+# 4. Scientific research contents
 1. ## Cosmology
     * ### 1.1. Dark Energy      
       * #### BAO & RSD: 50,000,000 slitless spectrums of z<1.5 galaxies
