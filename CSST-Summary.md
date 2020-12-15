@@ -14,6 +14,10 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
   - [High-sensitivity THz module](#High-sensitivity-THz-module)
 - [Scientific Targets](#scientific-targets)
 - [Scientific research contents](#scientific-research-contents)
+  - [Cosmology](#cosmology)
+  - [Galaxies and AGN](#Galaxies-and-AGN)
+  - [Local Cosmology](#Local-Cosmology)
+  - [Other Science](#Other-science)
 
 <!-- /TOC -->
 
@@ -175,11 +179,50 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
       * #### Power spectrum
 
 2. ## Galaxies and AGN
-    * Will be completed latter.
+    * ### 2.1. Morphology and structure of galaxies     
+      * #### auto-classification of galaxy morpholoies
+      * #### decomposition and evolution of galaxy structures
+      * #### Multi-band study of galaxies
+      * #### Dwarf galaxies 
+      * #### Galaxy components: bar, spiral arm, stellar cluster...
+      * #### Outside region of galaxies 
+
+    * ### 2.2 Evolution of galaxies and the dependence on environment
+      * #### Complete sample and baisc statistic properties of low and middle redshift galaxies 
+      * #### Evolution of galaxies and stellar populations
+      * #### Critical physical processes at cosmic noon
+      * #### Strong emission line galaxies and special galaxies
+      * #### Environment effects on galaxies on different scale
+      * #### Galaxy group and galaxy cluster
+      * #### relationship within galactic gas, galaxy properties, and environment.
+
+    * ### 2.3 High-redshift galaxy and cosmic reionization
+      * #### High-redshift Lyman alpha emitter galaxies
+      * #### High-redshift Lyman break galaxies
+      * #### Cosmic reionization
+      * #### High-redshift massive proto galaxy cluster
+
+    * ### 2.4 AGN & SMBH
+      * #### Quick construction of Large AGN and quasar sample  
+      * #### Statistic properties and cosmic evolution
+      * #### coevolution of galaxy and SMBH
+      * #### Structure, physics, radiation mechanisms，and variability of AGN and quasar
+      * #### Special AGN and quasar:
+        * AGN merger
+        * High-redshift quasars
+        * SMBH in dwarf galaxies
+        * lensed quasars
+        * Narrow Line Seyfert I Galaxies (NLSIs)
+
+
+
 
 3. ## Local Cosmology
-    * ### 3.1 The Frontier, Dark Matter Distribution, and Formation history of Milky Way
+    * ### 3.1 The fine structure, formation, and evolution of the Milky Way.
       * #### Stellar basic information: Effective temperature, metallicity, log g......
+      * #### Find extremely metal-poor stars
+      * #### Study the frontier of the Milky Way
+      * #### Large white dwarf sample
 
     * ### 3.2 The Multiple Populations and Dynamic Evolution of Stellar Clusters.  
 
@@ -192,6 +235,11 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
 
     * ### 3.4 Extinction Law of Milky Way and Local Galaxies
 
-4. ## Others
+4. ## Other Science
     * ### 4.1 Solar System
-    * ### 4.2 Transient Sources and Variable Sources
+      * ####  Kuiper Belt Objects, KBOs
+      * ####  Study of small celestial objects with large orbit inclination in outer solor system (外太阳系高轨道倾角小天体研究)
+    * ### 4.2 Celestial objects and comets   
+    * ### 4.3 Transient Sources and Variable Sources
+      * #### Optical counterpart of gravitational source 
+      * #### Transient accretion event of SMBH: TDE, Changing-look quasar
