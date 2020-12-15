@@ -85,6 +85,10 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
           * Wavelength coverage: 0.6-1.6um  
   
       5. #### High-sensitivity THz module (高灵敏度太赫兹模块) 
+          * ### Parameters
+          | frequency range | bandwidth | resolution | sensitivity | beam width  | 
+          | :-:             | :-:       | :-:        | :-:         | :-:         | 
+          | 0.41-0.51 THz   | 2 GHz     | 100 kHz    |    150 mk   | 100''       |  
 
 
 # Observational Ability
@@ -135,13 +139,9 @@ blue: 16,800 deg^2 deep field    &emsp; red: 400 deg^2 ultra deep field
      * [Type I AGN](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/TypeIAGN.png) 
 
 4. ## Exo-planet imaging coronagraph
-
+     * [PSF simulation](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/planet_psf.jpg) 
+     
 5. ## High-sensitivity THz module    
-    * ### Parameters
-    | frequency range | bandwidth | resolution | sensitivity | beam width  | 
-    | :-:             | :-:       | :-:        | :-:         | :-:         | 
-    | 0.41-0.51 THz   | 2 GHz     | 100 kHz    |    150 mk   | 100''       |  
-
     * ### Observing mode: 
       * Position switching (位置切换) 
       * On The Fly (OTF)
