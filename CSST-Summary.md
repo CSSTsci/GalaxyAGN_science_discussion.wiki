@@ -11,7 +11,7 @@ This is a brief summary of CSST based on CSST White Paper v1.2, which will intro
       - [More details](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/%E6%A8%A1%E5%9D%97%E4%B8%BB%E8%A6%81%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87.pdf)
 
   - ## Backend Modules
-    - ### [Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
+    - ### ![Modules Arrangement](https://github.com/CSSTsci/GalaxyAGN_science_discussion/blob/main/CSST%20Summary/module.png)
     - ### Modules Introduction:    
       1. #### Multi-color photometry and slitless spectroscopy survey module (多色成像和无缝光谱巡天模块)      
           - Main focal plane: 60%(7bands, 18 filters): NUV, u, g, r, i, z, y   
