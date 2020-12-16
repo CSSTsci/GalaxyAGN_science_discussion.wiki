@@ -2,7 +2,7 @@
 
 ## Time of the discussion
 
-It happens every week from 1:30-3:00 pm every Tuesday since the week of Dec 28, 2020 on webex.
+It happens every week from 1:30-3:00 pm every Monday after the end of current series of ISM meeting on webex.
 Webex link: XXX
 
 ## Form of the discussion
