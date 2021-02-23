@@ -1,4 +1,4 @@
-- [Morphology and Structure]($morphology-and-structure) 
+- [Morphology and Structure](#morphology-and-structure-subtopic-of-topic-a--morphology-structure-and-kinematic) 
     - [Hua Gao](#hua-gao) on 3/1
     - [Dewang Xu](#dewang-xu) on 3/8
     - [Niankun Yu](#niankun-yu) and [Yun Zheng](#yun-zheng) on 3/15
