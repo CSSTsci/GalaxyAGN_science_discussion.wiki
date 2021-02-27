@@ -2,7 +2,8 @@
 
 ## Time of the discussion
 
-It happens every week from 1:30-3:00 pm every Monday from March 1st 2021 via zoom.
+It happens every week from 1:30-3:00 pm every Monday from March 1st 2021 via tecentmeeting:
+https://meeting.tencent.com/s/F97zg1KuApHY
 
 ## Form of the discussion
 
