@@ -1,18 +1,18 @@
-- [Morphology and Structure](#morphology-and-structure-subtopic-of-topic-a--morphology-structure-and-kinematic) 
-    - [Hua Gao](#hua-gao) on 3/1
-    - [Dewang Xu](#dewang-xu) on 3/8
-    - [Niankun Yu](#niankun-yu) and [Yun Zheng](#yun-zheng) on 3/15
-    - [Pei Zuo](#pei-zuo) and [Dong Yang](#dong-yang) on 3/22
-    - [Dongyao Zhao](#dongyao-zhao) on 3/29
-    - [Qinchun Ma](#qinchun-ma) on 4/5
+- [Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)](#morphology-and-structure-subtopic-of-topic-a--morphology-structure-and-kinematic) 
+    - [Overview of Bulge-to-disk Decomposition Techniques (Hua Gao)](#hua-gao) on 3/1
+    - [The surface brightness profile breaks of disk galaxies (Dewang Xu)](#dewang-xu) on 3/8
+    - [The warp of the stellar and gas component of the Milky Way (Niankun Yu)](#niankun-yu) and [HI disk warps (Yun Zheng)](#yun-zheng) on 3/15
+    - [The HI Asymmetry of Galaxies (Pei Zuo)](#pei-zuo) and [(Dong Yang)](#dong-yang) on 3/22
+    - [Role of Major Mergers in triggering luminous AGNs (Dongyao Zhao)](#dongyao-zhao) on 3/29
+    - [Researching the structure of accretion disk and BLR of AGN with Reverberation mapping. (Qinchun Ma)](#qinchun-ma) on 4/5
 
-## Morphology and Structure (Subtopic of topic a : Morphology, Structure and Kinematic)
+## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
 ### Hua Gao
 
 Title: Overview of Bulge-to-disk Decomposition Techniques
 
-Abstract: I will review the available techniques for photometric bulge-to-disk decomposition, including non-parametric vs. parametric methods, 1D vs. 2D fitting, and single-band vs. multiwavelength image fitting. In addtion, I will briefly mention the developments of IFU decomposition techniques.
+Abstract: I will review the available techniques for photometric bulge-to-disk decomposition, including non-parametric vs. parametric methods, 1D vs. 2D fitting, and single-band vs. multiwavelength image fitting. In addition, I will briefly mention the developments of IFU decomposition techniques.
 
 ### Dewang Xu
 
