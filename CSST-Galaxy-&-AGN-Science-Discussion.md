@@ -9,7 +9,7 @@ https://meeting.tencent.com/s/F97zg1KuApHY
 
 Every discussion has two sections: one for a topic review and the other for a project introduction with ~25 min talk + 10 min discussion each. **We encourage every student and postdoc give at least one topic review or project introduction during one series.**
 
-According to opinions from the SOC, there has been a change to our agenda:
+**According to opinions from the SOC, there has been a change to our agenda:**
 
 The weekly science discussion will have two topic reviews proceeding simultaneously in order to speed up our agenda and present the audiences with more choices. The topics are divided into two groups, namely the AGN group and the Galaxy group. Two topic reviews, one from the AGN group and the other from the Galaxy group, will proceed together in two parallel sessions.
 
@@ -17,6 +17,7 @@ The AGN group includes the following topics:
  1. Morphology, structure and kinematics
  2. Environmental effects
  3. Photo-z
+
 The Galaxy group includes the following topics:
  1. Quasar survey
  2. Measure the masses of AGN host galaxies: methods and uncertainties
