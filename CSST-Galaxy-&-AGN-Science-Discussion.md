@@ -13,12 +13,12 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 The weekly science discussion will have two topic reviews proceeding simultaneously in order to speed up our agenda and present the audiences with more choices. The topics are divided into two groups, namely the AGN group and the Galaxy group. Two topic reviews, one from the AGN group and the other from the Galaxy group, will proceed together in two parallel sessions (分会场).
 
-The AGN group includes the following topics: 
+The Galaxy group includes the following topics: 
  1. Morphology, structure and kinematics
  2. Environmental effects
  3. Photo-z
 
-The Galaxy group includes the following topics:
+The AGN group includes the following topics:
  1. Quasar survey
  2. Measure the masses of AGN host galaxies: methods and uncertainties
  3. Feedback of baryons and black holes
