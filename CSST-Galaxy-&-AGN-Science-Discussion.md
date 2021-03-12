@@ -25,7 +25,7 @@ The Galaxy group includes the following topics:
 
 Both two parallel sessions shall finish its topic review in no more than 45 minutes, after which all the audiences will enter one of the parallel sessions for the project introduction together.
 
-The new agenda comes into effect in April 19th, after the meeting in April 12th is finished. All discussion schedules prior to April 19th remain unchanged.
+**The new agenda comes into effect in April 19th, after the meeting in April 12th is finished. All discussion schedules prior to April 19th remain unchanged.**
 
 
 * ### Topic Review
