@@ -11,7 +11,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 **According to opinions from the SOC, there has been a change to our agenda:**
 
-The weekly science discussion will have two topic reviews proceeding simultaneously in order to speed up our agenda and present the audiences with more choices. The topics are divided into two groups, namely the AGN group and the Galaxy group. Two topic reviews, one from the AGN group and the other from the Galaxy group, will proceed together in two parallel sessions.
+The weekly science discussion will have two topic reviews proceeding simultaneously in order to speed up our agenda and present the audiences with more choices. The topics are divided into two groups, namely the AGN group and the Galaxy group. Two topic reviews, one from the AGN group and the other from the Galaxy group, will proceed together in two parallel sessions (分会场).
 
 The AGN group includes the following topics: 
  1. Morphology, structure and kinematics
@@ -39,7 +39,9 @@ The new agenda comes into effect in April 19th, after the meeting in April 12th 
     6. Photo-z ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Weiwei Xu](mailto:wwxu@pku.edu.cn), [Yuxuan Pang](mailto:1901110223@pku.edu.cn), [Yuming Fu](mailto:fuym@pku.edu.cn), [Weiyang Liu](mailto:liuweiyang@pku.edu.cn)
 
 
-  * Each topic is presented by a team with a captain selected by team members. The two captains involved each week need to prepare their titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). Both captains need to book a tencentmeeting room for their parallel sessions, and one of the captains will be responsible for sending the meeting room address to all participants.
+  * Each topic is presented by a team with a captain selected by team members. The two captains involved each week need to prepare their titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
+
+  * Both captains need to book a tencentmeeting room for their parallel sessions, and one of the captains will be responsible for sending the meeting room address to all participants.
 
   * Schedule: 
     * Morphology, structure and kinematics & Quasar survey (April 19th)
