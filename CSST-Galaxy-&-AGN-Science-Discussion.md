@@ -9,6 +9,24 @@ https://meeting.tencent.com/s/F97zg1KuApHY
 
 Every discussion has two sections: one for a topic review and the other for a project introduction with ~25 min talk + 10 min discussion each. **We encourage every student and postdoc give at least one topic review or project introduction during one series.**
 
+According to opinions from the SOC, there has been a change to our agenda:
+
+The weekly science discussion will have two topic reviews proceeding simultaneously in order to speed up our agenda and present the audiences with more choices. The topics are divided into two groups, namely the AGN group and the Galaxy group. Two topic reviews, one from the AGN group and the other from the Galaxy group, will proceed together in two parallel sessions.
+
+The AGN group includes the following topics: 
+ 1. Morphology, structure and kinematics
+ 2. Environmental effects
+ 3. Photo-z
+The Galaxy group includes the following topics:
+ 1. Quasar survey
+ 2. Measure the masses of AGN host galaxies: methods and uncertainties
+ 3. Feedback of baryons and black holes
+
+Both two parallel sessions shall finish its topic review in no more than 45 minutes, after which all the audiences will enter one of the parallel sessions for the project introduction together.
+
+The new agenda comes into effect in April 19th, after the meeting in April 12th is finished. All discussion schedules prior to April 19th remain unchanged.
+
+
 * ### Topic Review
   * It is organized in Series. Roughly one series per semester, 6 topics per series, and **4-7** presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Dec 15, 2020**):
 
@@ -20,7 +38,12 @@ Every discussion has two sections: one for a topic review and the other for a pr
     6. Photo-z ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Weiwei Xu](mailto:wwxu@pku.edu.cn), [Yuxuan Pang](mailto:1901110223@pku.edu.cn), [Yuming Fu](mailto:fuym@pku.edu.cn), [Weiyang Liu](mailto:liuweiyang@pku.edu.cn)
 
 
-  * Each topic is presented by a team with a captain selected by team members. The captain needs send a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
+  * Each topic is presented by a team with a captain selected by team members. The two captains involved each week need to prepare their titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). Both captains need to book a tencentmeeting room for their parallel sessions, and one of the captains will be responsible for sending the meeting room address to all participants.
+
+  * Schedule: 
+    * Morphology, structure and kinematics & Quasar survey (April 19th)
+    * Measure the masses of AGN host galaxies: methods and uncertainties & Environmental effects (April 26th)
+    * Feedback of baryons and black holes & Photo-z (May 10th)
 
 
 * ### Project Introduction
