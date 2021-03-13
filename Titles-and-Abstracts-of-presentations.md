@@ -22,9 +22,9 @@ Abstract: According to different outskirt surface brightness profiles, disk gala
 
 ### Niankun Yu
 
-Title: The warp of the stellar and gas component of the Milky Way
+Title: The HI distribution in the Milky Way
 
-Abstract: The visible matter of galaxies are stars and gas, thus the morphology of galaxies are revealed by the distribution of these two components. With the realization of all-sky surveys, we know the matter distribution of the Milky Way is warped. For the stellar component, the distance measurements of Cepheids are accurate within ~5%, which is significant to measure the elaborate structure. Neutral atomic hydrogen (HI) traces the extended matter distribution of galaxies, thus it can show the warp clearly. I will show the observation of 3D matter distribution of the Milky Way and summarize the warp structure traced by HI and Cepheids.
+Abstract: The Milky Way has a warped disk, which is obvious for both stellar and H I observation. The Milky Way is surrounded by the High Velocity Clouds, which has been confirmed by all-sky observations and whose sky coverage fraction is ~15%. Thousands of H I shells are identified, which mainly located within the Galactic disk. The H I shells associated with supernova remnants are observed, and the position-velocity diagram can show both positive and negative outflows. The H I radial distribution follows the exponential function, but at large radius the exponential function underestimate the H I surface density. The H I scale length increase with the galaxy radius, which is called the H I flaring. In conclusion, the galactic disk is warped, extended, flaring, filled by shells, and surrounded by high velocity clouds.
 
 ### Yun Zheng
 
