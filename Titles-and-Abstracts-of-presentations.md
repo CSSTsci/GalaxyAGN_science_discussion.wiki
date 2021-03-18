@@ -40,7 +40,9 @@ Abstract:
 The stellar and gas distribution of discs in galaxies show features which vary from symmetric to asymmetric. The primary driver for galaxy morphology and kinematics is the gravitational potential from both baryonic and non-baryonic matter. Comparing with the asymmetry of stellar distribution, the asymmetry in HI is larger than that in stars quantitatively. Not only the lopsided and paired/merger galaxies exhibit asymmetric character in HI gas distribution or global spectral profile, but some isolated, massive galaxies show asymmetrical morphologies, which are expected to be affected by the external environment. Meanwhile, the internal mechanisms, like non-circular motions, are proposed to cause the asymmetries. In this presentation, I will review the HI asymmetry of morphologies for various type of galaxies and discuss the related kinematics and dynamical state.
 
 ### Dong Yang
+Title: Nonparametric measurements of galaxy's morphology and its relation with galaxy merger
 
+Abstract: Galaxy’s morphology is one of the most accessible tracer of its real physical structure. It indicates the organization of light as projected into our line of sight and observed at a particular wavelength, from which we can learn the star formation history and galaxy assembly history. However there exists one basic and major obstacle, which is how to quantify one galaxy’s morphology with a few simple, but reliable measurements. In this talk, I will introduce some basic nonparametric measures of galaxy’s morphology. In addition I will take galaxy’s merger as an example to show the usage of these measurements.
 
 ### Dongyao Zhao
 
