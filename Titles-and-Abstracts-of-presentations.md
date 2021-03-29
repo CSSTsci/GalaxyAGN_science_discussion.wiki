@@ -4,7 +4,7 @@
     - [The warp of the stellar and gas component of the Milky Way (Niankun Yu)](#niankun-yu) and [HI disk warps (Yun Zheng)](#yun-zheng) on 3/15
     - [The HI Asymmetry of Galaxies (Pei Zuo)](#pei-zuo) and [(Dong Yang)](#dong-yang) on 3/22
     - [Role of Major Mergers in triggering luminous AGNs (Dongyao Zhao)](#dongyao-zhao) on 3/29
-    - [Researching the structure of accretion disk and BLR of AGN with Reverberation mapping. (Qinchun Ma)](#qinchun-ma) on 4/5
+    - [Researching the structure of accretion disk and BLR of AGN with Reverberation mapping. (Qinchun Ma)](#qinchun-ma) on 4/12
 
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
