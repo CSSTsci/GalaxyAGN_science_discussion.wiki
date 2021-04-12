@@ -49,7 +49,6 @@ Both two parallel sessions shall finish its topic review in no more than 45 minu
     * TBD     : Morphology, structure and kinematics & Quasar survey
     * TBD     : Morphology, structure and kinematics & Measure the masses of AGN host galaxies: methods and uncertainties
     * TBD     : Morphology, structure and kinematics & Measure the masses of AGN host galaxies: methods and uncertainties
-    * 
     * Environmental effects (TBD), Feedback of baryons and black holes (TBD) & Photo-z (TBD)
 
 
