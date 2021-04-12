@@ -43,10 +43,14 @@ Both two parallel sessions shall finish its topic review in no more than 45 minu
 
   * Both captains need to book a tencentmeeting room for their parallel sessions, and one of the captains will be responsible for sending the meeting room address to all participants.
 
-  * Schedule: 
-    * Morphology, structure and kinematics & Quasar survey (April 19th)
-    * Measure the masses of AGN host galaxies: methods and uncertainties & Environmental effects (TBD)
-    * Feedback of baryons and black holes & Photo-z (TBD)
+  * Schedule for the parallel panels: 
+    * April 19: Morphology, structure and kinematics & Quasar survey 
+    * April 26: Morphology, structure and kinematics & Quasar survey 
+    * TBD     : Morphology, structure and kinematics & Quasar survey
+    * TBD     : Morphology, structure and kinematics & Measure the masses of AGN host galaxies: methods and uncertainties
+    * TBD     : Morphology, structure and kinematics & Measure the masses of AGN host galaxies: methods and uncertainties
+    * 
+    * Environmental effects (TBD), Feedback of baryons and black holes (TBD) & Photo-z (TBD)
 
 
 * ### Project Introduction
