@@ -45,8 +45,8 @@ Both two parallel sessions shall finish its topic review in no more than 45 minu
 
   * Schedule: 
     * Morphology, structure and kinematics & Quasar survey (April 19th)
-    * Measure the masses of AGN host galaxies: methods and uncertainties & Environmental effects (April 26th)
-    * Feedback of baryons and black holes & Photo-z (May 10th)
+    * Measure the masses of AGN host galaxies: methods and uncertainties & Environmental effects (TBD)
+    * Feedback of baryons and black holes & Photo-z (TBD)
 
 
 * ### Project Introduction
