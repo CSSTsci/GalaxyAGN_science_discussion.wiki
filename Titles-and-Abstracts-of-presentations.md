@@ -6,6 +6,13 @@
     - [Role of Major Mergers in triggering luminous AGNs (Dongyao Zhao)](#dongyao-zhao) on 3/29
     - [Researching the structure of accretion disk and BLR of AGN with Reverberation mapping. (Qinchun Ma)](#qinchun-ma) on 4/12
 
+- [Kinematics and the relationship among these three properties (Subtopic of topic a: Morphology, Structure and Kinematic)](#kinematics-and-the-relationship-among-these-three-properties-subtopic-of-topic-a--morphology-structure-and-kinematic)
+  - [Formation and evolution of weakly-rotating, diffuse stellar structures in galaxies (Min Du)](#min-du) on 4/19
+  - [The formation of fast and slow rotators as seen by simulations and observations (Bitao Wang)](#bitao-wang) on 4/26
+  - [The fall relation (Juan)](#juan) on 5/3
+  - [Molecular gas outflows in nearby galaxies (Qinyue Fei)](#qinyue-fei) on 5/10
+  - [Gas inflows and outflows through the CGM (Hangyuan Li)](#hangyuan-li) on 5/17
+
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
 ### Hua Gao
@@ -63,3 +70,36 @@ Abstract: The reverberation mapping (RM) uses the time lag between continuum and
 5. Supermassive black holes with high accretion rates in active galactic nuclei. XI. Accretion disk reverberation mapping of Mrk 142. [https://arxiv.org/abs/2005.03685]
 6. Intensive disc-reverberation mapping of Fairall 9: 1st year of Swift & LCO monitoring. [https://arxiv.org/abs/2008.02134]
 
+
+
+## Kinematics and the relationship among these three properties (Subtopic of topic a: Morphology, Structure and Kinematic)
+
+
+### Min Du
+
+Title: Formation and evolution of weakly-rotating, diffuse stellar structures in galaxies
+
+Abstract: I will give an overview of the properties and current theories of weakly-rotating, diffuse stellar structures in galaxies, including both stellar halos and the envelopes of elliptical galaxies. I will introduce why the accretion of stellar components via minor/major mergers and tidal stripping is important. The clues provided by both observations and simulations will be shown. The disagreements and challenges from simulations will be discussed. Some new insights from the kinematic decomposition of TNG galaxies will also be presented.
+
+
+### Bitao Wang
+Title: The formation of fast and slow rotators as seen by simulations and observations
+
+Abstract: The kinematics of galaxies holds valuable information about their formation histories. As a first step, galaxies can be classified into fast and slow rotators according to the ratio of ordered to random motion. In this review, I would like to share with you mainly what I learned from simulations about how fast and slow rotators are formed. Because not all simulations produce sensible results, key observations of galaxy kinematics will be brought for comparison.
+
+### Juan
+Title: The fall relation. 
+
+Abstract: In this talk I will review the relation between the specific stellar angular momentum and stellar mass in galaxies,  the "Fall relation". With a normalization that depends on galaxy morphological type, increasing from early- to late-type galaxies, the Fall relation represents a key benchmark for models of galaxy evolution in a Lambda-CDM framework.
+
+### Qinyue Fei
+
+Title: Molecular gas outflows in nearby galaxies
+
+Abstract: Molecular gas outflows are a common occurrence in galaxies. They can operate over the full extent of host galaxies, from the central region (few pc) to the whole galaxy (~kpc). These energetic galactic winds not only represent the feedbacks of star forming activity, the material carried by them are also used to form stars, which can contribute to the formation and evolution of galaxy. The feedback can (at least partially) explain the formation of so called 'red-and-dead' galaxies in present-day universe. What's more, the outflows can also be contributed by active galactic nuclei (AGN), and there are some suggestions that outflows/winds/jets may also regulate SMBH and growth and link it to the host galaxy. The identification and resolving of molecular outflows has now been possible for local galaxies, thanks to the application of synthesis imaging, high-sensitivity and high-angular resolution observations through interferometry array, i.e., ALMA, NOEMA. In this talk I will introduce some observations of molecular outflows in nearby star forming galaxies traced by CO transitions. Some studies of scaling relations between outflows and properties of host galaxies and AGNs suggest that although starbursts are effective in powering massive molecular outflows, the presence of AGN may strongly enhance such outflows, and therefore have a profound feedback effect on the evolution of galaxies.
+
+### Hangyuan Li
+
+Title : Gas inflows and outflows through the CGM
+
+Abstract : The circumgalactic medium (CGM) of a galaxy is a vast gaseous halo located at the interface between the intergalactic medium (IGM) and the interstellar medium (ISM). It plays an important role in regulating gas flows in and out of galaxies, and provides the gas resvervoir for accretion onto the galaxy and the repository for the expelled gas. Recent studies show that galaxies accrete gas from the CGM through both hot and cold accretion, and the metal-rich outflows recycle through the CGM and mix with the accreting metal-poor IGM. In this talk I'll briefly introduce the gas inflows and outflows through the CGM. I'll also talk about some basic properties (mass, metallicites, etc.) and possible origins of the CGM, and how they can be explained by such gas flows. Finally I'll talk about the relationship between the CGM and the ISM.
