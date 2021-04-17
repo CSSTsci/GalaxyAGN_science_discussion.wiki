@@ -15,8 +15,8 @@
 
 - [Quasar survey](#Quasar-survey)
   - [A Brief History of Quasar Surveys (Yongjung Kim)](#Yongjung-Kim)
-  - [Yuxuan Pang](#Yuxuan-Pang)
-  - [Zhiwei Pan](#Zhiwei-Pan)
+  - [Quasar Selection Methods (Yuxuan Pang)](#Yuxuan-Pang)
+  - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu)
 
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
