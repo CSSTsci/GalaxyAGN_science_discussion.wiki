@@ -13,6 +13,11 @@
   - [Molecular gas outflows in nearby galaxies (Qinyue Fei)](#qinyue-fei) on 5/10
   - [Gas inflows and outflows through the CGM (Hangyuan Li)](#hangyuan-li) on 5/17
 
+- [Quasar survey](#Quasar-survey)
+  - [A Brief History of Quasar Surveys (Yongjung Kim)](#Yongjung-Kim)
+  - [Yuxuan Pang](#Yuxuan-Pang)
+  - [Zhiwei Pan](#Zhiwei-Pan)
+
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
 ### Hua Gao
@@ -103,3 +108,30 @@ Abstract: Molecular gas outflows are a common occurrence in galaxies. They can o
 Title : Gas inflows and outflows through the CGM
 
 Abstract : The circumgalactic medium (CGM) of a galaxy is a vast gaseous halo located at the interface between the intergalactic medium (IGM) and the interstellar medium (ISM). It plays an important role in regulating gas flows in and out of galaxies, and provides the gas resvervoir for accretion onto the galaxy and the repository for the expelled gas. Recent studies show that galaxies accrete gas from the CGM through both hot and cold accretion, and the metal-rich outflows recycle through the CGM and mix with the accreting metal-poor IGM. In this talk I'll briefly introduce the gas inflows and outflows through the CGM. I'll also talk about some basic properties (mass, metallicites, etc.) and possible origins of the CGM, and how they can be explained by such gas flows. Finally I'll talk about the relationship between the CGM and the ISM.
+
+
+## Quasar Survey  
+
+### Yongjung Kim
+
+Title: A Brief History of Quasar Surveys
+
+Abstract: Over the past half-century, since the first discovery of quasars, about a million quasars have been discovered so far through various observational surveys. These quasars allowed us to understand the growth of supermassive black holes along cosmic time and lay the foundation for observational cosmology together with the formation of galaxies and halos. In this talk, I will summarize the past remarkable quasar surveys, especially for the optical quasars that are related to the upcoming CSST survey. Furthermore, I will discuss what questions still remain and what problems CSST can solve with other future telescopes.
+
+### Yuxuan Pang
+
+Title: Quasar Selection Methods
+
+Abstract: Since 1980s, a large number of quasars have been discovered by various surveys. Appeared as point sources, quasars are selected with multi-band data because they have bright SEDs with large wavelength coverage. Quasars can be found with UV-optical data because of their typical power law continuum from the accretion disk, and they can be found with infrared data due to their power-law SEDs and the contribution from the hot dust. X-ray and radio data also provide efficient ways for finding quasars. In addition, quasars can be selected with their near-zero proper motions and long-term variability. From a different perspective, as more and more quasars are found by SDSS and other surveys, the quasar selection methods have changed from classic color cuts to more data-orientated methods including PDF, KNN and other ML algorithms. In this talk, I will briefly review these selection methods’ principle and applications. I will also discuss about the advantages and disadvantages of these selection methods as well as their potential for future surveys.
+
+### Zhiwei Pan
+
+Title: The Quasar Luminosity Function
+
+Abstract: The quasar luminosity function (QLF) describes the comoving number density of quasars as a function of luminosity and redshift, which is helpful for studying the evolution of quasars and their central super massive black holes. In this talk, I will firstly introduce the definition, the calculation, and the significance of QLF. Then I’d like to review the history and current status of QLF studying from low redshift to high redshift. Different shapes of QLF such as the double power-law and different evolution patterns such as pure density evolution (PDE) will be focused on in this section. Finally, from the perspective of theory, I will discuss how to interpret the form and evolution of QLF. 
+
+### Jin Wu
+
+Title: The Quasar Black hole mass Function 
+
+Abstract:  The black hole mass function (BHMF) is the comoving number density of black holes as a function of black hole  mass and redshift. It is one of the primary empirical tools available for mapping the growth of supermassive black holes and for constraining theoretical models of their evolution. In this talk, I will introduce the methods for estimating the black hole mass function and the black hole mass estimator used in each method. I will review the current results of BHMF measurements and discuss the trend of accretion activity among the SMBH population. At last, I will discuss the CSST slitless spectroscopy and how it can contribute to the measurements of BHM and BHMF.
