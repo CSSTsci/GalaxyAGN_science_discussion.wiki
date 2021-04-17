@@ -14,9 +14,9 @@
   - [Gas inflows and outflows through the CGM (Hangyuan Li)](#hangyuan-li) on 5/17
 
 - [Quasar survey](#Quasar-survey)
-  - [A Brief History of Quasar Surveys (Yongjung Kim)](#Yongjung-Kim)
-  - [Quasar Selection Methods (Yuxuan Pang)](#Yuxuan-Pang)
-  - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu)
+  - [A Brief History of Quasar Surveys (Yongjung Kim)](#Yongjung-Kim) on 4/19
+  - [Quasar Selection Methods (Yuxuan Pang)](#Yuxuan-Pang) on 4/26
+  - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu) on 5/3 (possible postponement due to the holiday)
 
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
