@@ -10,7 +10,7 @@
   - [Formation and evolution of weakly-rotating, diffuse stellar structures in galaxies (Min Du)](#min-du) on 4/19
   - [The formation of fast and slow rotators as seen by simulations and observations (Bitao Wang)](#bitao-wang) on 4/26
   - [The fall relation (Juan)](#juan) on 5/3
-  - [Molecular gas outflows in nearby galaxies (Qinyue Fei)](#qinyue-fei) on 5/10
+  - [Molecular gas outflows in low redshift galaxies (Qinyue Fei)](#qinyue-fei) on 5/10
   - [Gas inflows and outflows through the CGM (Hangyuan Li)](#hangyuan-li) on 5/17
 
 - [Quasar survey](#Quasar-survey)
@@ -99,9 +99,9 @@ Abstract: In this talk I will review the relation between the specific stellar a
 
 ### Qinyue Fei
 
-Title: Molecular gas outflows in nearby galaxies
+Title: Molecular gas outflows in low redshift galaxies
 
-Abstract: Molecular gas outflows are a common occurrence in galaxies. They can operate over the full extent of host galaxies, from the central region (few pc) to the whole galaxy (~kpc). These energetic galactic winds not only represent the feedbacks of star forming activity, the material carried by them are also used to form stars, which can contribute to the formation and evolution of galaxy. The feedback can (at least partially) explain the formation of so called 'red-and-dead' galaxies in present-day universe. What's more, the outflows can also be contributed by active galactic nuclei (AGN), and there are some suggestions that outflows/winds/jets may also regulate SMBH and growth and link it to the host galaxy. The identification and resolving of molecular outflows has now been possible for local galaxies, thanks to the application of synthesis imaging, high-sensitivity and high-angular resolution observations through interferometry array, i.e., ALMA, NOEMA. In this talk I will introduce some observations of molecular outflows in nearby star forming galaxies traced by CO transitions. Some studies of scaling relations between outflows and properties of host galaxies and AGNs suggest that although starbursts are effective in powering massive molecular outflows, the presence of AGN may strongly enhance such outflows, and therefore have a profound feedback effect on the evolution of galaxies.
+Abstract: Molecular gas outflows are a common occurrence in galaxies. They can operate over the full extent of host galaxies, from the central region (few pc) to the whole galaxy (~kpc). These energetic galactic winds not only represent the feedbacks of star forming activity, the material carried by them are also used to form stars, which can contribute to the formation and evolution of galaxy. The feedback can (at least partially) explain the formation of so called 'red-and-dead' galaxies in present-day universe. What's more, the outflows can also be contributed by active galactic nuclei (AGN), and there are some suggestions that outflows/winds/jets may also regulate SMBH and growth and link it to the host galaxy. The identification and resolving of molecular outflows has now been possible for local galaxies, thanks to the application of synthesis imaging, high-sensitivity and high-angular resolution observations through interferometry array, e.g., ALMA. In this talk I will introduce some observations of molecular outflows in low redshift star forming galaxies traced by CO transitions. Some studies of scaling relations between outflows and properties of host galaxies and AGNs suggest that although starbursts are effective in powering massive molecular outflows, the presence of AGN may strongly enhance such outflows, and therefore have a profound feedback effect on the evolution of galaxies.
 
 ### Hangyuan Li
 
