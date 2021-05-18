@@ -11,7 +11,7 @@
   - [The formation of fast and slow rotators as seen by simulations and observations (Bitao Wang)](#bitao-wang) on 4/26
   - [The fall relation (Juan)](#juan) on 5/3
   - [Molecular gas outflows in low redshift galaxies (Qinyue Fei)](#qinyue-fei) on 5/10
-  - [Gas inflows and outflows through the CGM (Hangyuan Li)](#hangyuan-li) on 5/17
+  - [Gas inflows and outflows through the CGM (Hangyuan Li)](#hangyuan-li) on 5/24
 
 - [Quasar survey](#Quasar-survey)
   - [A Brief History of Quasar Surveys (Yongjung Kim)](#Yongjung-Kim) on 4/19
