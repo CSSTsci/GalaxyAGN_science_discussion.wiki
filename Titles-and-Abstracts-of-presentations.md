@@ -164,7 +164,7 @@ Abstract: For type-I AGNs, the stellar mass of host galaxy is difficult to measu
 
 Title: Dust and gas mass at z~6 revealed by (sub)millimeter observations
 
-Abstract: During the past two decades, (sub)millimeter observations towards quasars at z~6 have uncovered the massive dust and gas contents in the host galaxies of the earliest SMBH-galaxy systems. In this talk, I will review the gas and dust mass estimates for z~6 quasars based on observations of the continuum, CO and fine structure lines e.g., [CII], [OI], and [CI]. Comparisons between the high-z quasars and local (U)LIRGs/starburst galaxies will also be discussed.
+Abstract: During the past two decades, (sub)millimeter observations towards quasars at redshift 6 have uncovered the massive dust and gas contents in the host galaxies of the earliest SMBH-galaxy systems. In this talk, I will review the gas and dust mass estimates for z~6 quasars based on observations of the continuum, CO and fine structure lines e.g., [CII], [OI], and [CI]. Comparisons between the high-z quasars and local (U)LIRGs/starburst galaxies will also be discussed.
 
 ### Yuanqi Liu
 
