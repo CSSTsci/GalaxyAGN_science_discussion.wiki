@@ -20,7 +20,7 @@
 
 - [Measure the mass of AGN host galaxies: methods and uncertainties](#Measure-the-mass-of-AGN-host-galaxies:-methods-and-uncertainties)
   - [ Spectral fitting of the AGN host galaxies (Junjie Jin)](#Junjie-Jin) on 5/24
-  - [Measure the stellar mass of type-I AGN by 2D image decomposition (Xiaotong Feng)] (#Xiaotong-Feng) on 5/31
+  - [Measure the stellar mass of type-I AGN by 2D image decomposition (Xiaotong Feng)]  on 5/31
   - [dust and gas mass at z~6 revealed by (sub)millimeter observations (Jianan Li)] (#Jianan-Li) on 6/7
   - [Measure the dynamical mass of AGN host galaxies (Yuanqi Liu)] (#Yuanqi-Liu)
  on 6/21
