@@ -21,12 +21,12 @@
 - [Measure the mass of AGN host galaxies: methods and uncertainties](#Measure-the-mass-of-AGN-host-galaxies:-methods-and-uncertainties)
   - [ Spectral fitting of the AGN host galaxies (Junjie Jin)](#Junjie-Jin) on 5/24
   - [Measure the stellar mass of type-I AGN by 2D image decomposition (Xiaotong Feng)](#Xiaotong-Feng)  on 5/31
-  - [dust and gas mass at z~6 revealed by (sub)millimeter observations (Jianan Li)] (#jianan-li) on 6/7
-  - [Measure the dynamical mass of AGN host galaxies (Yuanqi Liu)] (#Yuanqi-Liu)
+  - [dust and gas mass at z~6 revealed by (sub)millimeter observations (Jianan Li)](#Jianan-Li) on 6/7
+  - [Measure the dynamical mass of AGN host galaxies (Yuanqi Liu)](#Yuanqi-Liu)
  on 6/21
-  - [The Relationships Between the Different AGN Host Galaxies Mass and Other Parameters (Qiong Li)] (#Qiong-Li) on 6/28
-  - [Masses of AGN host galaxies estimated from SED fitting (Mingyang Zhuang)] (#Mingyang-zhuang) on 7/5
-  - [Mass components in galaxy simulation] (#Changhao-Chen) on 7/12
+  - [The Relationships Between the Different AGN Host Galaxies Mass and Other Parameters (Qiong Li)](#Qiong-Li) on 6/28
+  - [Masses of AGN host galaxies estimated from SED fitting (Mingyang Zhuang)](#Mingyang-zhuang) on 7/5
+  - [Mass components in galaxy simulation](#Changhao-Chen) on 7/12
 
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
