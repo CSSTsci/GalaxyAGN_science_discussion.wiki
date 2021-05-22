@@ -18,6 +18,11 @@
   - [Quasar Selection Methods (Yuxuan Pang)](#Yuxuan-Pang) on 4/26
   - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu) on 5/3 
 
+- [Measure the mass of AGN host galaxies: methods and uncertainties](#Measure the mass of AGN host galaxies: methods and uncertainties)
+  - [ Spectral fitting of the AGN host galaxies (Junjie Jin)](#Junjie Jin) on 5/24
+  
+
+
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
 ### Hua Gao
@@ -135,3 +140,11 @@ Abstract: The quasar luminosity function (QLF) describes the comoving number den
 Title: The Quasar Black hole mass Function 
 
 Abstract:  The black hole mass function (BHMF) is the comoving number density of black holes as a function of black hole  mass and redshift. It is one of the primary empirical tools available for mapping the growth of supermassive black holes and for constraining theoretical models of their evolution. In this talk, I will introduce the methods for estimating the black hole mass function and the black hole mass estimator used in each method. I will review the current results of BHMF measurements and discuss the trend of accretion activity among the SMBH population. At last, I will discuss the CSST slitless spectroscopy and how it can contribute to the measurements of BHM and BHMF.
+
+## Measure the mass of AGN host galaxies: methods and uncertainties
+
+### Junjie Jin
+
+Title: Spectral fitting of the AGN host galaxies
+
+Abstract: The spectral synthesis method is invaluable to study galaxies. They provide means to extract stellar masses, stellar ages, star formation histories, chemical enrichment, and dust content of galaxies from their spectra. In this talk I will give a brief introduction of spectral synthesis method and their application to active galactic nucleus (AGNs) host galaxies, as well as the problems in this application. At last, I will talk about some related works as examples to show the usage of this method.
