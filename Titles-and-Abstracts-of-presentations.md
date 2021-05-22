@@ -18,7 +18,7 @@
   - [Quasar Selection Methods (Yuxuan Pang)](#Yuxuan-Pang) on 4/26
   - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu) on 5/3 
 
-- [Measure the mass of AGN host galaxies: methods and uncertainties](#group 3)
+- [Measure the mass of AGN host galaxies: methods and uncertainties]
   - [ Spectral fitting of the AGN host galaxies (Junjie Jin)](#Junjie-Jin) on 5/24
   
 
