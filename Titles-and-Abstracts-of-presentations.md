@@ -20,8 +20,13 @@
 
 - [Measure the mass of AGN host galaxies: methods and uncertainties](#Measure-the-mass-of-AGN-host-galaxies:-methods-and-uncertainties)
   - [ Spectral fitting of the AGN host galaxies (Junjie Jin)](#Junjie-Jin) on 5/24
-  
-
+  - [Measure the stellar mass of type-I AGN by 2D image decomposition (Xiaotong Feng)] (#Xiaotong-Feng) on 5/31
+  - [dust and gas mass at z~6 revealed by (sub)millimeter observations (Jianan Li)] (#Jianan-Li) on 6/7
+  - [Measure the dynamical mass of AGN host galaxies (Yuanqi Liu)] (#Yuanqi-Liu)
+ on 6/21
+  - [The Relationships Between the Different AGN Host Galaxies Mass and Other Parameters (Qiong Li)] (#Qiong-Li) on 6/28
+  - [Masses of AGN host galaxies estimated from SED fitting (Mingyang Zhuang)] (#Mingyang-zhuang) on 7/5
+  - [Mass components in galaxy simulation] (#Changhao-Chen) on 7/12
 
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
@@ -148,3 +153,39 @@ Abstract:  The black hole mass function (BHMF) is the comoving number density of
 Title: Spectral fitting of the AGN host galaxies
 
 Abstract: The spectral synthesis method is invaluable to study galaxies. They provide means to extract stellar masses, stellar ages, star formation histories, chemical enrichment, and dust content of galaxies from their spectra. In this talk I will give a brief introduction of spectral synthesis method and their application to active galactic nucleus (AGNs) host galaxies, as well as the problems in this application. At last, I will talk about some related works as examples to show the usage of this method.
+
+### Xiaotong Feng
+
+Title: Measure the stellar mass of type-I AGN by 2D image decomposition
+
+Abstract: For type-I AGNs, the stellar mass of host galaxy is difficult to measure using imaging. Because the host galaxy is faint and there is contamination from the bright nucleus. To get a robust measurement of stellar mass, we need two-dimensional (2D) image decomposition. This requires high spatial resolution imaging which is often achieved with the Hubble Space Telescope(HST). In this talk, I will introduce the method to decompose the AGN host galaxy. This includes some details such as the treatment of PSF, the principal structural components (e.g., bulge, bar, disk) and different mass-to-light ratio(M/L).
+
+### Jianan Li
+
+Title: Dust and gas mass at z~6 revealed by (sub)millimeter observations
+
+Abstract: During the past two decades, (sub)millimeter observations towards quasars at z~6 have uncovered the massive dust and gas contents in the host galaxies of the earliest SMBH-galaxy systems. In this talk, I will review the gas and dust mass estimates for z~6 quasars based on observations of the continuum, CO and fine structure lines e.g., [CII], [OI], and [CI]. Comparisons between the high-z quasars and local (U)LIRGs/starburst galaxies will also be discussed.
+
+### Yuanqi Liu
+
+Title: Measure the dynamical mass of AGN host galaxies
+
+Abstract: Dynamical mass estimate is essential in studying BH—host-galaxy scaling relations, which indicates the co-evolution of BH and host galaxy. Dynamical mass are clearly described as M_dyn = (RV^2)/G, which can be constrained with stellar and gas dynamical detections. In this talk, I would introduce the method to measure dynamical mass through gas observations. In local group, HI observations provide details for measure dynamical mass as HI is one of the best tracer of galaxy rotation. At redshift 6, the dynamical mass can be constrained through CII or CO observations resolved with ALMA. The uncertainty and future modification will also be discussed.
+
+### Qiong Li
+
+Title: The Relationships Between the Different AGN Host Galaxies Mass and Other Parameters 
+
+Abstract: Active galactic nuclei (AGNs) represent the growth phases of the supermassive black holes in the center of almost every galaxy. In this talk, we will introduce the connections between the different AGN host galaxies mass, and the relationship between galaxies mass and other important parameters, such as: star-formation rate and gas mass, the galaxies mass and luminosities, mass–metallicity relation etc. These empirical findings describe a picture in which the AGN host galaxies are built by a cooperation between merging, black-hole fueling, and feedback from AGNs.
+
+### Mingyang Zhuang
+
+Title: Masses of AGN host galaxies estimated from SED fitting
+
+Abstract:Tight relations found between masses of super massive black holes (SMBHs) and properties of their host galaxies, such as bulge masses and velocity dispersions, suggest that they may coevolve with each other. However, when SMBH is rapidly accreting (active galactic nucleus; AGN), the tremendous energy output from the accretion disk can dominate the observed spectral energy distributions of the entire galaxy, making it difficult to robustly measure the mass of its host galaxy. Fortunately, the intrinsic difference in energy powering mechanism at rest-frame optical and near-infrared wavelength between AGNs and stars makes it possible to separate contributions to the total observed SED from each component. I will briefly introduce the methodology and popular codes to perform SED fitting, decompose stellar emission and measure stellar mass.
+
+### Changhao Chen
+
+Title: Mass components in galaxy simulation
+
+Abstract: The different mass component of galaxies as well as their relative abundance plays an important role in the formation and evolution of galaxies. Three major mass components, e.g. dust, gas and stellar mass, contribute to galaxy evolution in different schemes. Dust grains act as not only a major coolant in galaxy formation, but also catalyst of molecular hydrogen production which is also the main component of the original gas cloud. Gas mass, together with stellar mass, affects galaxy star formation activities and its quenching mechanism. In addition, different mass components fuels the central black hole, which results in AGN activities that in turn affects the host through feedback processes such as winds and outflows. Recent study also shows that dust could be one of the driven factors for AGN outflow; Through out the introduction, we will approach this topic from a simulation scenario. We will first discuss different methods for stellar mass measurement in galaxy evolution simulations. The three critical components as well as their major roles in galaxy simulation will be discussed afterwards. Finally, we will present a comparison between the simulated and observed results.
