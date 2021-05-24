@@ -54,7 +54,7 @@ Both two parallel sessions shall finish its topic review in no more than 45 minu
 
 * ### Project Introduction
 
-  * Schedule: Hangyuan (March 1st), Mingyang (March 8th), XXX (March 15th), Niankun (March 22th), Jianan (March 29th), Dewang (April 5th), Yun, Chao Ma, Juan, Shangguan, Pei Zuo, Cheqiu, Hua Gao, Jin, Siyue, Peixin, Hassen, Min Du, Kaixiang, Dingyi, Ravi, Chengpeng, Siwei Zou(May 10th), Weiwei Xu(May 17th), Jin Wu(May 31st), Yucheng Guo(June 7th), Yuanhang Ning(June 14th), Yongjung Kim(June 21st).
+  * Schedule: Hangyuan (March 1st), Mingyang (March 8th), XXX (March 15th), Niankun (March 22th), Jianan (March 29th), Dewang (April 5th), Yun, Chao Ma, Juan, Shangguan, Pei Zuo, Cheqiu, Hua Gao, Jin, Siyue, Peixin, Hassen, Min Du, Kaixiang, Dingyi, Ravi, Chengpeng, Siwei Zou(May 10th), Weiwei Xu(May 17th), Yucheng Guo(June 7th), Yuanhang Ning(June 14th), Yongjung Kim(June 21st), Jin Wu(June 28th).
 
   * The presenter can either use it as an opportunity to start a new project (开题报告), or give a comprehensive introduction of his/her on-going project. In either case, the content of the talk need to present a self-consistent and complete picture of the project, including the elements of "what, why, how". In other words, the presenter need to view it as a formal conference presentation, instead of the "casual talks" given in traditional group meetings which might be full of technical details that are uninteresting to most people. The goal is for you to practice telling an interesting and convincing story of one's project.
 
