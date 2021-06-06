@@ -27,6 +27,17 @@
   - [The Relationships Between the Different AGN Host Galaxies Mass and Other Parameters (Qiong Li)](#Qiong-Li) on 6/28
   - [Masses of AGN host galaxies estimated from SED fitting (Mingyang Zhuang)](#Mingyang-zhuang) on 7/5
 
+- [Environmental effects on galaxies](#environmental-effects-on-galaxies)
+  - [The diverse evolutionary pathways of post-starburst galaxies and possible influence of environment (Lulu Zhang)](#Lulu-Zhang) on 5/31
+  - [How does the dense environment stop the star formation of galaxies? (Weiwei Xu)](#Weiwei-Xu) on 6/7
+  - [Cluster environmental effects on the galaxy morphology transformation (Chao Ma)](#Chao-Ma) on 6/21
+  - [Structures in Disk Galaxies affected by Environmental Effects (Zezhong Liang)](#Zezhong-Liang) on 6/28
+  - [The evolutionary path and properties of red spiral galaxies (Yang Li)](#Yang-Li)
+  - [Metallicity-environment dependencies between central massive galaxy and satellite galaxies (Siwei Zou)](#Siwei-Zou)
+  - [metallicity in interacting galaxies (Shun Wang)](#Shun-Wang)
+  - [HI deficient galaxies (Yuchen Liu)](#Yuchen-Liu)
+  - [Environmental effects on the cold gas content of dwarf galaxies (Bumhyun Lee)](#Bumhyun-Lee)
+
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
 ### Hua Gao
@@ -182,3 +193,62 @@ Abstract: Active galactic nuclei (AGNs) represent the growth phases of the super
 Title: Masses of AGN host galaxies estimated from SED fitting
 
 Abstract:Tight relations found between masses of super massive black holes (SMBHs) and properties of their host galaxies, such as bulge masses and velocity dispersions, suggest that they may coevolve with each other. However, when SMBH is rapidly accreting (active galactic nucleus; AGN), the tremendous energy output from the accretion disk can dominate the observed spectral energy distributions of the entire galaxy, making it difficult to robustly measure the mass of its host galaxy. Fortunately, the intrinsic difference in energy powering mechanism at rest-frame optical and near-infrared wavelength between AGNs and stars makes it possible to separate contributions to the total observed SED from each component. I will briefly introduce the methodology and popular codes to perform SED fitting, decompose stellar emission and measure stellar mass.
+
+
+##Environmental effects on galaxies
+
+### Lulu Zhang
+
+Title: The diverse evolutionary pathways of post-starburst galaxies and possible influence of environment
+
+Abstract: Post-starburst galaxies (PSBs), also called “E+A” or “K+A” galaxies, are a kind of galaxies that have ended star formation within the last Gyr or so. Such galaxies are traditionally identified by their spectral features, which show very weak or no ionized emission lines (e.g., Ha, [O II]), indicating no O and B stars, but strong Balmer absorption lines and other metallic absorption lines (e.g., Ca, K), indicating the presence of A stars and older K stars. The elliptical morphology and other galaxy properties (i.e., Sersic index distribution, kinematics and the elemental abundances) suggest that PSBs are likely progenitors of earlytype galaxies. Furthermore, PSBs are proposed to be undergoing a transformation stage of galaxies that link so called “blue cloud” and “red sequence”, and hence they are crucial to the understanding of galaxy bimodality. However, how such transformation happens is still on debate, with environmental effect like ram pressure stripping, mergers as possible candidate mechanisms. This Topic Review will give an introduction about the physical properties of PSBs, especially the environmental effect on its formation.
+
+### Weiwei Xu
+
+Title: How does the dense environment stop the star formation of galaxies?
+
+Abstract: The striking variation in the stellar populations of galaxies in different environments clearly indicates the importance of such environmental influences on star formation. Galaxy clusters are dominated by passive galaxy populations, and are continuously growing through the accretion of galaxies and groups from the field, which are actively star-forming. This starforming activity must be quenched during the assimilation of the galaxies into the cluster. This transformation is a key process in creating the environmental dependence of galaxy properties. Firstly, I will introduce and compare the properties of galaxies located in different environment, including in cluster, in filament and in the field. Then, I will discuss the possible physical mechanism responsible for the characteristics difference, such as ram pressure, galaxy-galaxy collisions, and suffocation.
+
+### Chao Ma
+
+Title: Cluster environmental effects on the galaxy morphology transformation
+
+Abstract: Massive galaxy clusters are excellent laboratories to probe environmental effects on the galaxy physical and structural properties. It is well known that the cluster galaxies properties are starkly different from those in the field. In nearby clusters, galaxy populations are dominated by early-type galaxies (ETGs), while star-forming late-type galaxies (LTGs) fraction are highly suppressed, i.e., the so-called morphology-density relation. With the help of deep HST observation, clusters at intermedia-redshift contain much higher fraction of blue spirals than nearby clusters, but the S0 fraction is proportionally decreased (Butcher-Oemler effect). In order to reach the excess S0 populations seen in present-day clusters, the spiral- S0 transformations should continuously happen with redshift, under the influence of clusterspecific environmental processes.
+In this review, I will introduce the famous morphology-density relation and spiral-S0 transformation that exclusively occur in rich clusters. Then I will summarize the possible physical mechanisms leading to these two phenomena, as well as the supporting observational evidences.
+
+### Zezhong Liang
+
+Title: Structures in Disk Galaxies affected by Environmental Effects
+
+Abstract : It still remains a subject of debate whether Environmental effects play a significant row in affecting the structures of galaxies. A number of mechanisms, e.g. tidal interactions, minor mergers, and hydrodynamical interactions such as ram-pressure stripping, are considered to be able to affect the outermost of galactic disks, which is relatively weakly bounded, leading to change of break properties, unwinding of spiral arms, etc. Recent studies are providing observational evidence for influence of environmental effects on galactic structures, albeit incongruent conclusions. In this talk I'll focus on the role of environmental on affecting galactic structures in disk galaxies. I'll briefly introduce some of the theoretical and simulation results and some recent observational evidence.
+
+### Yang Li
+
+Title: The evolutionary path and properties of red spiral galaxies
+
+Abstract: The population of galaxies which have red color and late-type morphology are rare in local universe. The existence of massive red spiral galaxies challenges the scenario that galaxy quenching must be in company with the morphological transformation. Many efforts have been invested in understanding the origin of red spirals by studying their stellar populations, structures, kinematics and environments et al. It is generally established that red spiral galaxies are distinct from blue spiral galaxies in many aspects. Compared to blue spirals, red spirals have more concentrated light distribution and an enhanced fraction of bars, and they are found preferentially in environment of intermediate density and dominated by LINER-like emission. One of the possible scenarios which explains the red-spiral galaxies is that red-spiral galaxies are accreted on to massive haloes as blue spirals, after which their outer halo gas reservoirs are stripped by environmental effects without transforming their morphology, and quench the star formation. Transition of morphology of red spiral galaxies may be caused by mergers or their spontaneous dynamical evolution. A possible population of red early type spirals is also suggested to be the link between red spirals and red ellipticals. I will talk about several works and their conclusions on red spiral galaxy evolution, including
+their studies about structural components, SFHs, morphological types and environmental effects of the red spirals.
+
+### Siwei Zou
+
+Title: Metallicity-environment dependencies between central massive galaxy and satellite galaxies
+
+Abstract: The empirical correlation between galaxy metallicity and its mass has been found in the observations from the local universe to the cosmic noon (z ~2), which is known as the mass-metallicity relation (MZR). Environmental effects affect the MZR more significantly for low mass galaxies than high mass galaxies (M > 10^10 M ☉). In a dense region, the central massive galaxy does not show a significant correlation with the environment, however, the satellite galaxies exhibit a significant metallicity dependence on the environment. Zoom-in hydrodynamical simulation also shows that the metal budgets in the circumgalactic medium of a central massive galaxy mainly come from the intergalactic medium and galactic winds rather than satellites. I will review the observations and simulations at 0< z < 2 to study the MZR between satellite galaxies and central massive galaxies, and how does this relation correlates with the gas fraction in the satellite galaxies and the stages of a galaxy merger.
+
+### Shun Wang
+
+Title: metallicity in interacting galaxies
+
+Abstract: Galaxy interactions are major actors in the theater of galaxy evolution and the impact of interactions on the chemical evolution and gas kinematics have become a subject of intense scrutiny. We review several studies that explain the flattened metallicity gradients and diluted central metallicity by radial inflow of low-metallicity gas in both observations and simulations. More recent studies have shown that the mass ratio and environment may also play an in-negligible role in the interplay between tidal interaction and metal dilution and star formation enhancement. These studies also consistently suggest that the effects of interaction are strongly dependent on the distance between the interacting galaxies and/or the merger stage. The observed deviation of tidal interacting galaxies off the fundamental metallicity relation (FMR) suggests that the evolution of interacting galaxies is not encoded in the FMR.
+
+### Yuchen Liu
+
+Title: HI deficient galaxies
+
+Abstract: The ISM of a spiral galaxy which mostly made of atomic hydrogen is likely to be larger than the optical disk at its radii. As the outer gas of spiral galaxies can be influenced by the external environment interactions, the HI emission can be a sensitive indicator of these effects. Observations have shown that the spiral galaxies in galaxy clusters have less average HI than galaxies in the field. In this talk, I will present the properties of HI deficient galaxies and the possible cause of these galaxies according to some observations and simulations. At last, I will briefly talk about the specific interactions which are important in these environments.
+
+### Bumhyun Lee
+
+Title: Environmental effects on the cold gas content of dwarf galaxies
+
+Abstract: The shallow gravitational potential of dwarf galaxies makes them more sensitive to environmental effects in a galaxy cluster, compared to massive galaxies in a galaxy cluster. Therefore, it is expected that the environmental processes can rapidly transform blue dwarfs into dwarf ellipticals by dramatically removing their ISM and quenching their star formation within a very short time scale. In this talk, I will introduce recent studies of the environmental effects on the cold gas content of dwarf galaxies.
