@@ -201,7 +201,7 @@ Title: Masses of AGN host galaxies estimated from SED fitting
 Abstract:Tight relations found between masses of super massive black holes (SMBHs) and properties of their host galaxies, such as bulge masses and velocity dispersions, suggest that they may coevolve with each other. However, when SMBH is rapidly accreting (active galactic nucleus; AGN), the tremendous energy output from the accretion disk can dominate the observed spectral energy distributions of the entire galaxy, making it difficult to robustly measure the mass of its host galaxy. Fortunately, the intrinsic difference in energy powering mechanism at rest-frame optical and near-infrared wavelength between AGNs and stars makes it possible to separate contributions to the total observed SED from each component. I will briefly introduce the methodology and popular codes to perform SED fitting, decompose stellar emission and measure stellar mass.
 
 
-##Environmental effects on galaxies
+## Environmental effects on galaxies
 
 ### Lulu Zhang
 
@@ -259,7 +259,7 @@ Title: Environmental effects on the cold gas content of dwarf galaxies
 
 Abstract: The shallow gravitational potential of dwarf galaxies makes them more sensitive to environmental effects in a galaxy cluster, compared to massive galaxies in a galaxy cluster. Therefore, it is expected that the environmental processes can rapidly transform blue dwarfs into dwarf ellipticals by dramatically removing their ISM and quenching their star formation within a very short time scale. In this talk, I will introduce recent studies of the environmental effects on the cold gas content of dwarf galaxies.
 
-##Feedback of baryons and black holes
+## Feedback of baryons and black holes
 
 ### RuancunLi
 
