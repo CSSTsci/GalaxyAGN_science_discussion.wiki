@@ -261,26 +261,26 @@ Abstract: The shallow gravitational potential of dwarf galaxies makes them more 
 
 ##Feedback of baryons and black holes
 
-###Ruancun-Li
+### RuancunLi
 
 Title: Connection between star formation and black hole accretion focusing on Type-I AGNs
 
 Abstract: The discovery in the past decade of tight correlations between the black hole mass and host spheroid properties implies that the supermassive black hole plays a critical role in galaxy formation. A recent study of nearby Type 1 AGNs found that, after removing the dependence of star formation rate (SFR) on molecular gas mass, star formation efficiency is strongly correlated with black hole accretion
 rate (Mdot), which can be interpreted as evidence of positive AGN feedback. However, some recent galactic scale hydrodynamical numerical simulations found that the time-integrated total effect of AGN feedback on star formation is negative. From the theoretical point of view, the discrepancy can originate from the different ``feedback mode” between simulations and real Type 1 AGNs. Additionally, the diversity of morphology of gas in galactic nuclei also complicates the attempts to make a correlation between SFR and Mdot. The cosmic ray-dominated jet and strong magnetic field around the black hole horizon are suggested also that have negative feedback on galaxy star formation.
 
-###Xiaoling-Yu
+### Xiaoling Yu
 
 Title: The major mechanism to drive turbulence in star-forming galaxies
 
 Abstract: High gas velocity dispersion seems to be a common feature of galaxies at high redshift. The supersonic velocity dispersion implies a highly turbulent interstellar medium (ISM) of distant galaxies. Theoretical and observational studies also suggest that gas of distant galaxies has larger random motions compared to that in low redshift galaxies. These highly turbulent motions may play a crucial role in star formation. Both external and internal mechanisms have been suggested to explain these highly turbulent motions. In this talk, I will briefly introduce the role of star formation feedback in the turbulent motions of star-forming galaxies. Combined with the existing theoretical models, I will also introduce some progress about the origin of turbulence in star-forming galaxies.
 
-###Siwei-Zou
+### Siwei Zou
 
 Title: Cold and molecular gas in the AGN-driven outflows of high-z massive galaxies
 
 Abstract: AGN feedback in the form of outflow is essential in the transition between massive star-forming galaxies into quiescent galaxies. Direct observations of outflows from AGN of chemical abundances near AGN will provide a stringent constraint on this transition phase. Not only Ionized gas but also massive molecular outflows at the scale of their host galaxies are detected in the multi-band spectra. Furthermore, AGN-driven winds redistribute the matter and heavy elements from galaxies to the circumgalactic medium (CGM). I will briefly review the AGN molecular outflow observations and their effects on the metallicity distribution in the CGM from simulations.
 
-###Yuanhang-Ning
+### Yuanhang Ning
 
 Title: Luminous Lyα emitters with AGN activities at moderate-high redshift
 
