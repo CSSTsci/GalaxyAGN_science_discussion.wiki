@@ -38,6 +38,12 @@
   - [HI deficient galaxies (Yuchen Liu)](#Yuchen-Liu)
   - [Environmental effects on the cold gas content of dwarf galaxies (Bumhyun Lee)](#Bumhyun-Lee)
 
+- [Feedback of baryons and black holes](#feedback-of-baryons-and-black-holes)
+  - [Connection between star formation and black hole accretion focusing on Type-I AGNs](#Ruancun-Li) on 7/12
+  - [The major mechanism to drive turbulence in star-forming galaxies](#Xiaolin-Yu) on 7/19
+  - [Cold and molecular gas in the AGN-driven outflows of high-z massive galaxies](#Siwei-Zou) on 7/26
+  - [Luminous Lyα emitters with AGN activities at moderate-high redshift](#Yuanhang-Ning) on 8/02
+
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
 ### Hua Gao
@@ -252,3 +258,30 @@ Abstract: The ISM of a spiral galaxy which mostly made of atomic hydrogen is lik
 Title: Environmental effects on the cold gas content of dwarf galaxies
 
 Abstract: The shallow gravitational potential of dwarf galaxies makes them more sensitive to environmental effects in a galaxy cluster, compared to massive galaxies in a galaxy cluster. Therefore, it is expected that the environmental processes can rapidly transform blue dwarfs into dwarf ellipticals by dramatically removing their ISM and quenching their star formation within a very short time scale. In this talk, I will introduce recent studies of the environmental effects on the cold gas content of dwarf galaxies.
+
+##Feedback of baryons and black holes
+
+###Ruancun Li
+
+Title: Connection between star formation and black hole accretion focusing on Type-I AGNs
+
+Abstract: The discovery in the past decade of tight correlations between the black hole mass and host spheroid properties implies that the supermassive black hole plays a critical role in galaxy formation. A recent study of nearby Type 1 AGNs found that, after removing the dependence of star formation rate (SFR) on molecular gas mass, star formation efficiency is strongly correlated with black hole accretion
+rate (Mdot), which can be interpreted as evidence of positive AGN feedback. However, some recent galactic scale hydrodynamical numerical simulations found that the time-integrated total effect of AGN feedback on star formation is negative. From the theoretical point of view, the discrepancy can originate from the different ``feedback mode” between simulations and real Type 1 AGNs. Additionally, the diversity of morphology of gas in galactic nuclei also complicates the attempts to make a correlation between SFR and Mdot. The cosmic ray-dominated jet and strong magnetic field around the black hole horizon are suggested also that have negative feedback on galaxy star formation.
+
+###Xiaoling Yu
+
+Title: The major mechanism to drive turbulence in star-forming galaxies
+
+Abstract: High gas velocity dispersion seems to be a common feature of galaxies at high redshift. The supersonic velocity dispersion implies a highly turbulent interstellar medium (ISM) of distant galaxies. Theoretical and observational studies also suggest that gas of distant galaxies has larger random motions compared to that in low redshift galaxies. These highly turbulent motions may play a crucial role in star formation. Both external and internal mechanisms have been suggested to explain these highly turbulent motions. In this talk, I will briefly introduce the role of star formation feedback in the turbulent motions of star-forming galaxies. Combined with the existing theoretical models, I will also introduce some progress about the origin of turbulence in star-forming galaxies.
+
+###Siwei Zou
+
+Title: Cold and molecular gas in the AGN-driven outflows of high-z massive galaxies
+
+Abstract: AGN feedback in the form of outflow is essential in the transition between massive star-forming galaxies into quiescent galaxies. Direct observations of outflows from AGN of chemical abundances near AGN will provide a stringent constraint on this transition phase. Not only Ionized gas but also massive molecular outflows at the scale of their host galaxies are detected in the multi-band spectra. Furthermore, AGN-driven winds redistribute the matter and heavy elements from galaxies to the circumgalactic medium (CGM). I will briefly review the AGN molecular outflow observations and their effects on the metallicity distribution in the CGM from simulations.
+
+###Yuanhang Ning
+
+Title: Luminous Lyα emitters with AGN activities at moderate-high redshift
+
+Abstract: Wide-field ground-based surveys have utilized Lyα emission to construct large samples of star-forming galaxies, so-called Lyα emitters (LAEs), which largely increase the number of sources at high redshifts (z > ~2). Due to the relatively high abundance, fainter LAEs have been mostly targeted by spectroscopic follow-up. However, little is known about the general properties of bright LAEs. LAEs at moderate high redshift (z ~ 2 — 3) have been found to have a significant AGN contribution. Recent studies also show that luminous LAEs at this redshift are a diverse population with a transition in the nature of LAEs, from star formation dominated to AGN dominated. These LAEs are potentially good samples to study how stellar feedback and AGN feedback affect galaxy evolution. I will simply review recent work about LAEs at moderate-high redshift, especially those luminous ones AGN activities.
