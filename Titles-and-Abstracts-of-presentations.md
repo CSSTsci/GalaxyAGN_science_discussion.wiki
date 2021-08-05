@@ -32,11 +32,11 @@
   - [How does the dense environment stop the star formation of galaxies? (Weiwei Xu)](#Weiwei-Xu) on 6/7
   - [Cluster environmental effects on the galaxy morphology transformation (Chao Ma)](#Chao-Ma) on 6/21
   - [Structures in Disk Galaxies affected by Environmental Effects (Zezhong Liang)](#Zezhong-Liang) on 6/28
-  - [The evolutionary path and properties of red spiral galaxies (Yang Li)](#Yang-Li)
-  - [Metallicity-environment dependencies between central massive galaxy and satellite galaxies (Siwei Zou)](#Siwei-Zou)
-  - [metallicity in interacting galaxies (Shun Wang)](#Shun-Wang)
-  - [HI deficient galaxies (Yuchen Liu)](#Yuchen-Liu)
-  - [Environmental effects on the cold gas content of dwarf galaxies (Bumhyun Lee)](#Bumhyun-Lee)
+  - [The evolutionary path and properties of red spiral galaxies (Yang Li)](#Yang-Li) on 7/5
+  - [Metallicity-environment dependencies between central massive galaxy and satellite galaxies (Siwei Zou)](#Siwei-Zou) on 7/12
+  - [metallicity in interacting galaxies (Shun Wang)](#Shun-Wang) on 7/19
+  - [HI deficient galaxies (Yuchen Liu)](#Yuchen-Liu) on 8/2
+  - [Environmental effects on the cold gas content of dwarf galaxies (Bumhyun Lee)](#Bumhyun-Lee) on 8/9
 
 - [Feedback of baryons and black holes](#feedback-of-baryons-and-black-holes)
   - [Connection between star formation and black hole accretion focusing on Type-I AGNs (Ruancun Li)](#Ruancun-Li) on 7/12
