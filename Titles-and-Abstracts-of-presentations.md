@@ -16,7 +16,7 @@
 - [Quasar survey](#Quasar-survey)
   - [A Brief History of Quasar Surveys (Yongjung Kim)](#Yongjung-Kim) on 4/19
   - [Quasar Selection Methods (Yuxuan Pang)](#Yuxuan-Pang) on 4/26
-  - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan-2) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu) on 5/3 
+  - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu) on 5/3 
 
 - [Measure the mass of AGN host galaxies: methods and uncertainties](#Measure-the-mass-of-AGN-host-galaxies:-methods-and-uncertainties)
   - [ Spectral fitting of the AGN host galaxies (Junjie Jin)](#Junjie-Jin) on 5/24
@@ -46,7 +46,7 @@
 
 - [Photometric Redshifts](#Photometric-Redshifts)
   - [Overview of Photometric Redshift (Weiyang Liu)](#Weiyang-Liu) on 8/16
-  - [Photometric Redshift Estimation of Galaxies (Weiwei Xu and Yuxuan Pang)](#Weiwei-Xu-and-Yuxua-Pang) on 8/23
+  - [Photometric Redshift Estimation of Galaxies (Weiwei Xu and Yuxuan Pang)](#Weiwei-Xu-and-Yuxuan-Pang) on 8/23
   - [Photometric Redshift Estimation of AGN (Zhiwei Pan)](#Zhiwei-Pan-1) and 
     [Photometric Redshift Estimation for CSST and Future Surveys (Yuming Fu)](#Yuming-Fu) on 8/30
 
