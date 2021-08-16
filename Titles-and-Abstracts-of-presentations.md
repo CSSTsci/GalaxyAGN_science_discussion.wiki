@@ -302,3 +302,21 @@ Abstract: Wide-field ground-based surveys have utilized Lyα emission to constru
 Title: Overview of Photometric Redshift
 
 Abstract: Precise measurement of redshift is essential in extragalactic astronomy. Photometric redshifts (photo-z), though with lower precision, can provide redshift estimations for all sources detected in photometric images relatively cheaply. Photo-z utilizes key spectral features like the Balmer break, the Lyman break, and strong emission or absorption lines to estimate galaxy redshifts from magnitudes/colors. In this talk I will introduce two main classes of photo-z methods, i.e., template-fitting method and empirical method. The template-fitting method fits a spectral template using synthetic photometry, while the empirical method starts from a training set with known redshifts and uses a machine learning algorithm (e.g., Neural Network, Random Forest) to perform the estimation. Both methods have their own advantages and disadvantages. Photo-z performances are often assessed by three indices: bias, outliers fraction and precision. Over large fields of several deg^2, a precision about 0.05 is routinely reached at i < 26. Photo-z accuracy essentially depends on the image properties (e.g. depth, wavelength coverage), and in recent years it has become an integral part of galaxy surveys like DES and LSST.
+
+### Weiwei Xu & Yuxuan Pang
+
+Title: Photometric Redshift Estimation of Galaxie
+
+Abstract: Photometric redshift (photo-z) for galaxies is the main part of photo-z. Our review mainly divides into three parts, the classical SED fitting method, machine learning (ML) method and the discussion for future. In the first part, we will review the basic idea and pick up some important SED components which help to improve the photo z performance, and then several well-known template-fitting codes and their own specificity will be introduced. As for the second part, a few previous results using different ML methods (Random Forest, Neural Network, Support Vector Machines, k-nearest neighborhood, etc.) as well as the comparison between SED fitting and ML methods will be shown. Some extra information such as prior redshift and spatial information will also improve the results of photo-z. Finally, a few topics will be discussed including color-z function, hybrid method, and future photo-z for near-infrared era.
+
+### Zhiwei Pan
+
+Title: Photometric Redshift Estimation of AGN
+
+Abstract: Photometric redshift (photo-z) has been a useful tool in the study of AGN. In this talk, I will firstly give a little review of the photo-z methods of galaxies introduced by Topic 1and 2. In the second part, I will focus on the methods unique to AGN, e.g., using additional data such as apparent size, variability, and so on as prior information. Besides, different state-of-the-art methods (the classical SED fitting v.s. lots of ML methods v.s. hybrid methods) and corresponding photo-z performances for different types of AGN (Quasar, blazar, and so on) will be showed and compared in detail. Finally, I will we discuss some science that can be done with a sample of AGN with photometric redshifts.
+
+### Yuming Fu
+
+Title: Photometric Redshift Estimation for CSST and Future Surveys
+
+Abstract: In this talk I will briefly introduce the progress of the CSST photometric redshift (photo-z) pipeline, and discuss about possible improvements on current photo-z tools and projects. The CSST photometric redshift project has been testing SED template fitting, machine learning, and hybrid methods on mock CSST data to investigate observational effects on photo-z measurements, and to construct the optimal photo-z pipeline. While different photo-z methods yield similar and promising results, it is possible to further improve photo-z measurements with CSST data in synergy with upcoming surveys including Euclid and LSST. I will also introduce the deep imbalanced regression algorithm which may enhance the performance of photometric redshift estimation under imbalanced redshift distributions (which always exist). A novel paradigm called lifelong machine learning will be discussed to illustrate future photometric redshift platforms that learn from growing amount of data continuously.
