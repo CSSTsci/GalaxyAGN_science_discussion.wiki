@@ -41,8 +41,15 @@
 - [Feedback of baryons and black holes](#feedback-of-baryons-and-black-holes)
   - [Connection between star formation and black hole accretion focusing on Type-I AGNs (Ruancun Li)](#Ruancun-Li) on 7/12
   - [The major mechanism to drive turbulence in star-forming galaxies (Xiaolin Yu)](#Xiaolin-Yu) on 7/19
-  - [Cold and molecular gas in the AGN-driven outflows of high-z massive galaxies (Siwei Zou)](#Siwei-Zou) on 7/26
-  - [Luminous Lyα emitters with AGN activities at moderate-high redshift (Yuanhang Ning)](#Yuanhang-Ning) on 8/02
+  - [Cold and molecular gas in the AGN-driven outflows of high-z massive galaxies (Siwei Zou)](#Siwei-Zou) on 8/2
+  - [Luminous Lyα emitters with AGN activities at moderate-high redshift (Yuanhang Ning)](#Yuanhang-Ning) on 8/9
+
+- [Photometric Redshifts](#Photometric-Redshifts)
+  - [Overview of Photometric Redshift (Weiyang Liu)](#Weiyang-Liu) on 8/16
+  - [Photometric Redshift Estimation of Galaxies (Weiwei Xu & Yuxuan Pang)](#Weiwei-Xu-&-Yuxua-Pang) on 8/23
+  - [Photometric Redshift Estimation of AGN (Zhiwei Pan)](#Zhiwei-Pan) and 
+    [Photometric Redshift Estimation for CSST and Future Surveys (Yuming Fu)](#Yuming-Fu) on 8/30
+
 
 ## Morphology and Structure (Subtopic of topic a: Morphology, Structure and Kinematic)
 
@@ -285,3 +292,11 @@ Abstract: AGN feedback in the form of outflow is essential in the transition bet
 Title: Luminous Lyα emitters with AGN activities at moderate-high redshift
 
 Abstract: Wide-field ground-based surveys have utilized Lyα emission to construct large samples of star-forming galaxies, so-called Lyα emitters (LAEs), which largely increase the number of sources at high redshifts (z > ~2). Due to the relatively high abundance, fainter LAEs have been mostly targeted by spectroscopic follow-up. However, little is known about the general properties of bright LAEs. LAEs at moderate high redshift (z ~ 2 — 3) have been found to have a significant AGN contribution. Recent studies also show that luminous LAEs at this redshift are a diverse population with a transition in the nature of LAEs, from star formation dominated to AGN dominated. These LAEs are potentially good samples to study how stellar feedback and AGN feedback affect galaxy evolution. I will simply review recent work about LAEs at moderate-high redshift, especially those luminous ones AGN activities.
+
+
+
+
+## Photometric Redshift
+### Weiyang Liu
+Title: Overview of Photometric Redshift
+Abstract: Precise measurement of redshift is essential in extragalactic astronomy. Photometric redshifts (photo-z), though with lower precision, can provide redshift estimations for all sources detected in photometric images relatively cheaply. Photo-z utilizes key spectral features like the Balmer break, the Lyman break, and strong emission or absorption lines to estimate galaxy redshifts from magnitudes/colors. In this talk I will introduce two main classes of photo-z methods, i.e., template-fitting method and empirical method. The template-fitting method fits a spectral template using synthetic photometry, while the empirical method starts from a training set with known redshifts and uses a machine learning algorithm (e.g., Neural Network, Random Forest) to perform the estimation. Both methods have their own advantages and disadvantages. Photo-z performances are often assessed by three indices: bias, outliers fraction and precision. Over large fields of several deg^2, a precision about 0.05 is routinely reached at i < 26. Photo-z accuracy essentially depends on the image properties (e.g. depth, wavelength coverage), and in recent years it has become an integral part of galaxy surveys like DES and LSST.
