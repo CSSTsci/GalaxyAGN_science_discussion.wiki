@@ -16,7 +16,7 @@
 - [Quasar survey](#Quasar-survey)
   - [A Brief History of Quasar Surveys (Yongjung Kim)](#Yongjung-Kim) on 4/19
   - [Quasar Selection Methods (Yuxuan Pang)](#Yuxuan-Pang) on 4/26
-  - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu) on 5/3 
+  - [The Quasar Luminosity Function (Zhiwei Pan)](#Zhiwei-Pan-2) and [The Quasar Black hole mass Function (Jin Wu)](#Jin-Wu) on 5/3 
 
 - [Measure the mass of AGN host galaxies: methods and uncertainties](#Measure-the-mass-of-AGN-host-galaxies:-methods-and-uncertainties)
   - [ Spectral fitting of the AGN host galaxies (Junjie Jin)](#Junjie-Jin) on 5/24
@@ -46,8 +46,8 @@
 
 - [Photometric Redshifts](#Photometric-Redshifts)
   - [Overview of Photometric Redshift (Weiyang Liu)](#Weiyang-Liu) on 8/16
-  - [Photometric Redshift Estimation of Galaxies (Weiwei Xu & Yuxuan Pang)](#Weiwei-Xu-&-Yuxua-Pang) on 8/23
-  - [Photometric Redshift Estimation of AGN (Zhiwei Pan)](#Zhiwei-Pan) and 
+  - [Photometric Redshift Estimation of Galaxies (Weiwei Xu and Yuxuan Pang)](#Weiwei-Xu-and-Yuxua-Pang) on 8/23
+  - [Photometric Redshift Estimation of AGN (Zhiwei Pan)](#Zhiwei-Pan-1) and 
     [Photometric Redshift Estimation for CSST and Future Surveys (Yuming Fu)](#Yuming-Fu) on 8/30
 
 
@@ -303,7 +303,7 @@ Title: Overview of Photometric Redshift
 
 Abstract: Precise measurement of redshift is essential in extragalactic astronomy. Photometric redshifts (photo-z), though with lower precision, can provide redshift estimations for all sources detected in photometric images relatively cheaply. Photo-z utilizes key spectral features like the Balmer break, the Lyman break, and strong emission or absorption lines to estimate galaxy redshifts from magnitudes/colors. In this talk I will introduce two main classes of photo-z methods, i.e., template-fitting method and empirical method. The template-fitting method fits a spectral template using synthetic photometry, while the empirical method starts from a training set with known redshifts and uses a machine learning algorithm (e.g., Neural Network, Random Forest) to perform the estimation. Both methods have their own advantages and disadvantages. Photo-z performances are often assessed by three indices: bias, outliers fraction and precision. Over large fields of several deg^2, a precision about 0.05 is routinely reached at i < 26. Photo-z accuracy essentially depends on the image properties (e.g. depth, wavelength coverage), and in recent years it has become an integral part of galaxy surveys like DES and LSST.
 
-### Weiwei Xu & Yuxuan Pang
+### Weiwei Xu and Yuxuan Pang
 
 Title: Photometric Redshift Estimation of Galaxie
 
