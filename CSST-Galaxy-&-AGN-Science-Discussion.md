@@ -3,7 +3,10 @@
 ## Time of the discussion
 
 It happens every week from 1:30-3:00 pm every Monday from March 1st 2021 via tecentmeeting:
-https://meeting.tencent.com/s/F97zg1KuApHY
+https://meeting.tencent.com/dm/m8JobdL18QtN
+
+The screen recordings:
+https://disk.pku.edu.cn/#/link/5F384CEED0D7A8B5F4CF0CD354ADF9D8
 
 ## Form of the discussion
 
