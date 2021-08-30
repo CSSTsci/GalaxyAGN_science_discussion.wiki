@@ -34,7 +34,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 > Sep 6th, students/postdocs sign for topics
 
-> Sep 15th, captains of topic 1 and topic 2 submitting outlines and programs.
+> Sep 15th, captains of topic 1 and topic 2 submit outlines and programs.
 
 > Sep 27th, Series II starts.
 
