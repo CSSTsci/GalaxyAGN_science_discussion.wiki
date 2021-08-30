@@ -18,9 +18,9 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 2) we will append a free discussion slot (lasting a whole Monday slot) at the end of each session or every 5 weeks, to discuss the questions which were raised but not satisfactorily addressed during the presentations of that session/5-week. We expect that the attendees (not only the team members of that session) have done further reading after the pre and before this free discussion. We warn that the LOC&SOC will nominate names to express opinions on-site.
 
-3) The "AGN" and "Galaxy" oriented topics are no long separated into parallel sessions, but interleave with each other. For example, we will have one presentation from galaxy oriented topic-1 on 27 Sep, and then one presentation from AGN oriented topic-2 on 11 Oct (skipping the holiday of 4 Oct). The major goal is to enhance conversation between the two directions. 
+3) The "AGN" and "Galaxy" oriented topics are no long separated into parallel sessions, but interleave with each other. For example, we will have one presentation from galaxy oriented topic-1 on 11 Oct, and then one presentation from AGN oriented topic-2 on 17 Oct (skipping the holiday of 4 Oct). The major goal is to enhance conversation between the two directions. 
 
-**The new agenda comes into effect in Sep 27th, 2021. **
+**The new agenda comes into effect in Oct 11th, 2021. **
 
 
 * ### Topic Review
