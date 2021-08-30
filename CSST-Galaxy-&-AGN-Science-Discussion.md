@@ -2,7 +2,7 @@
 
 ## Time of the discussion
 
-It happens every week from 1:30-3:00 pm every Monday from March 1st 2021 via tecentmeeting:
+It happens every week from 1:30-3:00 pm every Monday via tecentmeeting:
 https://meeting.tencent.com/dm/m8JobdL18QtN
 
 The screen recordings:
@@ -12,47 +12,27 @@ https://disk.pku.edu.cn/#/link/5F384CEED0D7A8B5F4CF0CD354ADF9D8
 
 Every discussion has two sections: one for a topic review and the other for a project introduction with ~25 min talk + 10 min discussion each. **We encourage every student and postdoc give at least one topic review or project introduction during one series.**
 
-**According to opinions from the SOC, there has been a change to our agenda:**
+**According to opinions from the SOC/LOC and participants, there has been a few changes to our previous format:**
 
-The weekly science discussion will have two topic reviews proceeding simultaneously in order to speed up our agenda and present the audiences with more choices. The topics are divided into two groups, namely the AGN group and the Galaxy group. Two topic reviews, one from the AGN group and the other from the Galaxy group, will proceed together in two parallel sessions (分会场).
+1) we will emphasize the quality of the outline of each session to be given by the captain at the beginning of the session. This outline should be ~1 page in length (including figure) and needs be submitted with the abstracts by the captain. So that the SOC can better identify important but missing pieces. By doing so, we urge the captains to be more responsible, and the teams to collaborate better.
 
-The Galaxy group includes the following topics: 
- 1. Morphology, structure and kinematics
- 2. Environmental effects
- 3. Photo-z
+2) we will append a free discussion slot (lasting a whole Monday slot) at the end of each session or every 5 weeks, to discuss the questions which were raised but not satisfactorily addressed during the presentations of that session/5-week. We expect that the attendees (not only the team members of that session) have done further reading after the pre and before this free discussion. We warn that the LOC&SOC will nominate names to express opinions on-site.
 
-The AGN group includes the following topics:
- 1. Quasar survey
- 2. Measure the masses of AGN host galaxies: methods and uncertainties
- 3. Feedback of baryons and black holes
+3) The "AGN" and "Galaxy" oriented topics are no long separated into parallel sessions, but interleave with each other. For example, we will have one presentation from galaxy oriented topic-1 on 27 Sep, and then one presentation from AGN oriented topic-2 on 11 Oct (skipping the holiday of 4 Oct). The major goal is to enhance conversation between the two directions. 
 
-Both two parallel sessions shall finish its topic review in no more than 45 minutes, after which all the audiences will enter one of the parallel sessions for the project introduction together.
-
-**The new agenda comes into effect in April 19th, after the meeting in April 12th is finished. All discussion schedules prior to April 19th remain unchanged.**
+**The new agenda comes into effect in Sep 27th, 2021. **
 
 
 * ### Topic Review
-  * It is organized in Series. Roughly one series per semester, 6 topics per series, and **4-7** presentations per topic. The topics are decided at least one month before the Series starts. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Dec 15, 2020**):
+  * It is organized in Series. Roughly one series per semester, 6 topics per series, and **4-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series II; you can find a record of past series from the sidebar. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Sep 6th, 2021**):
 
-    1. Morphology, structure and kinematics ([LOC: Dingyi Zhao](mailto:1901110228@pku.edu.cn)): [Niankun Yu](mailto:niankun@pku.edu.cn), [Si-Yue Yu](mailto:astroyue@outlook.com), [Dongyao Zhao](mailto:zdymoon@gmail.com), [Qinyue Fei](mailto:qyfei@pku.edu.cn), [Juan Molina Tobar](mailto:juan.a.molina.t@gmail.com), [Dewang Xu](mailto:dwxu@pku.edu.cn), [Min Du](mailto:dumin@pku.edu.cn), [Qinchun Ma](mailto:maqinchun@pku.edu.cn), [Hua Gao](mailto:hua.gao@ipmu.jp), [Pei Zuo](mailto:peizuo@pku.edu.cn), [Hangyuan Li](mailto:douglas_li@pku.edu.cn), [Bitao Wang](mailto:bt-wang@pku.edu.cn), [Yun Zheng](mailto:zhengyun2016@pku.edu.cn)
-    2. Quasar survey ([LOC: Yuming Fu](mailto:fuym@pku.edu.cn)): [Jin Wu](mailto:wujin_astro@pku.edu.cn), [Yuxuan Pang](mailto:1901110223@pku.edu.cn), [Yuming Fu](mailto:fuym@pku.edu.cn), [Yongjung Kim](mailto:yongjungkim@pku.edu.cn), [Zhiwei Pan](mailto:1901110222@pku.edu.cn)
-    3. Measure the masses of AGN host galaxies: methods and uncertainties ([LOC: Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn)): [Mingyang](mailto:mingyangzhuang@pku.edu.cn), [Junjie Jin](mailto:jjjin@pku.edu.cn), [Jianan Li](mailto:jiananl@pku.edu.cn), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn), [Xiaotong Feng](mailto:xtfeng@pku.edu.cn), [Changhao Chen](mailto:cch0720@mail.ustc.edu.cn), [Qiong Li](mailto:xqli@pku.edu.cn),[Zhengrong Li](mailto:lizhengrong@pku.edu.cn)
-    4. Feedback of baryons and black holes ([LOC: Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn)):[Siwei Zou](mailto:zousiwei@pku.edu.cn),[Xiaoling Yu](mailto:yn_yuxl@163.com),[Ruancun Li](mailto:liruancun@pku.edu.cn),[Hassen Yesuf](myesuf@gmail.com),[Yucheng Guo](mailto:yc_guo@pku.edu.cn),[Ravi Joshi](mailto:rjoshi@pku.edu.cn), [Yuanhang Ning](mailto:ningyhphy@pku.edu.cn)
-    5. Environmental effects ([LOC: Dong Yang](mailto:yd_astro@pku.edu.cn)): [Lulu Zhang](mailto:l.l.zhang@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn),[Siwei Zou](mailto:zousiwei@pku.edu.cn),[Weiwei Xu](mailto:wwxu@pku.edu.cn), [Chao Ma](mailto:machao@pku.edu.cn), [Yuchen Liu](mailto:lychee98@stu.pku.edu.cn),[Bumhyun Lee](mailto:bhlee301@gmail.com), [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), [Yang Li](mailto:liyang23@pku.edu.cn) 
-    6. Photo-z ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn)): [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Weiwei Xu](mailto:wwxu@pku.edu.cn), [Yuxuan Pang](mailto:1901110223@pku.edu.cn), [Yuming Fu](mailto:fuym@pku.edu.cn), [Weiyang Liu](mailto:liuweiyang@pku.edu.cn)
+    1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs. ([LOC: Ruancun Li](mailto:1901110219@pku.edu.cn), [LOC: Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn))
+    2.  Quasar/AGN variability ([LOC: Yuming Fu](mailto:fuym@pku.edu.cn))
+    3.  BPT diagram and other diagnostics to separate AGN from star forming activity ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn))
 
+  * Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outlline, titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
 
-  * Each topic is presented by a team with a captain selected by team members. The two captains involved each week need to prepare their titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
-
-  * Both captains need to book a tencentmeeting room for their parallel sessions, and one of the captains will be responsible for sending the meeting room address to all participants.
-
-  * Schedule for the parallel panels: 
-    * April 19: Morphology, structure and kinematics & Quasar survey 
-    * April 26: Morphology, structure and kinematics & Quasar survey 
-    * TBD     : Morphology, structure and kinematics & Quasar survey
-    * TBD     : Morphology, structure and kinematics & Measure the masses of AGN host galaxies: methods and uncertainties
-    * TBD     : Morphology, structure and kinematics & Measure the masses of AGN host galaxies: methods and uncertainties
-    * Environmental effects (TBD), Feedback of baryons and black holes (TBD) & Photo-z (TBD)
+  * The captain need to book a tencentmeeting room for their session, and will be responsible for sending the meeting room address to all participants.
 
 
 * ### Project Introduction
@@ -64,7 +44,7 @@ Both two parallel sessions shall finish its topic review in no more than 45 minu
 
 * ### Free Discussion
 
-  * We may have a free discussion about CSST and the major science topics every month.
+  * Attendees can volunteer to lead a free discussion about CSST and the major science topics.
 
   * [**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
