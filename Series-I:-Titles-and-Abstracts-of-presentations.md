@@ -320,3 +320,10 @@ Abstract: Photometric redshift (photo-z) has been a useful tool in the study of 
 Title: Photometric Redshift Estimation for CSST and Future Surveys
 
 Abstract: In this talk I will briefly introduce the progress of the CSST photometric redshift (photo-z) pipeline, and discuss about possible improvements on current photo-z tools and projects. The CSST photometric redshift project has been testing SED template fitting, machine learning, and hybrid methods on mock CSST data to investigate observational effects on photo-z measurements, and to construct the optimal photo-z pipeline. While different photo-z methods yield similar and promising results, it is possible to further improve photo-z measurements with CSST data in synergy with upcoming surveys including Euclid and LSST. I will also introduce the deep imbalanced regression algorithm which may enhance the performance of photometric redshift estimation under imbalanced redshift distributions (which always exist). A novel paradigm called lifelong machine learning will be discussed to illustrate future photometric redshift platforms that learn from growing amount of data continuously.
+
+**Period: 1th March-30 August 2021**
+
+**LOC members: **
+[Changhao Chen](mailto:cch0720@mail.ustc.edu.cn) (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), [Dingyi Zhao](mailto:1901110228@pku.edu.cn) (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA) and [Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn) (NJU).
+
+**SOC members: **Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA) and Xuebing Wu (PKU, KIAA).
