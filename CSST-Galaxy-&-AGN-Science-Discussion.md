@@ -34,9 +34,9 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 > Sep 6th, students/postdocs sign for topics
 
-> Sep 15th, captains of topic 1 and topic 2 submit outlines and programs.
+> Sep 27th, captains of topic 1 and topic 2 submit outlines and programs.
 
-> Sep 27th, Series II starts.
+> Oct 11th, Series II starts.
 
   * Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outlline, titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). The captain is expected to **collaborate closely with the LOC (who are experienced organizers), and discuss actively with the SOC in advance**, to ensure a fruitful session.
 
