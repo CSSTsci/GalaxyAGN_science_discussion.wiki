@@ -30,7 +30,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
     2.  Quasar/AGN variability ([LOC: Yuming Fu](mailto:fuym@pku.edu.cn))
     3.  BPT diagram and other diagnostics to separate AGN from star forming activity ([LOC: Zhiwei Pan](mailto:1901110222@pku.edu.cn))
 
-  * Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outlline, titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). 
+  * Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outlline, titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). The captain is expected to **collaborate closely with the LOC (who are experienced organizers), and discuss actively with the SOC in advance**, to ensure a fruitful session.
 
   * The captain need to book a tencentmeeting room for their session, and will be responsible for sending the meeting room address to all participants.
 
