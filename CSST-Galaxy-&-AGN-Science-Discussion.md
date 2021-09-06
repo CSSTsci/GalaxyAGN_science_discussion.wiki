@@ -24,7 +24,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
 
 * ### Topic Review
-  * It is organized in Series. Roughly one series per semester, 6 topics per series, and **4-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series II; you can find a record of past series from the sidebar. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Sep 6th, 2021**):
+  * It is organized in Series. Roughly one series per semester, 6 topics per series, and **4-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series II; you can find a record of past series from the sidebar. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before Sep 10th, 2021**):
 
     1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs. ([LOC: Ruancun Li](mailto:1901110219@pku.edu.cn), [LOC: Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn))
     2.  Quasar/AGN variability ([LOC: Yuming Fu](mailto:fuym@pku.edu.cn))
@@ -32,7 +32,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
   * Key timelines for starting Series II:
 
-> Sep 6th, students/postdocs sign for topics
+> Sep 10th, students/postdocs sign for topics
 
 > Sep 27th, captains of topic 1 and topic 2 submit outlines and programs.
 
