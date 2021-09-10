@@ -28,7 +28,7 @@ Every discussion has two sections: one for a topic review and the other for a pr
 
     1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs. (LOC: [Ruancun Li](mailto:1901110219@pku.edu.cn), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [Niankun Yu](mailto:niankun@pku.edu.cn), [Chao Ma](mailto:machao@pku.edu.cn), [XXX](mailto:XXX@XXX))
     2.  Quasar/AGN variability (LOC: [Yuming Fu](mailto:fuym@pku.edu.cn)) (Speakers: [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn),[Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) [XXX](XXX@XXX))
-    3.  BPT diagram and other diagnostics to separate AGN from star forming activity (LOC: [Zhiwei Pan](mailto:1901110222@pku.edu.cn)) (Speakers:[Lulu Zhang](l.l.zhang@pku.edu.cn), [XXX](XXX@XXX))
+    3.  BPT diagram and other diagnostics to separate AGN from star forming activity (LOC: [Zhiwei Pan](mailto:1901110222@pku.edu.cn)) (Speakers:[Lulu Zhang](l.l.zhang@pku.edu.cn), [Weiyang Liu](mailto:liuweiyang@pku.edu.cn), [XXX](XXX@XXX))
 
   * Key timelines for starting Series II:
 
