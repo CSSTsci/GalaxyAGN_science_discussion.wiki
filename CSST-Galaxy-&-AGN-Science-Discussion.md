@@ -40,7 +40,9 @@ Every discussion has two sections (**We encourage every student and postdoc give
 * ### interesting paper/idea/question sharing
   * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and Galaxy. Four people form a group, which is responsible for the sharing of one month. The order is determined internally. We will need at least 4  groups this semester.
 
-    1.  Group 1: [Mingyang](mailto:mingyangzhuang@pku.edu.cn), 
+    1.  Group 1: [Niankun](mailto:niankun@pku.edu.cn), 
+
+    2.  Group 2: [Mingyang](mailto:mingyangzhuang@pku.edu.cn), 
 
 
 
