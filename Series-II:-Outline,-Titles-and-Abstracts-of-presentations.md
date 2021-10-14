@@ -1,1 +1,1 @@
-# a(1) Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
+- a(1) [Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#asymmetry-and-other-non-parametric-parameters)
