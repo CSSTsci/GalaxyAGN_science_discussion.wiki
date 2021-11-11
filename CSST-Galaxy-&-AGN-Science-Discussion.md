@@ -12,7 +12,7 @@ https://disk.pku.edu.cn/#/link/5F384CEED0D7A8B5F4CF0CD354ADF9D8
 
 Every discussion has two sections (**We encourage every student and postdoc give at least one topic review or sharing during one series.**): 
 
-1. topic review [at most 1 hour for talk+discussion]
+1. topic review [at most 40 min talk + 20 min discussion]
 2. interesting paper/idea/question sharing [at most 10 min talk + 20 min discussion] 
 
 
