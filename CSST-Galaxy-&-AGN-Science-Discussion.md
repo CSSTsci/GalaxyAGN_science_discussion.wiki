@@ -44,7 +44,9 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
     2.  Group 2: [Mingyang](mailto:mingyangzhuang@pku.edu.cn), 
 
+    3.  Group 3: [Shun Wang](mailto:s.wang@pku.edu.cn), 
 
+    4.  Group 4: [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn), 
 
 
   * Key timelines for starting Series II:
