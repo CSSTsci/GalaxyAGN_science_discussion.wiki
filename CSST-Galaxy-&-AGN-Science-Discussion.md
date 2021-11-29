@@ -38,15 +38,12 @@ Every discussion has two sections (**We encourage every student and postdoc give
     5.  Metallicities in gas and stars (LOC: [Dingyi Zhao](1901110228@pku.edu.cn)) (Speakers:[Cheqiu Lyu](mailto:lyucq@pku.edu.cn), [XXX](XXX@XXX)) 
 
 * ### interesting paper/idea/question sharing
-  * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and Galaxy. Four people form a group, which is responsible for the sharing of one month. The order is determined internally. We will need at least 4  groups this semester.
+  * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and Galaxy. Four people form a group, which is responsible for the sharing of one month. The order is determined internally. 
 
-    1.  Group 1: [Niankun](mailto:niankun@pku.edu.cn), [Mingyang](mailto:mingyangzhuang@pku.edu.cn), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn), [Kaixiang](mailto:kaixiang.wang@pku.edu.cn)
+    Group : [Niankun](mailto:niankun@pku.edu.cn), [Mingyang](mailto:mingyangzhuang@pku.edu.cn), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn), [Kaixiang](mailto:kaixiang.wang@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn),
 
-    2.  Group 2: [Shun Wang](mailto:s.wang@pku.edu.cn),
 
-    3.  Group 3:  
 
-    4.  Group 4: 
 
 
   * Key timelines for starting Series II:
