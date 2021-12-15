@@ -1,4 +1,7 @@
-- [1.1 Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#asymmetry-and-other-non-parametric-parameters)
+- [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#asymmetry-and-other-non-parametric-parameters)
+  - [1.1 Galactic scale measurements]
+  - [1.2 Mergers and interacting pairs]
+  - [1.3 Galaxy clusters]
 
 - [2. Quasar/AGN variability](#2-quasaragn-variability)
   - [Introduction to the Variability of AGNs (Basic Methods) (Yuming Fu)](#Yuming-Fu) on 21/11/04
@@ -9,7 +12,11 @@
 
 ## Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
 
-### Outline
+### 1.1 Galactic scale measurements
+
+### 1.2 Mergers and interacting pairs
+
+### 1.3 Galaxy clusters
 
 ## 2. Quasar/AGN variability
 
