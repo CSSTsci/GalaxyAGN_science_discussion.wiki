@@ -1,8 +1,8 @@
 - [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#techniques-to-measure-asymmetry-and-other-non-parametric-parameters-sensitive-to-mergers-and-tidal-interactions)
-  - [1.1 Galactic scale measurements](11-galactic-scale-measurements)
+  - [1.1 Galactic scale measurements](#11-galactic-scale-measurements)
     - [Structure decomposition and classification of UCDs in the Virgo cluster (Wang Kaixiang)](#Wang-Kaixiang) on 
-  - [1.2 Mergers and interacting pairs](12-mergers-and-interacting-pairs)
-  - [1.3 Galaxy clusters](13-galaxy-clusters)
+  - [1.2 Mergers and interacting pairs](#12-mergers-and-interacting-pairs)
+  - [1.3 Galaxy clusters](#13-galaxy-clusters)
 
 - [2. Quasar/AGN variability](#2-quasaragn-variability)
   - [Introduction to the Variability of AGNs (Basic Methods) (Yuming Fu)](#Yuming-Fu) on 21/11/04
@@ -22,7 +22,7 @@ and this part of measurement will be introduced by Shun. Then Yun and Dewang wil
 introduce the measurements of other 2 important subcomponent of galaxy: gas and dark matter
 halo.
 
-###Wang-Kaixiang
+### Wang-Kaixiang
 
 Ultra-compact dwarf galaxies (UCDs) appear to be an intermediate population of stellar systems
 that bridge the gap between globular clusters (GCs) and dwarf elliptical galaxies (dEs) in the
