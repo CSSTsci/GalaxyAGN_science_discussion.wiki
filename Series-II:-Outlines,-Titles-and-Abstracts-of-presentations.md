@@ -1,5 +1,6 @@
 - [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#asymmetry-and-other-non-parametric-parameters)
   - [1.1 Galactic scale measurements](galactic-scale-measurements)
+    - [Structure decomposition and classification of UCDs in the Virgo cluster (Wang Kaixiang)](#Wang-Kaixiang) on 
   - [1.2 Mergers and interacting pairs](mergers-and-interacting-pairs)
   - [1.3 Galaxy clusters](galaxy-clusters)
 
