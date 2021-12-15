@@ -3,7 +3,7 @@
 - [Quasar/AGN variability](#quasaragn-variability)
   - [Introduction to the Variability of AGNs (Basic Methods) (Yuming Fu)](#Yuming-Fu)
   - [Spectroscopic and Photometric Reverberation Mapping of Broad Emission Lines of AGNs (Qinchun Ma)](#Qinchun-Ma)
-  - [Mapping Physical Properties of Accretion Disk from Continuum Reverberation (Ruancun Li)](#Ruancun-Li)
+  - [Mapping Physical Properties of Accretion Disk from Continuum Reverberation (Ruancun Li)](#Ruancun-Li) on 21/12/2
   - [Radio Variability as the Indication of AGN Activity in Quasars (Yuanqi Liu)](#Yuanqi-Liu)
   - [The Changing-look AGNs and Their Variability (Junjie Jin)](#Junjie-Jin)
 
