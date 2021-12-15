@@ -1,11 +1,6 @@
-- A. (1) [Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#asymmetry-and-other-non-parametric-parameters)
-- A. (2) 
-- A. (3)
-- A. (4)
-- A. (5)
+- [Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#asymmetry-and-other-non-parametric-parameters)
 
-
-- B. [Quasar/AGN variability](#quasaragn-variability)
+- [Quasar/AGN variability](#quasaragn-variability)
   - [Introduction to the Variability of AGNs (Basic Methods) (Yuming Fu)](#Yuming-Fu)
   - [Spectroscopic and Photometric Reverberation Mapping of Broad Emission Lines of AGNs (Qinchun Ma)](#Qinchun-Ma)
   - [Mapping Physical Properties of Accretion Disk from Continuum Reverberation (Ruancun Li)](#Ruancun-Li)
