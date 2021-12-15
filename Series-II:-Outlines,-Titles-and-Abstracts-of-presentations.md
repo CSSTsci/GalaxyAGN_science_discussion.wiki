@@ -1,8 +1,8 @@
-- [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#techniques-to-asymmetry-and-other-non-parametric-parameters)
-  - [1.1 Galactic scale measurements](galactic-scale-measurements)
+- [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#techniques-to-measure-asymmetry-and-other-non-parametric-parameters-sensitive-to-mergers-and-tidal-interactions)
+  - [1.1 Galactic scale measurements](11-galactic-scale-measurements)
     - [Structure decomposition and classification of UCDs in the Virgo cluster (Wang Kaixiang)](#Wang-Kaixiang) on 
-  - [1.2 Mergers and interacting pairs](mergers-and-interacting-pairs)
-  - [1.3 Galaxy clusters](galaxy-clusters)
+  - [1.2 Mergers and interacting pairs](12-mergers-and-interacting-pairs)
+  - [1.3 Galaxy clusters](13-galaxy-clusters)
 
 - [2. Quasar/AGN variability](#2-quasaragn-variability)
   - [Introduction to the Variability of AGNs (Basic Methods) (Yuming Fu)](#Yuming-Fu) on 21/11/04
@@ -15,9 +15,50 @@
 
 ### 1.1 Galactic scale measurements
 
+The subsection begins with the subcomponents of galaxy, such as bulges, bars & stellar disk,
+which will be introduced by Zezhong and Huiling. These structures are consist of stellar objects,
+which makes the star formation history become important for understanding structure evolution,
+and this part of measurement will be introduced by Shun. Then Yun and Dewang will also
+introduce the measurements of other 2 important subcomponent of galaxy: gas and dark matter
+halo.
+
+###Wang-Kaixiang
+
+Ultra-compact dwarf galaxies (UCDs) appear to be an intermediate population of stellar systems
+that bridge the gap between globular clusters (GCs) and dwarf elliptical galaxies (dEs) in the
+size-luminosity plane. Two main formation scenarios for UCDs are suggested, either from tidally
+stripped nucleated galaxies or simply the most massive GCs. The contribution of each formation
+channel is not well constrained yet. Identifying the origin of individual UCDs is observationally
+very difficult and expensive for these barely resolved objects.
+We present a detailed structural analysis of over 600 ultra-compact dwarf (UCD) galaxies
+candidates in the Virgo Cluster, based on deep ground-based imaging from the Next Generation
+Virgo Cluster Survey (NGVS). We found the surface brightness profiles of some UCDs can be
+well described by inner King and outer Sérsic profiles through dedicated UCD image fitting by
+GALFIT. We have identified ~60 UCDs with faint stellar envelopes (UCD,Es) in the Virgo
+cluster, through a combination of surface brightness profile, fitting parameters, residuals and
+radial velocities. It is the largest sample of UCD,Es so far, and a great sample for investigating
+the evolutionary link between UCDs and nucleated dwarf galaxies. Properties such as spatial
+distribution, color and size-luminosity relation strongly suggest these UCD,Es are nucleated
+galaxies undergoing tidal stripping, and we “catch” these systems in the act of transformation.
+This work proves the ability of studying UCD origin through image analysis with CSST
+imaging.
+
 ### 1.2 Mergers and interacting pairs
 
+Following the logic flow, Xuchen will start will the asymmetry measurement of single galaxy,
+which will reflect the information of its merger history. Then, Yang will discuss the
+measurement of parameters which are sensitive to galaxy mergers and interactions, including
+stellar mass distribution and dust mass distribution. For complementary, Niankun will give the
+introduction for HI distribution. Then in summary, Pei will give a general overview for the
+effects of environment on galaxy evolution, which will lead the connection to Part 3.
+
 ### 1.3 Galaxy clusters
+
+Begin with Kaixiang, the structure decomposition and classification of cluster members will be
+first discussed. In addition, Chao will also talk about the measurements of intra-cluster light.
+Then the other important properties of galaxy clusters is the dynamics, which will be introduced
+by Dong about the phase-space diagram. This lead to the question of how important the dark
+matter halo affect the dynamics and gas accretion, which will be introduced by Dingyi.
 
 ## 2. Quasar/AGN variability
 
