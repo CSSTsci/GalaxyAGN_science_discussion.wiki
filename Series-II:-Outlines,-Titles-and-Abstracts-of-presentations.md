@@ -7,6 +7,10 @@
   - [Radio Variability as the Indication of AGN Activity in Quasars (Yuanqi Liu)](#Yuanqi-Liu)
   - [The Changing-look AGNs and Their Variability (Junjie Jin)](#Junjie-Jin)
 
+## Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
+
+### Outline
+
 ## Quasar/AGN variability
 
 ### Outline 
