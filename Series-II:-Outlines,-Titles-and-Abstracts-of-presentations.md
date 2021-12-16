@@ -22,7 +22,7 @@ and this part of measurement will be introduced by Shun. Then Yun and Dewang wil
 introduce the measurements of other 2 important subcomponent of galaxy: gas and dark matter
 halo.
 
-### Zezhong Liang
+#### Zezhong Liang
 Title: Measurement of Properties of Galactic Bars and Implications
 
 Bars are considered to be long-lived asymmetric components that are prevail in local galaxies,
@@ -37,12 +37,12 @@ these method through simulations or mock images. Some observational results on c
 between bar properties and galaxy properties, e.g. with galaxy stellar masses, morphology and
 gas fraction, will also be briefly reviewed as an example of application.
 
-### Yun Zheng
+#### Yun Zheng
 Title: Measuring the Hi thick disk 
 
 The vertical structure of HI gas discs is an important tracer of the galactic potential and dynamical effects in spiral galaxies. Observationally,the vertical structure of an HI disk is quantified by the scale height to first order,which reflects properties consistent with the hydrostatic equilibrium model. I will talk about the measurement of the Hi thick disk through the method of sophisticated kinematical modellings focus on edge-on galaxies, which maybe helpful for the future IFU data analysis of CSST.
 
-### Dewang Xu
+#### Dewang Xu
 Title: Measuring the properties of the stellar halo
 
 Stellar haloes are diffuse and often highly substructured envelope of stars surrounding the galaxy
@@ -61,7 +61,7 @@ method or just for individual galaxies. Moreover, I will review the comparison b
 observations and simulations. At last, I will talk about the dependence (or not) of stellar haloes
 on galaxy total stellar mass and central concentration.
 
-### Shun Wang
+#### Shun Wang
 Title: Probe the star formation history by SED fitting
 
 Spectral energy distribution (SED) fitting has been a widely used technique for deriving galaxy
@@ -78,7 +78,7 @@ SED. I'll introduce their method, discuss its privileges and the obtained insigh
 evolution. In addition, I'd like to also introduce other SED fitting methods used in literatures and
 present a brief comparison among them.
 
-### Huiling Chen
+#### Huiling Chen
 Title: The thick disks of extra-galaxies: decomposition method and significance
 
 The thick disk is a faint and extended stellar component of a galaxy. It was first found by the
@@ -103,7 +103,8 @@ measurement of parameters which are sensitive to galaxy mergers and interactions
 stellar mass distribution and dust mass distribution. For complementary, Niankun will give the
 introduction for HI distribution. Then in summary, Pei will give a general overview for the
 effects of environment on galaxy evolution, which will lead the connection to Part 3.
-### Pei Zuo
+
+#### Pei Zuo
 Title: The effects of environment on galaxy evolution
 
 The influence of environment affects galaxy evolution in various way. The properties of
@@ -115,7 +116,7 @@ galaxies. I will interview the integrated and resolved observations at multiple 
 compare them with simulations and techniques of model comprehensively, and also summarize
 the global picture of galaxy evolution in different environments.
 
-### Xuchen Lin
+#### Xuchen Lin
 Title: Asymmetry - measurement and scientific significance
 
 Galaxy's morphology is one of the most accessible tracers of its physical structure. The
@@ -126,7 +127,7 @@ measure it reliably. In this talk, I'll introduce the motivation of asymmetry me
 refinements during the past years. Then, its function in the research of environmental effects will
 be discussed.
 
-### Niankun Yu
+#### Niankun Yu
 Title: Measurement of HI distribution in galaxy mergers and interactions
 
 The atomic hydrogen traces the galaxy kinematics and dynamics by the H I emission at 21 cm
@@ -135,7 +136,7 @@ atomic gas content and distribution. The atomic gas fraction and central surface
 enhanced in mergers. I will summarize how to measure the H I profile asymmetry, radial profile,
 and tidal structure for galaxy mergers and interactions from both simulation and observation.
 
-### Yang Li
+#### Yang Li
 Title: Measurement of structure parameters sensitive to galaxy mergers and interactions
 
 Different from traditional wide field surveys, deep surveys provide opportunities to measure
