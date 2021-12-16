@@ -22,26 +22,74 @@ and this part of measurement will be introduced by Shun. Then Yun and Dewang wil
 introduce the measurements of other 2 important subcomponent of galaxy: gas and dark matter
 halo.
 
-### Wang-Kaixiang
+### Zezhong Liang
+Title: Measurement of Properties of Galactic Bars and Implications
+Bars are considered to be long-lived asymmetric components that are prevail in local galaxies,
+and thus can play a significant role in redistributing angular momentum and matter through
+galactic disk. Quantifying bar properties, i.e. measuring bar length (size) and strength, is
+beneficial to understanding evolution of barred systems, yet in practice standard definition and
+method are still lacking. Indeed, various methods have been proposed to quantify bar properties
+preferentially from near infra-red imaging. In this talk, I will review methods to estimate bar
+properties, including isophotal analysis, Fourier analysis, multi-component or orthogonal
+decomposition, and gravititional potential (torque) field, and relavent tests or justifications of
+these method through simulations or mock images. Some observational results on correlation
+between bar properties and galaxy properties, e.g. with galaxy stellar masses, morphology and
+gas fraction, will also be briefly reviewed as an example of application.
 
-Ultra-compact dwarf galaxies (UCDs) appear to be an intermediate population of stellar systems
-that bridge the gap between globular clusters (GCs) and dwarf elliptical galaxies (dEs) in the
-size-luminosity plane. Two main formation scenarios for UCDs are suggested, either from tidally
-stripped nucleated galaxies or simply the most massive GCs. The contribution of each formation
-channel is not well constrained yet. Identifying the origin of individual UCDs is observationally
-very difficult and expensive for these barely resolved objects.
-We present a detailed structural analysis of over 600 ultra-compact dwarf (UCD) galaxies
-candidates in the Virgo Cluster, based on deep ground-based imaging from the Next Generation
-Virgo Cluster Survey (NGVS). We found the surface brightness profiles of some UCDs can be
-well described by inner King and outer Sérsic profiles through dedicated UCD image fitting by
-GALFIT. We have identified ~60 UCDs with faint stellar envelopes (UCD,Es) in the Virgo
-cluster, through a combination of surface brightness profile, fitting parameters, residuals and
-radial velocities. It is the largest sample of UCD,Es so far, and a great sample for investigating
-the evolutionary link between UCDs and nucleated dwarf galaxies. Properties such as spatial
-distribution, color and size-luminosity relation strongly suggest these UCD,Es are nucleated
-galaxies undergoing tidal stripping, and we “catch” these systems in the act of transformation.
-This work proves the ability of studying UCD origin through image analysis with CSST
-imaging.
+### Yun Zheng
+Title: Measuring the Hi thick disk 
+
+The vertical structure of HI gas discs is an important tracer of the galactic potential and dynamical effects in spiral galaxies. Observationally,the vertical structure of an HI disk is quantified by the scale height to first order,which reflects properties consistent with the hydrostatic equilibrium model. I will talk about the measurement of the Hi thick disk through the method of sophisticated kinematical modellings focus on edge-on galaxies, which maybe helpful for the future IFU data analysis of CSST.
+
+### Dewang Xu
+Title: Measuring the properties of the stellar halo
+Stellar haloes are diffuse and often highly substructured envelope of stars surrounding the galaxy
+disks. Stellar halos are the inevitable outcome of the galaxy's merger. Hence, stellar haloes are
+the important laboratory for unraveling the past assembly histories of their central galaxies. Star
+counts can provide information like ages, metallicities, mass, and kinematics for our galaxy and
+very nearby spiral galaxies. However, robustly exploring the extragalactic stellar haloes is
+challenging due to the low surface brightness. Approximately 30 mag/arcsec^2 is needed to give
+reliable observations of the stellar haloes. So studies of stellar haloes around extragalactic
+galaxies have typically relied on either stacking or deep, "pencil-beam" studies. Some recent
+notable exceptions exist (Huang et al. 2018 using HSC survey and Rich et al. 2019 using 0.7m
+telescope to study 119 galaxy haloes). Furthermore, telephoto array telescopes, such as
+Dragonfly and Huntsman, are incredibly proper to explore the stellar haloes. This talk will
+discuss these methods and mainly focus on using HSC to explore the stellar halo by stacking
+method or just for individual galaxies. Moreover, I will review the comparison between
+observations and simulations. At last, I will talk about the dependence (or not) of stellar haloes
+on galaxy total stellar mass and central concentration.
+
+### Shun Wang
+Title: Probe the star formation history by SED fitting
+Spectral energy distribution (SED) fitting has been a widely used technique for deriving galaxy
+properties. By comparing and matching the observed SED to a set of model/tempelate SEDs or
+combinations of them, one can obtain a wealth of knowledge about the galaxy. Specifically, SED
+fitting can be used to derive the star formation history (SFH) of galaxies, which is critical for
+astronomers to understand galaxy evolution in different environments. I'll start from introducing
+the well-known work of Salim et al. (2007) which is based on broad band photometry from
+SDSS and GALEX data. And then focus on the more up-to-date work of Salim et al. (2016) with
+more details and improvements, e.g. templates, fitting method, systemmatics and comparison to
+individual tracers of star formation rate (Ha and mid-IR) and previous work. More recently,
+Zhou et al. (2021) developed an SED fitting method that focuses on the characteristic features in
+SED. I'll introduce their method, discuss its privileges and the obtained insights of galaxy
+evolution. In addition, I'd like to also introduce other SED fitting methods used in literatures and
+present a brief comparison among them.
+
+### Huiling Chen
+Title: The thick disks of extra-galaxies: decomposition method and significance
+The thick disk is a faint and extended stellar component of a galaxy. It was first found by the
+deep surface photometry of external early-type galaxies and later elaborate measurements in our
+own Galaxy. And several work proposed that the thick disk was quite common in S0 galaxies.
+However, accurate decomposition of thick disk is very difficult since it only has significant
+difference of distribution vertically. Most studies about the thick disks choose edge-on galaxies
+as their sample. One of the methods uses multi-color imaging which shows a clear difference on
+vertical color gradients to support the existence and help analysis the thick disk. Besides, model
+fitting can also be used to decompose the components of galaxies and directly measure the
+structure of the thick disk. Scientifically, if the parameters of the thick disks can be determined,
+it will not only provide us with more information about the stellar distribution in galaxies which
+is important for us to understand the formation and evolution of galaxies, but also allow us to
+determine other components of galaxy such as the bulge more accurately.
+
 
 ### 1.2 Mergers and interacting pairs
 
