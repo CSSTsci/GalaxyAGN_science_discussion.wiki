@@ -24,6 +24,7 @@ halo.
 
 ### Zezhong Liang
 Title: Measurement of Properties of Galactic Bars and Implications
+
 Bars are considered to be long-lived asymmetric components that are prevail in local galaxies,
 and thus can play a significant role in redistributing angular momentum and matter through
 galactic disk. Quantifying bar properties, i.e. measuring bar length (size) and strength, is
@@ -43,6 +44,7 @@ The vertical structure of HI gas discs is an important tracer of the galactic po
 
 ### Dewang Xu
 Title: Measuring the properties of the stellar halo
+
 Stellar haloes are diffuse and often highly substructured envelope of stars surrounding the galaxy
 disks. Stellar halos are the inevitable outcome of the galaxy's merger. Hence, stellar haloes are
 the important laboratory for unraveling the past assembly histories of their central galaxies. Star
@@ -61,6 +63,7 @@ on galaxy total stellar mass and central concentration.
 
 ### Shun Wang
 Title: Probe the star formation history by SED fitting
+
 Spectral energy distribution (SED) fitting has been a widely used technique for deriving galaxy
 properties. By comparing and matching the observed SED to a set of model/tempelate SEDs or
 combinations of them, one can obtain a wealth of knowledge about the galaxy. Specifically, SED
@@ -77,6 +80,7 @@ present a brief comparison among them.
 
 ### Huiling Chen
 Title: The thick disks of extra-galaxies: decomposition method and significance
+
 The thick disk is a faint and extended stellar component of a galaxy. It was first found by the
 deep surface photometry of external early-type galaxies and later elaborate measurements in our
 own Galaxy. And several work proposed that the thick disk was quite common in S0 galaxies.
@@ -99,6 +103,51 @@ measurement of parameters which are sensitive to galaxy mergers and interactions
 stellar mass distribution and dust mass distribution. For complementary, Niankun will give the
 introduction for HI distribution. Then in summary, Pei will give a general overview for the
 effects of environment on galaxy evolution, which will lead the connection to Part 3.
+### Pei Zuo
+Title: The effects of environment on galaxy evolution
+
+The influence of environment affects galaxy evolution in various way. The properties of
+galaxies, such as, morphology, gas content, star formation, and color are significantly different in
+the residence of field, groups, or clusters. The gravitational interactions with other galaxies or the
+cluster potential and hydrodynamical effects as ram pressure stripping are the main effects of
+environment. These activities leave influences on the gas and modify the star formation of
+galaxies. I will interview the integrated and resolved observations at multiple wavelengths and
+compare them with simulations and techniques of model comprehensively, and also summarize
+the global picture of galaxy evolution in different environments.
+
+### Xuchen Lin
+Title: Asymmetry - measurement and scientific significance
+
+Galaxy's morphology is one of the most accessible tracers of its physical structure. The
+organization of light that reaches us at a certain wavelength can tell us the galaxy's current
+composition and its possible history. Asymmetry is the most intuitive morphology of a galaxy,
+which might indicate the galaxies history of perturbation. Decades ago, there has been attempt to
+measure it reliably. In this talk, I'll introduce the motivation of asymmetry measurements and its
+refinements during the past years. Then, its function in the research of environmental effects will
+be discussed.
+
+### Niankun Yu
+Title: Measurement of HI distribution in galaxy mergers and interactions
+
+The atomic hydrogen traces the galaxy kinematics and dynamics by the H I emission at 21 cm
+due to its extend distribution. The galaxy-galaxy interaction makes a profound effect on the
+atomic gas content and distribution. The atomic gas fraction and central surface density are
+enhanced in mergers. I will summarize how to measure the H I profile asymmetry, radial profile,
+and tidal structure for galaxy mergers and interactions from both simulation and observation.
+
+### Yang Li
+Title: Measurement of structure parameters sensitive to galaxy mergers and interactions
+
+Different from traditional wide field surveys, deep surveys provide opportunities to measure
+more low surface brightness substructures around galaxies. Visual inspection of galaxy
+morphology and tidal features are inefficient and non-quantitative. Many non-parametric
+measurements of galaxy-galaxy interaction or mergers are in the place to trace not only types of
+the dynamic process, but also stage or strength of it. In this talk we will discuss about several
+kinds of techniques to measure the galaxy asymmetry or tidal features, including CAS, Gini-
+M20, Shape asymmetry, Multimode, Intensity and Deviation (MID), lopsidedness, et al. In
+addition, we will briefly introduce application of Machine Learning in morphological diagnostic
+of galaxy images.
+
 
 ### 1.3 Galaxy clusters
 
