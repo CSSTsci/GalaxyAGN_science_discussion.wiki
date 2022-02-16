@@ -1,6 +1,5 @@
 - [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#techniques-to-measure-asymmetry-and-other-non-parametric-parameters-sensitive-to-mergers-and-tidal-interactions)
   - [1.1 Galactic scale measurements](#11-galactic-scale-measurements)
-    - [Structure decomposition and classification of UCDs in the Virgo cluster (Wang Kaixiang)](#Wang-Kaixiang) on 
     - [Measurement of Properties of Galactic Bars and Implications (Zezhong Liang)](#Zezhong-Liang) on 21/10/14
     - [Measuring the Hi thick disk (Yun Zheng)](#Yun-Zheng) on 21/10/28
     - [Measuring the properties of the stellar halo (Dewang Xu)](#Dewang-Xu) on 21/11/11
@@ -12,6 +11,10 @@
     - [Measurement of HI distribution in galaxy mergers and interactions (Niankun Yu)](#Niankun-Yu)
     - [Measurement of structure parameters sensitive to galaxy mergers and interactions (Yang Li)](#Yang-Li)
   - [1.3 Galaxy clusters](#13-galaxy-clusters)
+    - [Structure decomposition and classification of UCDs in the Virgo cluster (Kaixiang Wang)](#Kaixiang-Wang)
+    - [Measuring intra-cluster light in the galaxy cluster (Chao Ma)](#Chao-Ma)
+    - [The Phase-Space Diagram for studying orbital history (Dong Yang)](#Dong-Yang)
+    - [How to measure mass of dark matter halo (Dingyi Zhao)](#Dingyi-Zhao)
 
 - [2. Quasar/AGN variability](#2-quasaragn-variability)
   - [Introduction to the Variability of AGNs (Basic Methods) (Yuming Fu)](#Yuming-Fu) on 21/11/04
@@ -166,6 +169,28 @@ first discussed. In addition, Chao will also talk about the measurements of intr
 Then the other important properties of galaxy clusters is the dynamics, which will be introduced
 by Dong about the phase-space diagram. This lead to the question of how important the dark
 matter halo affect the dynamics and gas accretion, which will be introduced by Dingyi.
+
+#### Kaixiang Wang
+Title: Structure decomposition and classification of UCDs in the Virgo cluster
+
+Ultra-compact dwarf galaxies (UCDs) appear to be an intermediate population of stellar systems that bridge the gap between globular clusters (GCs) and dwarf elliptical galaxies (dEs) in the size-luminosity plane. Two main formation scenarios for UCDs are suggested, either from tidally stripped nucleated galaxies or simply the most massive GCs. The contribution of each formation channel is not well constrained yet. Identifying the origin of individual UCDs is observationally very difficult and expensive for these barely resolved objects.
+We present a detailed structural analysis of over 600 ultra-compact dwarf (UCD) galaxies candidates in the Virgo Cluster, based on deep ground-based imaging from the Next Generation Virgo Cluster Survey (NGVS). We found the surface brightness profiles of some UCDs can be well described by inner King and outer Sérsic profiles through dedicated UCD image fitting by GALFIT. We have identified ~60 UCDs with faint stellar envelopes (UCD,Es) in the Virgo cluster, through a combination of surface brightness profile, fitting parameters, residuals and radial velocities. It is the largest sample of UCD,Es so far, and a great sample for investigating the evolutionary link between UCDs and nucleated dwarf galaxies. Properties such as spatial distribution, color and size-luminosity relation strongly suggest these UCD,Es are nucleated galaxies undergoing tidal stripping, and we “catch” these systems in the act of transformation. This work proves the ability of studying UCD origin through image analysis with CSST imaging.
+
+#### Chao Ma
+Title: Measuring intra-cluster light in the galaxy cluster.
+
+Intra-cluster light (ICL) is an important component of galaxy cluster or group. It is the diffuse, low-surface brightness starlight occupying the intergalactic space, comprised of stars which are not belong to any particular cluster galaxy. The stars constituting ICL are commonly believed to originate from the ongoing tidal interaction between galaxy members. The physical scales of the ICL is several hundreds of kpc. As luminous tracer of global gravitational potential of its host cluster, characterizing ICL can not only decode the information of cluster assembly history, but also aid our understanding of galaxy evolution. However, the studies of ICL have been limited due to low surface brightness and the entanglement with extended envelopes of bright cluster galaxies, and different studies have resulted in inconsistent results.
+In my talk, I will firstly introduce a plethora of ICL formation mechanisms that have been proposed in the literature. Then the main part will review the previous technical methods in quantifying and modeling ICL distribution. In the last, as a byproduct of my HFF cluster analysis, I will present our new way to derive the real distribution of ICL.
+
+#### Dong Yang
+Title: The Phase-Space Diagram for studying orbital history
+
+Many physical processes take place at galaxy cluster and work together in galaxy quenching and morphology transformation. However, they work at varying cluster-centric radius with different timescales, which means they are sensitive to the path taken through the cluster, or, the orbital history of satellites. The orbital history can be parameterized in a number of ways, like time since infall, the closest distance to the center or the number of orbits completed since infall. In this talk, I will introduce the phase space diagram (the diagram of cluster-centric radius and velocity offset) for constraining the orbital history. I will show the reason why it can be used for studying the orbital history and then give some examples for nearby clusters.
+
+#### Dingyi Zhao
+Title: How to measure mass of dark matter halo
+
+The measurement of dark matter halo's mass will help us to understand the formation and evolution of galaxies, provide a basis for interpreting the large scale structure observation, constrain the cosmology parameters and distinguish various dark matter models to probe the nature of dark matter. In principle, we can use the kinematics of some tracers, e.g., globular clusters, member galaxies, to model the distribution of the dark matter density distribution, then get the mass of dark matter halo. But this method has large limitation and its scatter will be large when the number of the tracers is small. Fortunately, Some other studies, such as the correlation function, reveal that the mass of dark matter halo is related with other parameters. This enable people estimate the mass of dark matter halo indirectly. The presentation will review some methods used to measure the mass of dark matter halo, for example, using the kinematics of satellite galaxy, using weak gravitational lensing, abundance matching method and so on. This presentation will also talk about their advantages and disadvantages.
 
 ## 2. Quasar/AGN variability
 
