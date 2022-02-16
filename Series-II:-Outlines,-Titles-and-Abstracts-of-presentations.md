@@ -1,11 +1,11 @@
 - [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#techniques-to-measure-asymmetry-and-other-non-parametric-parameters-sensitive-to-mergers-and-tidal-interactions)
   - [1.1 Galactic scale measurements](#11-galactic-scale-measurements)
     - [Structure decomposition and classification of UCDs in the Virgo cluster (Wang Kaixiang)](#Wang-Kaixiang) on 
-    - [Measurement of Properties of Galactic Bars and Implications (Zezhong Liang)](#Zezhong-Liang) on
-    - [Measuring the Hi thick disk (Yun Zheng)](#Yun-Zheng) on
-    - [Measuring the properties of the stellar halo (Dewang Xu)](#Dewang-Xu) on
-    - [Probe the star formation history by SED fitting (Shun Wang)](#Shun-Wang) on
-    - [The thick disks of extra-galaxies: decomposition method and significance (Huiling Chen)](#Huiling-Chen) on
+    - [Measurement of Properties of Galactic Bars and Implications (Zezhong Liang)](#Zezhong-Liang) on 21/10/14
+    - [Measuring the Hi thick disk (Yun Zheng)](#Yun-Zheng) on 21/10/28
+    - [Measuring the properties of the stellar halo (Dewang Xu)](#Dewang-Xu) on 21/11/11
+    - [Probe the star formation history by SED fitting (Shun Wang)](#Shun-Wang) on 21/11/25
+    - [The thick disks of extra-galaxies: decomposition method and significance (Huiling Chen)](#Huiling-Chen) on 21/12/16
   - [1.2 Mergers and interacting pairs](#12-mergers-and-interacting-pairs)
     - [The effects of environment on galaxy evolution (Pei Zuo)](#Pei-Zuo)
     - [Asymmetry - measurement and scientific significance (Xuchen Lin)](#Xuchen-Lin)
