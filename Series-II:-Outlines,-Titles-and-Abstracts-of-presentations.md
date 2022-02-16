@@ -1,7 +1,16 @@
 - [1. Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions](#techniques-to-measure-asymmetry-and-other-non-parametric-parameters-sensitive-to-mergers-and-tidal-interactions)
   - [1.1 Galactic scale measurements](#11-galactic-scale-measurements)
     - [Structure decomposition and classification of UCDs in the Virgo cluster (Wang Kaixiang)](#Wang-Kaixiang) on 
+    - [Measurement of Properties of Galactic Bars and Implications (Zezhong Liang)](#Zezhong-Liang) on
+    - [Measuring the Hi thick disk (Yun Zheng)](#Yun-Zheng) on
+    - [Measuring the properties of the stellar halo (Dewang Xu)](#Dewang-Xu) on
+    - [Probe the star formation history by SED fitting (Shun Wang)](#Shun-Wang) on
+    - [The thick disks of extra-galaxies: decomposition method and significance (Huiling Chen)](#Huiling-Chen) on
   - [1.2 Mergers and interacting pairs](#12-mergers-and-interacting-pairs)
+    - [The effects of environment on galaxy evolution (Pei Zuo)](#Pei-Zuo)
+    - [Asymmetry - measurement and scientific significance (Xuchen Lin)](#Xuchen-Lin)
+    - [Measurement of HI distribution in galaxy mergers and interactions (Niankun Yu)](#Niankun-Yu)
+    - [Measurement of structure parameters sensitive to galaxy mergers and interactions (Yang Li)](#Yang-Li)
   - [1.3 Galaxy clusters](#13-galaxy-clusters)
 
 - [2. Quasar/AGN variability](#2-quasaragn-variability)
