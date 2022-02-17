@@ -2,7 +2,7 @@
 
 ## Time of the discussion
 
-It happens every week from 9:30-11:00 am every Thursday starts from Oct. 14th via tecentmeeting:
+It happens every tuesday from 9:30-11:00 am, starting from 2022.2.22 via Hybrid mode (in-person and Tecent Meeting):
 https://meeting.tencent.com/dm/m8JobdL18QtN
 
 The screen recordings:
@@ -12,8 +12,8 @@ https://disk.pku.edu.cn/#/link/5F384CEED0D7A8B5F4CF0CD354ADF9D8
 
 Every discussion has two sections (**We encourage every student and postdoc give at least one topic review or sharing during one series.**): 
 
-1. topic review [at most 40 min talk + 20 min discussion]
-2. interesting paper/idea/question sharing [at most 10 min talk + 20 min discussion] 
+1. topic review [at most 40 min talk + 20 min discussion] (25-30 min talk is the best)
+2. interesting paper/idea/question sharing [at most 10 min talk]  
 
 
 **According to opinions from the SOC/LOC and participants, there has been a few changes to our previous format:**
