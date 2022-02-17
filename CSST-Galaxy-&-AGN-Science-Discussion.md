@@ -3,7 +3,7 @@
 ## Time of the discussion
 
 It happens every tuesday from 9:30-11:00 am, starting from 2022.2.22 via Hybrid mode (in-person and Tecent Meeting):
-https://meeting.tencent.com/dm/m8JobdL18QtN
+https://meeting.tencent.com/dm/zPodxtnhRFwS
 
 The screen recordings:
 https://disk.pku.edu.cn/#/link/5F384CEED0D7A8B5F4CF0CD354ADF9D8
