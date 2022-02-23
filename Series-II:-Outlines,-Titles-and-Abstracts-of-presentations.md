@@ -117,16 +117,9 @@ introduction for HI distribution. Then in summary, Pei will give a general overv
 effects of environment on galaxy evolution, which will lead the connection to Part 3.
 
 #### Pei Zuo
-Title: The effects of environment on galaxy evolution
+Title: The diagnostics of environmental effects on galaxy evolution based on multiwavelength observations
 
-The influence of environment affects galaxy evolution in various way. The properties of
-galaxies, such as, morphology, gas content, star formation, and color are significantly different in
-the residence of field, groups, or clusters. The gravitational interactions with other galaxies or the
-cluster potential and hydrodynamical effects as ram pressure stripping are the main effects of
-environment. These activities leave influences on the gas and modify the star formation of
-galaxies. I will interview the integrated and resolved observations at multiple wavelengths and
-compare them with simulations and techniques of model comprehensively, and also summarize
-the global picture of galaxy evolution in different environments.
+The influence of environment affects galaxy evolution in various way. The properties of galaxies, such as, morphology, gas content, star formation, and color are significantly different in the residence of field, groups, or clusters. The gravitational interactions with other galaxies or the cluster potential and hydrodynamical effects as ram pressures stripping are the main effects of environment.  The diagnostics based on multiwavelength observations, which include optical imaging, HI interferometric data, CO emissions, Hα or UV, X-ray, and radio continuum halo can be used for investigating environmental effects in galaxy groups, galaxy clusters, and different types of galaxies.  These diagnostic tools can help us understand how the different components in the environment affect the evolution of galaxies in details, such as, asymmetry of stellar disk, ram pressure of gas, perturbed and extraplanar star formation distribution, and X-ray tail, etc. I will interview the observational tools of diagnosing the effects of environment and present the latest progress of multiwavelength analysis of galaxy evolution caused by environment.
 
 #### Xuchen Lin
 Title: Asymmetry - measurement and scientific significance
