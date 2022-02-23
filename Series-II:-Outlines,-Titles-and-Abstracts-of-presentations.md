@@ -6,7 +6,7 @@
     - [Probe the star formation history by SED fitting (Shun Wang)](#Shun-Wang) on 21/11/25
     - [The thick disks of extra-galaxies: decomposition method and significance (Huiling Chen)](#Huiling-Chen) on 21/12/16
   - [1.2 Mergers and interacting pairs](#12-mergers-and-interacting-pairs)
-    - [The effects of environment on galaxy evolution (Pei Zuo)](#Pei-Zuo) on 22/
+    - [The effects of environment on galaxy evolution (Pei Zuo)](#Pei-Zuo) on 22/02/22
     - [Asymmetry - measurement and scientific significance (Xuchen Lin)](#Xuchen-Lin)
     - [Measurement of HI distribution in galaxy mergers and interactions (Niankun Yu)](#Niankun-Yu)
     - [Measurement of structure parameters sensitive to galaxy mergers and interactions (Yang Li)](#Yang-Li)
