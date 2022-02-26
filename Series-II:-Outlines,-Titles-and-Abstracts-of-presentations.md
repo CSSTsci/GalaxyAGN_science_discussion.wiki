@@ -21,7 +21,7 @@
   - [Spectroscopic and Photometric Reverberation Mapping of Broad Emission Lines of AGNs (Qinchun Ma)](#Qinchun-Ma) on 21/11/18
   - [Mapping Physical Properties of Accretion Disk from Continuum Reverberation (Ruancun Li)](#Ruancun-Li) on 21/12/02
   - [Radio Variability as the Indication of AGN Activity in Quasars (Yuanqi Liu)](#Yuanqi-Liu) on 22/01/06
-  - [The Changing-look AGNs and Their Variability (Junjie Jin)](#Junjie-Jin) on 22/01/
+  - [The Changing-look AGNs and Their Variability (Junjie Jin)](#Junjie-Jin) on 22/03/01
 
 ## Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
 
