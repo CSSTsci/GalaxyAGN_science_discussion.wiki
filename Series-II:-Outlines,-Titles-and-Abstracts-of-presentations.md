@@ -7,7 +7,7 @@
     - [The thick disks of extra-galaxies: decomposition method and significance (Huiling Chen)](#Huiling-Chen) on 21/12/16
   - [1.2 Mergers and interacting pairs](#12-mergers-and-interacting-pairs)
     - [The effects of environment on galaxy evolution (Pei Zuo)](#Pei-Zuo) on 22/02/22
-    - [Asymmetry - measurement and scientific significance (Xuchen Lin)](#Xuchen-Lin)
+    - [Asymmetry - measurement and scientific significance (Xuchen Lin)](#Xuchen-Lin) on 22/03/08
     - [Measurement of HI distribution in galaxy mergers and interactions (Niankun Yu)](#Niankun-Yu)
     - [Measurement of structure parameters sensitive to galaxy mergers and interactions (Yang Li)](#Yang-Li)
   - [1.3 Galaxy clusters](#13-galaxy-clusters)
