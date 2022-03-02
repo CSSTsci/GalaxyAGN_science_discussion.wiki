@@ -38,10 +38,11 @@ Every discussion has two sections (**We encourage every student and postdoc give
     5.  Metallicities in gas and stars (LOC: [Dingyi Zhao](1901110228@pku.edu.cn)) (Speakers:[Cheqiu Lyu](mailto:lyucq@pku.edu.cn), [XXX](XXX@XXX)) 
 
 * ### interesting paper/idea/question sharing
-  * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and Galaxy. Four people form a group, which is responsible for the sharing of one month. The order is determined internally. 
+  * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and Galaxy.
+* ### Free Discussion
+  * Attendees can volunteer to lead a free discussion about CSST and the major science topics.
 
-    Group : [Niankun](mailto:niankun@pku.edu.cn), [Mingyang](mailto:mingyangzhuang@pku.edu.cn), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn), [Kaixiang](mailto:kaixiang.wang@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn),
-
+  * [**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 
 
@@ -59,11 +60,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
   * The captain need to book a tencentmeeting room for their session, and will be responsible for sending the meeting room address to all participants.
 
 
-* ### Free Discussion
 
-  * Attendees can volunteer to lead a free discussion about CSST and the major science topics.
-
-  * [**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 
 
