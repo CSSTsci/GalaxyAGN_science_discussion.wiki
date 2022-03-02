@@ -47,7 +47,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 
-Key timelines for starting Series II:
+## Key timelines for starting Series II:
 
 > Sep 10th, students/postdocs sign for topics
 
