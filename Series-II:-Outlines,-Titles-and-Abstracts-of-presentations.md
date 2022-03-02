@@ -25,7 +25,7 @@
 
 - [3. BPT diagram and other diagnostics to separate AGN from star forming activity](#3-BPT-diagram-and-other-diagnostics-to-separate-AGN-from-star-forming-activity)
   - [Introduction of Multi-band Diagrams for AGN Selection (Lulu Zhang)](#Lulu-Zhang) on 22/15/03
-  - [Brief Introduction for Mechanism of BPT Diagram and their Application (Yuchen Liu](#Yuchen-Liu) on 22/29/03
+  - [Brief Introduction for Mechanism of BPT Diagram and their Application (Yuchen Liu)](#Yuchen-Liu) on 22/29/03
   - [BPT Diagram at High Redshift (Weiyang Liu)](#Weiyang-Liu) on 22/12/04
 
 
