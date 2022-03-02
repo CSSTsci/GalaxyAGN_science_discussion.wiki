@@ -23,6 +23,12 @@
   - [Radio Variability as the Indication of AGN Activity in Quasars (Yuanqi Liu)](#Yuanqi-Liu) on 22/01/06
   - [The Changing-look AGNs and Their Variability (Junjie Jin)](#Junjie-Jin) on 22/03/01
 
+- [3. BPT diagram and other diagnostics to separate AGN from star forming activity](#3-BPT-diagram-and-other-diagnostics-to-separate-AGN-from-star-forming-activity)
+  - [Introduction of Multi-band Diagrams for AGN Selection (Lulu Zhang)](#Lulu-Zhang) on 22/15/03
+  - [Brief Introduction for Mechanism of BPT Diagram and their Application (Yuchen Liu](#Yuchen-Liu) on 22/29/03
+  - [BPT Diagram at High Redshift (Weiyang Liu)](#Weiyang-Liu) on 22/12/04
+
+
 ## Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
 
 ### 1.1 Galactic scale measurements
@@ -222,3 +228,28 @@ Abstract: The variability of quasars over the entire electromagnetic spectra bec
 Title: The Changing-look AGNs and Their Variability
 
 Abstract: The “Changing-look” active galactic nuclei (CL-AGNs) are a newly-discovered class of AGNs that show the appearance (or disappearance) of broad emission lines within a short time scale (a few years to decades) and are often associated with dramatic changes in their continua emissions. Discoveries of CL-AGNs indicate a more complex picture of the AGN unification model. While the physical origin of CL-AGNs is still not fully understood, a few mechanisms are plausible explanations, including: 1) Variable obscuration, 2) Variable accretion rate and 3) Tidal disruption events (TDEs). The variability of CL-AGNs has been found in photometric bands from X-ray to mid-IR, and in the optical emission lines (e.g. Ha, Hb and MgII) and continua from spectroscopy, which provides powerful tools for finding CL-AGNs. The characteristics of variability are key to distinguishing between different mechanisms of CL-AGNs. CL-AGNs are also ideal samples to study AGNs and their host galaxies in a unique way. For example, the “turn-off” CL-AGNs provide us an unprecedented chance to directly investigate the host galaxy properties with minimal contamination from the luminous central engine. RM on CL-AGNs also helps us understand whether BLR changes after the type transition. In this talk, I will briefly review the discoveries of CL-AGNs and their possible physical mechanisms. I will also give some examples to show how to use the CL-AGNs as ideal cases to study the properties of AGNs and their host galaxies.
+
+
+
+
+
+## 3. BPT diagram and other diagnostics to separate AGN from star forming activity
+### Outline 
+Since its first identification by observation in 1970s, black hole, especially its active phase known as Active Galactic Nucleus (AGN), has attracted increasing attention by worldwide astronomers. Despite myriads of studies, there are still lots of mysteries about AGN waiting for solved, such as AGN cycle, AGN feedback, and coevolution of AGN and host galaxies. This topic does not try to answer all these fancy mysteries but focuses on a more fundamental problem – how to construct a reliable and complete sample of AGNs for further analysis. To this end, we will first give an introduction of the multi-band diagrams for AGN selection in terms of their mechanisms and caveats (Lulu Zhang). Then, this topic will focus on the most widely used diagram for AGN identification – the BPT diagram, beginning with its mechanism and evolutionary history (Yuchen Liu), followed by the influence factors on its performance, specifically on the key BPT features that may change at high redshift (Weiyang Liu).
+
+### Lulu Zhang
+Title: Introduction of Multi-band Diagrams for AGN Selection
+
+Abstract: Supermassive black hole (SMBH) resides in most, if not all, massive galaxies, and ∼ 40% of these black holes manifest as AGNs. However, identifying AGNs is still a challenging work as any of the indicators for black hole activity (i.e., black hole accretion and subsequent physical 
+processes) has its limitation. In general, multi-wavelength spectral energy distribution (SED) is required for complete and reliable census of AGNs. Without full spectral coverage of the electromagnetic radiation by AGNs, a lot of physical or empirical methods are developed to identify AGNs. Among them, the BPT diagrams are of the most widely used ones that will be introduced by following talks. As the supplement to BPT diagrams when even the optical spectrum is not fully available, this topic review gives an introduction about other useful diagrams for AGN identification (i.e., TBT Diagram; DEW Diagram; Color-Excitation Diagram; Mass-Excitation Diagram; P1 Color Classification; Mid-IR Color-Color Diagrams), especially about their physical 
+mechanisms and applicable conditions.
+
+### Yuchen Liu
+Title: Brief Introduction for Mechanism of BPT Diagram and their Application
+
+Abstract: The extragalactic objects can be affected by many kinds of excitation mechanisms, which can operate different emission line features. So the intensity ratio becomes an important diagnostic for classfying the spectra of extra-galactic objects, which helps understand the relative fraction of star formation, AGN, and shocks in these galaxies. A common method to determine the excitation mechanism of galaxies is known as the BPT diagram, which initially use [OIII]λ5007/Hβ,[NII]λ6583/Hα and [O I]λ6300/Hα for distinguishing among normal HII regions, planetary nebulae, and objects with harder ionizing excitations (AGNs) and setting up a comprehensive classification system. The BPT diagram was firstly come up with in 1980s, and evolved a lot thereafter. For example, other lines like [S II](λ6716+λ6731)/Hα are involved and found sensitive to the hardness of ionizing radiation field. And many useful line ratios in the infrared are also included. In this talk, first, I will briefly introduce how BPT diagram was made, and explain its important role on the classifications of extragalactic objects. Also, I will talk about some different line ratios for different samples and their advantages.
+
+### Weiyang Liu
+Title: BPT Diagram at High Redshift
+
+Abstract: AGN and star-forming galaxies form two sequences on the BPT diagram. The position of sequence can be affected by the metallicity of the ionized gas, the ISM pressure, the hardness of the ionizing radiation field, and the ionization parameter. The evolution of galaxies properties will therefore change the position of galaxies on the BPT diagram as a function of redshift. For example, the majority of galaxies at z > 0.4 show an offset toward larger [N II]/Hα and [O III]/Hβ ratios compared with local galaxies, which may be caused by a higher ionization parameter in high redshift galaxies. In this report, I will briefly introduce how the key BPT features may change at high redshift based on changing galaxies properties. Finally, I will give a brief summary and comparison about the multi-band diagrams and the BPT diagram.
