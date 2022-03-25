@@ -139,13 +139,9 @@ refinements during the past years. Then, its function in the research of environ
 be discussed.
 
 #### Niankun Yu
-Title: Measurement of HI distribution in galaxy mergers and interactions
+Title: H I Content and Distribution in Nearby Early-type Galaxies
 
-The atomic hydrogen traces the galaxy kinematics and dynamics by the H I emission at 21 cm
-due to its extend distribution. The galaxy-galaxy interaction makes a profound effect on the
-atomic gas content and distribution. The atomic gas fraction and central surface density are
-enhanced in mergers. I will summarize how to measure the H I profile asymmetry, radial profile,
-and tidal structure for galaxy mergers and interactions from both simulation and observation.
+Early-type galaxies (ETGs) are typically red and dispersion-dominated with little or no gas. The neutral atomic hydrogen (H I) detection rate for ETGs is less than 10% in dense cluster environments, while ~40%-60% in the field. The H I distribution varies from regular disk to unsettled morphology, such as tidal or accretion tails, and H I clouds in the circular-galactic medium. However, large H I reservoirs are detected in some ETGs, such as NGC 612, IC 4200, and some ETGs detected by HIPASS. The abundant H I in ETGs show large, regular disks or ring like structures. Around 60% H I deficient ETGs with low stellar velocity dispersion show gas replenishment in the central region, which is likely to be detected in radio continuum and star formation activity.
 
 #### Yang Li
 Title: Measurement of structure parameters sensitive to galaxy mergers and interactions
