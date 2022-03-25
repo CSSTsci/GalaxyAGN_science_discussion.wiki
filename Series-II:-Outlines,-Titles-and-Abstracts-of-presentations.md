@@ -8,7 +8,7 @@
   - [1.2 Mergers and interacting pairs](#12-mergers-and-interacting-pairs)
     - [The effects of environment on galaxy evolution (Pei Zuo)](#Pei-Zuo) on 22/02/22
     - [Asymmetry - measurement and scientific significance (Xuchen Lin)](#Xuchen-Lin) on 22/03/08
-    - [Measurement of HI distribution in galaxy mergers and interactions (Niankun Yu)](#Niankun-Yu)
+    - [Measurement of HI distribution in galaxy mergers and interactions (Niankun Yu)](#Niankun-Yu) on 22/03/29
     - [Measurement of structure parameters sensitive to galaxy mergers and interactions (Yang Li)](#Yang-Li)
   - [1.3 Galaxy clusters](#13-galaxy-clusters)
     - [Structure decomposition and classification of UCDs in the Virgo cluster (Kaixiang Wang)](#Kaixiang-Wang)
@@ -24,9 +24,9 @@
   - [The Changing-look AGNs and Their Variability (Junjie Jin)](#Junjie-Jin) on 22/03/01
 
 - [3. BPT diagram and other diagnostics to separate AGN from star forming activity](#3-BPT-diagram-and-other-diagnostics-to-separate-AGN-from-star-forming-activity)
-  - [Introduction of Multi-band Diagrams for AGN Selection (Lulu Zhang)](#Lulu-Zhang) on 22/15/03
-  - [Brief Introduction for Mechanism of BPT Diagram and their Application (Yuchen Liu)](#Yuchen-Liu) on 22/29/03
-  - [BPT Diagram at High Redshift (Weiyang Liu)](#Weiyang-Liu) on 22/12/04
+  - [Introduction of Multi-band Diagrams for AGN Selection (Lulu Zhang)](#Lulu-Zhang) on 22/03/22
+  - [Brief Introduction for Mechanism of BPT Diagram and their Application (Yuchen Liu)](#Yuchen-Liu) on 22/04/05
+  - [BPT Diagram at High Redshift (Weiyang Liu)](#Weiyang-Liu) on 22/04/19
 
 
 ## Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
