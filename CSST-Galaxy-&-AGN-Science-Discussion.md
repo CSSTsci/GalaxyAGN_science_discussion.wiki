@@ -6,7 +6,7 @@ It happens every tuesday from 9:30-11:00 am, starting from 2022.2.22 via Hybrid 
 https://meeting.tencent.com/dm/zPodxtnhRFwS
 
 The screen recordings:
-https://disk.pku.edu.cn/#/link/5F384CEED0D7A8B5F4CF0CD354ADF9D8
+https://disk.pku.edu.cn/link/3EF4405BD7D78295F59FAA3B8776AB7F
 
 ## Form of the discussion
 
