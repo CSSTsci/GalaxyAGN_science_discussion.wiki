@@ -144,17 +144,9 @@ Title: H I Content and Distribution in Nearby Early-type Galaxies
 Early-type galaxies (ETGs) are typically red and dispersion-dominated with little or no gas. The neutral atomic hydrogen (H I) detection rate for ETGs is less than 10% in dense cluster environments, while ~40%-60% in the field. The H I distribution varies from regular disk to unsettled morphology, such as tidal or accretion tails, and H I clouds in the circular-galactic medium. However, large H I reservoirs are detected in some ETGs, such as NGC 612, IC 4200, and some ETGs detected by HIPASS. The abundant H I in ETGs show large, regular disks or ring like structures. Around 60% H I deficient ETGs with low stellar velocity dispersion show gas replenishment in the central region, which is likely to be detected in radio continuum and star formation activity.
 
 #### Yang Li
-Title: Measurement of structure parameters sensitive to galaxy mergers and interactions
+Title: Measurement and application of structure parameters sensitive to galaxy dynamical perturbation
 
-Different from traditional wide field surveys, deep surveys provide opportunities to measure
-more low surface brightness substructures around galaxies. Visual inspection of galaxy
-morphology and tidal features are inefficient and non-quantitative. Many non-parametric
-measurements of galaxy-galaxy interaction or mergers are in the place to trace not only types of
-the dynamic process, but also stage or strength of it. In this talk we will discuss about several
-kinds of techniques to measure the galaxy asymmetry or tidal features, including CAS, Gini-
-M20, Shape asymmetry, Multimode, Intensity and Deviation (MID), lopsidedness, et al. In
-addition, we will briefly introduce application of Machine Learning in morphological diagnostic
-of galaxy images.
+Different from traditional wide field surveys, deep surveys provide opportunities to measure more low surface brightness substructures around galaxies. Visual inspection of galaxy morphology and asymmetry are inefficient and non-quantitative. Many non-parametric measurements of galaxy-galaxy interaction or mergers are in the place to trace not only types of the dynamic process, but also stage or strength of it. In this talk we will discuss about a few kinds of techniques to measure the galaxy asymmetry, including Gini- M20, Multimode, Intensity and Deviation (MID), lopsidedness, tidal parameter, et al., and their dynamical origins. In addition, we will briefly introduce application of Machine Learning in identification of galaxy pairs.
 
 
 ### 1.3 Galaxy clusters
