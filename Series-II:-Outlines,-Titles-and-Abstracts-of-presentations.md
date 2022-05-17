@@ -29,9 +29,9 @@
   - [BPT Diagram at High Redshift (Weiyang Liu)](#Weiyang-Liu) on 22/04/26
 
 - [4. Slitless spectroscopy](#4-Slitless-spectroscopy)
-  - [The history of slitless spectrum observations: instruments, techniques, telescopes and surveys (Jin Wu)](#jin-Wu) on 22/05/17
-  - [The slitless spectroscopy science with emission (absorptions) lines (Zhiwei Pan)](#Zhiwei-Pan) on 22/05/31
-  - [The slitless spectroscopy science with other information (Yuxuan Pang)](#Yuxuan-Pang) on 22/06/14
+  - [The history of slitless spectrum observations: instruments, techniques, telescopes and surveys (Jin Wu)](#jin-Wu) on 22/05/24
+  - [The slitless spectroscopy science with emission (absorptions) lines (Zhiwei Pan)](#Zhiwei-Pan) on 
+  - [The slitless spectroscopy science with other information (Yuxuan Pang)](#Yuxuan-Pang) on 
 
 ## Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
 
