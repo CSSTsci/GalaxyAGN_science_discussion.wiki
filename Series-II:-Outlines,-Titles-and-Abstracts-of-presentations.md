@@ -11,9 +11,9 @@
     - [Measurement of HI distribution in galaxy mergers and interactions (Niankun Yu)](#Niankun-Yu) on 22/03/29
     - [Measurement of structure parameters sensitive to galaxy mergers and interactions (Yang Li)](#Yang-Li) on 22/4/19
   - [1.3 Galaxy clusters](#13-galaxy-clusters)
-    - [Structure decomposition and classification of UCDs in the Virgo cluster (Kaixiang Wang)](#Kaixiang-Wang)
-    - [Measuring intra-cluster light in the galaxy cluster (Chao Ma)](#Chao-Ma)
-    - [The Phase-Space Diagram for studying orbital history (Dong Yang)](#Dong-Yang)
+    - [Structure decomposition and classification of UCDs in the Virgo cluster (Kaixiang Wang)](#Kaixiang-Wang) on 22/5/10
+    - [Measuring intra-cluster light in the galaxy cluster (Chao Ma)](#Chao-Ma) on 22/5/17
+    - [The Phase-Space Diagram for studying orbital history (Dong Yang)](#Dong-Yang) on 22/5/31
     - [How to measure mass of dark matter halo (Dingyi Zhao)](#Dingyi-Zhao)
 
 - [2. Quasar/AGN variability](#2-quasaragn-variability)
