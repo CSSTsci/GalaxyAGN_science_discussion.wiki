@@ -30,8 +30,8 @@
 
 - [4. Slitless spectroscopy](#4-Slitless-spectroscopy)
   - [The history of slitless spectrum observations: instruments, techniques, telescopes and surveys (Jin Wu)](#jin-Wu) on 22/05/24
-  - [The slitless spectroscopy science with emission (absorptions) lines (Zhiwei Pan)](#Zhiwei-Pan) on 
-  - [The slitless spectroscopy science with other information (Yuxuan Pang)](#Yuxuan-Pang) on 
+  - [The slitless spectroscopy science with emission (absorptions) lines (Zhiwei Pan)](#Zhiwei-Pan) on 22/06/14
+  - [The slitless spectroscopy science with other information (Yuxuan Pang)](#Yuxuan-Pang) on 22/06/28
 
 ## Techniques to measure asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions
 
