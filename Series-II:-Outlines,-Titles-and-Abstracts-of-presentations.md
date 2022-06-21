@@ -14,7 +14,7 @@
     - [Structure decomposition and classification of UCDs in the Virgo cluster (Kaixiang Wang)](#Kaixiang-Wang) on 22/5/10
     - [Measuring intra-cluster light in the galaxy cluster (Chao Ma)](#Chao-Ma) on 22/5/17
     - [The Phase-Space Diagram for studying orbital history (Dong Yang)](#Dong-Yang) on 22/5/31
-    - [How to measure mass of dark matter halo (Dingyi Zhao)](#Dingyi-Zhao)
+    - [How to measure mass of dark matter halo (Dingyi Zhao)](#Dingyi-Zhao) on 22/6/21
 
 - [2. Quasar/AGN variability](#2-quasaragn-variability)
   - [Introduction to the Variability of AGNs (Basic Methods) (Yuming Fu)](#Yuming-Fu) on 21/11/04
@@ -269,4 +269,4 @@ Abstract: The HST slitless spectroscopy mode opens a new studying era of galaxy 
 ### Yuxuan Pang
 Title: The slitless spectroscopy science with other information
 
-Abstract: Following the topic 2, the last talk will briefly focus on the HST slitless spectroscopy survey, GLASS, FIGS, and CLEAR, which mainly cover following science goals. First, using more deeper slitless spectra in several different directions, we could get the continuum of fainter objects with the help of forward modeling method. Second, using the modeling results, one can briefly derive the star formation history (SFH) of those galaxies, which helps us learn the galaxy formation in the cosmic noon. Third, Combining the continuum and more precise emission line results together also helps us to estimate the metallicity in stellar phase, which could tell us the metallicity enrichment process and metallicity gradient in galaxies. What’s more, several case studies in GLASS survey that focus on the environment effects on emission lines or SFR will be discussed. At last, a brief discussion of CSST slitless spectroscopy survey will be given.
+Abstract: Following the topic 2, the last talk will briefly focus on the HST slitless spectroscopy survey, GLASS, FIGS, and CLEAR, which mainly cover following science goals. First, using more deeper slitless spectra in several different directions, we could get the continuum of fainter objects with the help of forward modeling method. Second, using the modeling results, one can briefly derive the star formation history (SFH) of those galaxies, which helps us learn the galaxy formation in the cosmic noon. Third, Combining the continuum and more precise absorption line results together also helps us to estimate the metallicity in stellar phase, which could tell us the metallicity enrichment process and metallicity gradient in galaxies. What’s more, several case studies in GLASS survey that focus on the environment effects on emission lines or SFR will be discussed. At last, a brief discussion of CSST slitless spectroscopy survey will be given.
