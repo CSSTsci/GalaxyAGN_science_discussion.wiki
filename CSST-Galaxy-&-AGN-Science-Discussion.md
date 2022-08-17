@@ -18,14 +18,13 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 * ### Topic Review
-  * It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series III; you can find a record of past series from the sidebar. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sep 17th, 2021**):
+  * It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series III; you can find a record of past series from the sidebar. The topics proposed by the SOC for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sep 13th, 2022**):
 
-    1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs,  (LOC: [Ruancun Li](mailto:1901110219@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [Dong Yang](mailto:yd_astro@pku.edu.cn), [Niankun Yu](mailto:niankun@pku.edu.cn), [Chao Ma](mailto:machao@pku.edu.cn), [Kaixiang Wang](mailto:kaixiang.wang@pku.edu.cn), [Dewang Xu](mailto:dwxu@pku.edu.cn), [Xuchen Lin](mailto:linxc@pku.edu.cn), [Huiling Chen](mailto:chen-hl18@pku.edu.cn), [Pei Zuo](mailto:peizuo@pku.edu.cn), [Yun Zheng](mailto:zhengyun2016@pku.edu.cn), [Dingyi Zhao](1901110228@pku.edu.cn), [Yang Li](mailto:liyang23@pku.edu.cn), [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), [XXX](XXX@XXX))
-    2.  Quasar/AGN variability (LOC: [Yuming Fu](mailto:fuym@pku.edu.cn)) (Speakers:  [Ruancun Li](mailto:liruancun@pku.edu.cn), [Yuming Fu](mailto:fuym@pku.edu.cn), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn), [Junjie Jin](mailto:jjjin@pku.edu.cn), [Qinchun Ma](mailto:maqinchun@pku.edu.cn), [XXX](XXX@XXX))
-    3.  BPT diagram and other diagnostics to separate AGN from star forming activity (LOC: [Zhiwei Pan](mailto:1901110222@pku.edu.cn)) (Speakers:[Lulu Zhang](l.l.zhang@pku.edu.cn), [Weiyang Liu](mailto:liuweiyang@pku.edu.cn), [Yuchen Liu](yuchen.liu@stu.pku.edu.cn), [XXX](XXX@XXX))
-    4.  Slitless spectra (LOC: [Jin Wu](mailto:wujin_astro@pku.edu.cn)) (Speakers:[Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Jin Wu](mailto:wujin_astro@pku.edu.cn), [Yuxuan Pang](mailto:1901110223@pku.edu.cn) [XXX](XXX@XXX))
-
-    5.  Metallicities in gas and stars (LOC: [Dingyi Zhao](1901110228@pku.edu.cn)) (Speakers:[Cheqiu Lyu](mailto:lyucq@pku.edu.cn), [XXX](XXX@XXX)) 
+   1.  Topic 1 (LOC: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
+   2.  Topic 2 (LOC: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
+   3.  Topic 3 (LOC: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
+   4.  Topic 4 (LOC: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
+   5.  Topic 5 (LOC: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX)) 
 
 
 
@@ -62,6 +61,24 @@ Every discussion has two sections (**We encourage every student and postdoc give
   * Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outlline, titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). The captain is expected to **collaborate closely with the LOC (who are experienced organizers), and discuss actively with the SOC in advance**, to ensure a fruitful session.
 
   * The captain need to book a tencentmeeting room for their session, and will be responsible for sending the meeting room address to all participants.
+
+
+
+## Previous Topics:
+# Series I:
+   1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs
+   2.  Quasar/AGN variability 
+   3.  BPT diagram and other diagnostics to separate AGN from star forming activity
+   4.  Slitless spectroscopy
+   5.  Metallicities in gas and stars
+
+# Series II:
+   1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs
+   2.  Quasar/AGN variability 
+   3.  BPT diagram and other diagnostics to separate AGN from star forming activity
+   4.  Slitless spectroscopy
+   5.  Metallicities in gas and stars
+
 
 
 
