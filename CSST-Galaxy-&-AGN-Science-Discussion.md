@@ -54,8 +54,9 @@ Every discussion has two sections (**We encourage every student and postdoc give
 [**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 ### Responsibility
-SOC-J: orgnize and host discussion, send email, screen recording, and edit github.
-captains: lead discussions within a group and write the outline.
+* SOC-J: orgnize and host discussion, send email, screen recording, and edit github.
+
+* Captain: lead discussions within a group and write the outline.
 
 
 
