@@ -12,22 +12,8 @@ https://disk.pku.edu.cn/link/3EF4405BD7D78295F59FAA3B8776AB7F
 
 Every discussion has two sections (**We encourage every student and postdoc give at least one topic review or sharing during one series.**): 
 
-1. topic review [~30 mins review + discussion] (no more than 1 hr)
-2. interesting papers/ideas/questions/tools sharing [5-15 mins free talk + discussion]  (no more than 30 mins)
-
-
-## Key Points
-
-1) The "AGN" and "Galaxy" oriented topics are no long separated into parallel sessions, but interleave with each other. The major goal is to enhance conversation between the two directions. 
-
-2) We will emphasize the quality of the outline of each session to be given by the captain at the beginning of the session. This outline should be ~1 page in length (including figure) and needs be submitted with the abstracts by the captain. So that the SOC-S can better identify important but missing pieces. 
-
-3) SOC-J is the captain of a group. They should help the group collaborate better and lead more discussions in order to enhence the logical relationship between each subtopic within a group. When giving a presentation, please follow and clearly show the logical structure.
-
-4) We expect more latest reference in a review. SOC-J should list some core reference with the submitted outlines.
-
-5) We encourage the junior students to ask whatever questions. Dont worry about the naive questions.
-
+1. Topic Review [~30 mins review + discussion] (no more than 1 hr)
+2. Free Talk [5-15 mins free talk + discussion]  (no more than 30 mins)
 
 
 
@@ -41,23 +27,37 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
     5.  Metallicities in gas and stars (LOC: [Dingyi Zhao](1901110228@pku.edu.cn)) (Speakers:[Cheqiu Lyu](mailto:lyucq@pku.edu.cn), [XXX](XXX@XXX)) 
 
-* ### interesting paper/idea/question sharing
+
+
+* ### Free Talk
+  * Interesting papers/ideas/questions/tools/websites sharing
   * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and Galaxy.
-* ### Free Discussion
   * Attendees can volunteer to lead a free discussion about CSST and the major science topics.
 
-  * [**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 
+## Key Points
+
+1) The "AGN" and "Galaxy" oriented topics are no long separated into parallel sessions, but interleave with each other. The major goal is to enhance conversation between the two directions. 
+
+2) We will emphasize the quality of the outline of each session to be given by the captain at the beginning of the session. This outline should be ~1 page in length (including figure) and needs be submitted with the abstracts by the captain. So that the SOC-S can better identify important but missing pieces. 
+
+3) SOC-J is the captain of a group. They should help the group collaborate better and lead more discussions in order to enhence the logical relationship between each subtopic within a group. When giving a presentation, please follow and clearly show the logical structure.
+
+4) We expect more latest reference in a review. SOC-J should list some core reference with the submitted outlines.
+
+5) We encourage the junior students to ask whatever questions. Dont worry about the naive questions.
+ 
+[**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 
-## Key timelines for starting Series II:
+## Key timelines for starting Series III:
 
-> Sep 10th, students/postdocs sign for topics
+> Sep 20th, students/postdocs sign for topics
 
 > Sep 27th, captains of topic 1 and topic 2 submit outlines and programs.
 
-> Oct 14th, Series II starts.
+> Oct 14th, Series III starts.
 
   * Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outlline, titles and abstracts 2 weeks in advance and send them to the SOC members. Also, the captains need sending a program with titles and abstracts of all presentations 1 week in advance to the LOC member (the name right after the topic). The captain is expected to **collaborate closely with the LOC (who are experienced organizers), and discuss actively with the SOC in advance**, to ensure a fruitful session.
 
