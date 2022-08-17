@@ -94,7 +94,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 
-## Orgnizers:
+## Organizers:
 
 ### **SOC-Junior members:** 
 [Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Yuxuan Pang](mailto:1901110223@pku.edu.cn) (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA), [Changhao Chen](mailto:cch0720@mail.ustc.edu.cn) (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), [Dingyi Zhao](mailto:1901110228@pku.edu.cn) (PKU, KIAA), and [Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn) (NJU).
