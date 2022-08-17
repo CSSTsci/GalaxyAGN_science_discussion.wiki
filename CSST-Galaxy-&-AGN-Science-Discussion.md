@@ -75,7 +75,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 ## Previous Topics:
-# Series I:
+### Series I:
    1.  Morphology, Structure and Kinematic
    2.  Quasar survey
    3.  Measure the mass of AGN host galaxies: methods and uncertainties
@@ -83,7 +83,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
    5.  Feedback of baryons and black holes
    6.  Photometric Redshifts
 
-# Series II:
+### Series II:
    1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs
    2.  Quasar/AGN variability 
    3.  BPT diagram and other diagnostics to separate AGN from star forming activity
@@ -94,8 +94,10 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 
+## Orgnizers:
 
+### **SOC-Junior members:** 
+[Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Yuxuan Pang](mailto:1901110223@pku.edu.cn) (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA), [Changhao Chen](mailto:cch0720@mail.ustc.edu.cn) (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), [Dingyi Zhao](mailto:1901110228@pku.edu.cn) (PKU, KIAA), and [Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn) (NJU).
 
-**SOC-Junior members:** [Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Yuxuan Pang](mailto:1901110223@pku.edu.cn) (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA), [Changhao Chen](mailto:cch0720@mail.ustc.edu.cn) (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), [Dingyi Zhao](mailto:1901110228@pku.edu.cn) (PKU, KIAA), and [Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn) (NJU).
-
-**SOC-Senior members:** Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA) and Xuebing Wu (PKU, KIAA).
+### **SOC-Senior members:** 
+Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA) and Xuebing Wu (PKU, KIAA).
