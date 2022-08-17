@@ -76,11 +76,12 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 ## Previous Topics:
 # Series I:
-   1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs
-   2.  Quasar/AGN variability 
-   3.  BPT diagram and other diagnostics to separate AGN from star forming activity
-   4.  Slitless spectroscopy
-   5.  Metallicities in gas and stars
+   1.  Morphology, Structure and Kinematic
+   2.  Quasar survey
+   3.  Measure the mass of AGN host galaxies: methods and uncertainties
+   4.  Environmental effects on galaxies
+   5.  Feedback of baryons and black holes
+   6.  Photometric Redshifts
 
 # Series II:
    1.  Techniques to measure (1) asymmetry and other non-parametric parameters sensitive to mergers and tidal interactions, (2) morphological types, (3) bars and other non-axisymmetric features, (4) intracluster light, (5) diffuse outer structures, (6) thick disk, (7) galaxy population properties in clusters, (8) nuclear star clusters, including UCDs
