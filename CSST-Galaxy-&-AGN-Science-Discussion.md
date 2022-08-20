@@ -20,11 +20,11 @@ Every discussion has two sections (**We encourage every student and postdoc give
 * ### Topic Review
   * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series III; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sep 13th, 2022**):
 
-   1.  Topic 1----Latest JWST results (SOC-J: [Qinyue Fei](mailto:qyfei@pku.edu.cn)) (Speakers: [XXX](XXX@XXX))
+   1.  Topic 1----Latest JWST results (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
    2.  Topic 2----Lyman alpha and lyC from galaxies (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
    3.  Topic 3----Sky surveys (SOC-J: [Zhiwei Pan](mailto:1901110222@pku.edu.cn)(TBD)) (Speakers: [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn), [Qinyue Fei](mailto:qyfei@pku.edu.cn))
    4.  Topic 4----Simulations with different scales (SOC-J: [Shun Wang](mailto:s.wang@pku.edu.cn)(TBD)) (Speakers: [XXX](XXX@XXX))
-   5.  Topic 5----AGN torus (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX)) 
+   5.  Topic 5----AGN torus (SOC-J: [Qinyue Fei](mailto:qyfei@pku.edu.cn)) (Speakers: [XXX](XXX@XXX)) 
 
   * Details:
    1.  Topic 1----Latest JWST results: a series that summarizes all the latest JWST results on topics we have previously covered. Everyone needs to ingest and digest the historic developments that occur practically daily on the arXiv based on the flood of jwst results. (JWST high-z papers in a [note](https://ygpz5bmpih.feishu.cn/docx/doxcnBtn51W93QF1BVLjcHkERte) --Provided by Song Huang)
