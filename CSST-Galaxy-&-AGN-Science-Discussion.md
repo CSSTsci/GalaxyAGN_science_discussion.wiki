@@ -18,15 +18,15 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 * ### Topic Review
-  * It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series III; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sep 13th, 2022**):
+  * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series III; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sep 13th, 2022**):
 
    1.  Topic 1----Latest JWST results (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
    2.  Topic 2----Lyman alpha and lyC from galaxies (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
-   3.  Topic 3----Sky surveys (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
+   3.  Topic 3----Sky surveys (SOC-J: [Zhiwei Pan](mailto:1901110222@pku.edu.cn)) (Speakers: [Zhiwei Pan](mailto:1901110222@pku.edu.cn))
    4.  Topic 4----Simulations with different scales (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
    5.  Topic 5----AGN torus (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX)) 
 
- * Details:
+  * Details:
    1.  Topic 1----Latest JWST results: a series that summarizes all the latest JWST results on topics we have previously covered. Everyone needs to ingest and digest the historic developments that occur practically daily on the arXiv based on the flood of jwst results. (JWST high-z papers in a [note](https://ygpz5bmpih.feishu.cn/docx/doxcnBtn51W93QF1BVLjcHkERte) --Provided by Song Huang)
    2.  Topic 2----Lyman alpha and lyC from galaxies: a topic about Lyman alpha emission and Lyman continum emission from galaxies. CSST will be the most powerful telescope to detect LYC in the future.
    3.  Topic 3----Sky surveys: introduce some recent survey (e.g. PHANGS-MUSE), and their representative science cases. There are several sky surveys we should be familiar with, some new and even some not very new: GAMA, PanSTARRS, HSC, DESI, various SKA pathfinders, LOFAR; upcoming Euclid, Roman, LSST.  All of these as they relate to galaxies and AGNs, of course. 
