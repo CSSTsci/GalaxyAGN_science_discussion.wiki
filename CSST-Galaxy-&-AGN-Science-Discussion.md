@@ -20,7 +20,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 * ### Topic Review
   * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-7** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series III; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sep 13th, 2022**):
 
-   1.  Topic 1----Latest JWST results (SOC-J: [Zhiwei Pan](mailto:1901110222@pku.edu.cn)(TBD)) (Speakers: [XXX](XXX@XXX))
+   1.  Topic 1----Latest JWST results (SOC-J: [Ruancun Li](mailto:liruancun@pku.edu.cn)(TBD)) (Speakers: [XXX](XXX@XXX))
    2.  Topic 2----Lyman alpha and lyC from galaxies (SOC-J: [Yuxuan Pang](mailto:xxx@xxx)) (Speakers: [XXX](XXX@XXX))
    3.  Topic 3----Sky surveys (SOC-J: [xxx](mailto:xxx@xxx)) (Speakers: [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn), [Qinyue Fei](mailto:qyfei@pku.edu.cn))
    4.  Topic 4----Simulations with different scales (SOC-J: [Cheqiu Lyu](mailto:lyucq@pku.edu.cn)) (Speakers: [XXX](XXX@XXX))
