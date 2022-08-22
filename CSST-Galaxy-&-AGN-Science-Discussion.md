@@ -22,7 +22,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
    1.  Topic 1----Latest JWST results (SOC-J: [Ruancun Li](mailto:liruancun@pku.edu.cn)(TBD)) (Speakers: [XXX](XXX@XXX))
    2.  Topic 2----Lyman alpha and lyC from galaxies (SOC-J: [Yuxuan Pang](mailto:xxx@xxx)) (Speakers: [Weiyang Liu](mailto:2001110257@pku.edu.cn))
-   3.  Topic 3----Sky surveys (SOC-J: [WeiBin Sun](mailto:sunweibin@mail.ustc.edu.cn)) (Speakers: [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn), [Qinyue Fei](mailto:qyfei@pku.edu.cn))
+   3.  Topic 3----Sky surveys (SOC-J: [Weibin Sun](mailto:sunweibin@mail.ustc.edu.cn)) (Speakers: [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn), [Qinyue Fei](mailto:qyfei@pku.edu.cn))
    4.  Topic 4----Simulations with different scales (SOC-J: [Cheqiu Lyu](mailto:lyucq@pku.edu.cn)) (Speakers: [XXX](XXX@XXX))
    5.  Topic 5----AGN torus (SOC-J: [Qinyue Fei](mailto:qyfei@pku.edu.cn)) (Speakers: [XXX](XXX@XXX)) 
 
