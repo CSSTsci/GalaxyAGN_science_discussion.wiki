@@ -71,11 +71,11 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 ## Key timelines for starting Series III:
 
-> Sep 20th, students/postdocs sign for topics
+> Sep 2th, students/postdocs sign for topics
 
-> Sep 27th, captains of topic 1 and topic 2 submit outlines and programs.
+> Sep 13th, SOC-J of topic 1 submits outlines.
 
-> Oct 14th, Series III starts.
+> Sep 20th, Series III officially starts.
 
 
 
