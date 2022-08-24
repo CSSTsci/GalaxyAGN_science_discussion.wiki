@@ -23,7 +23,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
    1.  Topic 1----Latest JWST results (SOC-J: [Ruancun Li](mailto:liruancun@pku.edu.cn)) (Speakers: [Lulu Zhang](mailto:l.l.zhang@pku.edu.cn), [Masafusa Onoue](mailto:monoue@icloud.com), [Kaiyuan Chen](mailto:hmcky@pku.edu.cn), [Gaocheng Yin](ygc@stu.pku.edu.cn), [XXX](XXX@XXX))
    2.  Topic 2----Lyman alpha and lyC from galaxies (SOC-J: [Yuxuan Pang](mailto:1901110223@pku.edu.cn)) (Speakers: [Weiyang Liu](mailto:2001110257@pku.edu.cn), [Yuchen Liu](mailto:yuchen.liu@stu.pku.edu.cn), [XXX](XXX@XXX))
    3.  Topic 3----Sky surveys (SOC-J: [Weibin Sun](mailto:sunweibin@mail.ustc.edu.cn)) (Speakers: [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Shun Wang](mailto:s.wang@pku.edu.cn), [Qinyue Fei](mailto:qyfei@pku.edu.cn), [XXX](XXX@XXX))
-   4.  Topic 4----Simulations with different scales (SOC-J: [Cheqiu Lyu](mailto:lyucq@pku.edu.cn)) (Speakers: [Ruancun Li](mailto:liruancun@pku.edu.cn), [Kai Wang](mailto:wkcosmology@gmail.com), [XXX](XXX@XXX))
+   4.  Topic 4----Simulations with different scales (SOC-J: [Cheqiu Lyu](mailto:lyucq@pku.edu.cn)) (Speakers: [Ruancun Li](mailto:liruancun@pku.edu.cn), [Kai Wang](mailto:wkcosmology@gmail.com), [Haojie Hu](mailto:hhj_pku@pku.edu.cn), [XXX](XXX@XXX))
    5.  Topic 5----AGN torus (SOC-J: [Qinyue Fei](mailto:qyfei@pku.edu.cn)) (Speakers:[Bing Lyu](mailto:lyubing@pku.edu.cn), [Yuxuan Pang](mailto:1901110223@pku.edu.cn), [Fuxiang Xu](xfxwd001@163.com), [XXX](XXX@XXX)) 
 
   * Details:
@@ -104,7 +104,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 ## Organizers:
 
 ### **SOC-Junior members:** 
-[Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Yuxuan Pang](mailto:1901110223@pku.edu.cn) (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA), [Changhao Chen](mailto:cch0720@mail.ustc.edu.cn) (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), [Dingyi Zhao](mailto:1901110228@pku.edu.cn) (PKU, KIAA), and [Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn) (NJU).
+[Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Yuxuan Pang](mailto:1901110223@pku.edu.cn) (PKU, KIAA), [Mingyang Zhuang](mailto:mingyangzhuang@pku.edu.cn) (PKU, KIAA), [Changhao Chen](mailto:cch0720@mail.ustc.edu.cn) (USTC), [Yuming Fu](mailto:fuym@pku.edu.cn) (PKU, KIAA), [Yuanqi Liu](mailto:liuyuanqi@pku.edu.cn) (PKU, KIAA), [Dong Yang](mailto:yd_astro@pku.edu.cn) (PKU, KIAA), [Dingyi Zhao](mailto:1901110228@pku.edu.cn) (PKU, KIAA), [Luwenjia Zhou](mailto:wenjia@smail.nju.edu.cn) (NJU), and [Haojie Hu](mailto:hhj_pku@pku.edu.cn).
 
 ### **SOC-Senior members:** 
 Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA) and Xuebing Wu (PKU, KIAA).
