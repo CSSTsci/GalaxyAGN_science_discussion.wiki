@@ -6,8 +6,8 @@
   - [A Summary on the Category of "Supermassive Black Holes and AGN" in the Cycle 1 GO Program of JWST (Huimei Wang)](#speaker) on 22/10/25
   - [Researching Deep Fields with JWST Integral Field Spectroscopy (Haoran Yu)](#speaker) on 22/11/08
 - [2. Lyman alpha and lyC from galaxies](#Lyman-alpha-and-lyC-from-galaxies)
-  - [Physics of Lyman Alpha Emission and Surveys of Lyman Alpha Emitters (Weiyang Liu)](#Weiyang Liu) on 22/10/18
-  - [The searching of Lyman continuum galaxies and their properties (Yuchen Liu)](#Yuchen Liu) on 22/11/01
+  - [Physics of Lyman Alpha Emission and Surveys of Lyman Alpha Emitters (Weiyang Liu)](#Weiyang-Liu) on 22/10/18
+  - [The searching of Lyman continuum galaxies and their properties (Yuchen Liu)](#Yuchen-Liu) on 22/11/01
 - [3. Sky surveys](#Sky-surveys)
   - [xxxxx (speaker)](#speaker) on 22/11/15
   - [xxxxx (speaker)](#speaker) on 22/11/29
