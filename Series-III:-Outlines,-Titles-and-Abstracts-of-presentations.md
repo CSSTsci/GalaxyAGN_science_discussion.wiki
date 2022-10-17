@@ -1,5 +1,5 @@
 - [1. Latest JWST results](#Latest-JWST-results)
-  - [Latest Spectroscopic Study of Nearby and Distant Galaxies with JWST (Lulu Zhang)](#speaker) on 22/09/20
+  - [Latest Spectroscopic Study of Nearby and Distant Galaxies with JWST (Lulu Zhang)](#Lulu-Zhang) on 22/09/20
   - [An Introduction to the CEERS Survey and Relevant Science about Galaxies (Wen Sun)](#speaker) on 22/09/27
   - [CEERS Data Analysis for AGN Studies: The First Outcomes (Masafusa Onoue)](#speaker) on 22/10/04
   - [Summary on Galaxy-Observing Prospects in the GO Program of JWST (Gaocheng Yin & Kaiyuan Chen)](#speaker) on 22/10/11
