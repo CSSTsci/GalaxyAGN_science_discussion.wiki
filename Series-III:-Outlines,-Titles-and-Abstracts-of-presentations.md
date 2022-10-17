@@ -1,10 +1,10 @@
 - [1. Latest JWST results](#Latest-JWST-results)
   - [Latest Spectroscopic Study of Nearby and Distant Galaxies with JWST (Lulu Zhang)](#Lulu-Zhang) on 22/09/20
-  - [An Introduction to the CEERS Survey and Relevant Science about Galaxies (Wen Sun)](#speaker) on 22/09/27
-  - [CEERS Data Analysis for AGN Studies: The First Outcomes (Masafusa Onoue)](#speaker) on 22/10/04
-  - [Summary on Galaxy-Observing Prospects in the GO Program of JWST (Gaocheng Yin & Kaiyuan Chen)](#speaker) on 22/10/11
-  - [A Summary on the Category of "Supermassive Black Holes and AGN" in the Cycle 1 GO Program of JWST (Huimei Wang)](#speaker) on 22/10/25
-  - [Researching Deep Fields with JWST Integral Field Spectroscopy (Haoran Yu)](#speaker) on 22/11/08
+  - [An Introduction to the CEERS Survey and Relevant Science about Galaxies (Wen Sun)](#Wen-Sun) on 22/09/27
+  - [CEERS Data Analysis for AGN Studies: The First Outcomes (Masafusa Onoue)](#Masafusa-Onoue) on 22/10/04
+  - [Summary on Galaxy-Observing Prospects in the GO Program of JWST (Gaocheng Yin & Kaiyuan Chen)](#Gaocheng-Yin) on 22/10/11
+  - [A Summary on the Category of "Supermassive Black Holes and AGN" in the Cycle 1 GO Program of JWST (Huimei Wang)](#Huimei-Wang) on 22/10/25
+  - [Researching Deep Fields with JWST Integral Field Spectroscopy (Haoran Yu)](#Haoran-Yu) on 22/11/08
 - [2. Lyman alpha and lyC from galaxies](#Lyman-alpha-and-lyC-from-galaxies)
   - [Physics of Lyman Alpha Emission and Surveys of Lyman Alpha Emitters (Weiyang Liu)](#Weiyang-Liu) on 22/10/18
   - [The searching of Lyman continuum galaxies and their properties (Yuchen Liu)](#Yuchen-Liu) on 22/11/01
