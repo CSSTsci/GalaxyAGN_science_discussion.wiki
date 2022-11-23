@@ -9,10 +9,10 @@
   - [Physics of Lyman Alpha Emission and Surveys of Lyman Alpha Emitters (Weiyang Liu)](#Weiyang-Liu) on 22/10/18
   - [The searching of Lyman continuum galaxies and their properties (Yuchen Liu)](#Yuchen-Liu) on 22/11/01
 - [3. Sky surveys](#Sky-surveys)
-  - [xxxxx (speaker)](#speaker) on 22/11/15
-  - [xxxxx (speaker)](#speaker) on 22/11/29
-  - [xxxxx (speaker)](#speaker) on 22/12/13
-  - [xxxxx (speaker)](#speaker) on 22/12/27
+  - [SDSS-MaNGA (Dong Yang)](#Dong-Yang) on 22/11/15
+  - [DESI (Zhiwei Pan)](#Zhiwei-Pan) on 22/11/29
+  - [HSC (Xuchen Lin)](#Xuchen-Lin) on 22/12/13
+  - [GAMA (Xinkai Chen)](#Xinkai-Chen) on 22/12/27
 - [4. Simulations with different scales](#Simulations-with-different-scales)
   - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai Wang) on 22/11/22
   - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi Zhao) on 22/12/06
