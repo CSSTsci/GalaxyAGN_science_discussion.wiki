@@ -101,9 +101,39 @@ This is the abstract.
 
 ## Simulations with different scales
 
-This is the outline.
+Galaxy formation and evolution comprises many multiscale and multiphysics processes. On the large scale, where the perturbation is linear or mildly nonlinear, the analytical and semi-analytical formulation can provide us with accurate descriptions under some reasonable approximations. However, physical processes on small scales, on which galaxy formation and evolution mostly depend, are highly nonlinear and impossible to be described analytically.
+
+To make progress, cosmological computer simulations are used to simulate galaxy formation and evolution processes starting from fundamental physical laws. Recently, these simulations are progressing rapidly along with increasing computational resources. Nevertheless, current computational ability is still insuﬃcient to cover the entire dynamical range of interest from several parsecs for star formation and black hole accretion to several mega-parsecs for cosmic webs and large-scale structures. Therefore, these cosmological simulations can only approximate these small-scale interactions with so-called subgrid modeling. By adopting proper subgrid recipes, these simulations can reproduce several observational results quite well, which also enables us to investigate the physical origin of these phenomenons. Nevertheless, there are still many controversies about the implementation of these subgrid physics, and diﬀerent simulations give diverse predictions on physical processes that are poorly constrained by current observations, like feedback, inﬂow/outﬂow, circum-galactic medium etc.
+
+This series of talks will introduce methodologies and results of current state-of-the-art cosmological simulations. To begin with, Kai will introduce our current understanding of galaxy formation and evolution, which can be used to generate mock catalogs for forecasting future galaxy surveys. Then, Dingyi will introduce the formation and evolution of dark matter halos given by simulations and their impact on galaxy populations. The third talk will be given by Xingye, he will share some results on gas properties in simulated galaxies, which plays a crucial role in the galaxy ecosystem. Ruancun and Haojie will introduce the most exciting and uncertain issue – the growth of central massive black holes and their feedback onto their host galaxies. Later, Yuchen will introduce three intrinsically diﬀerent but closely related topics – morphology, structure, and kinematics. Zezhong will introduce the interplay between galaxy evolution processes and their environment in simulations. Finally, Cheqiu will introduce the chemical evolution in simulated galaxies.
+
+#### Kai Wang
+Title: Generate galaxy populations to forecast galaxy surveys
+
+Modeling galaxy formation and evolution presents one of the greatest challenges in modern astrophysics due to its multiscale and multiphysics character. In past decades, tremendous progress has been made toward deep insights into these complex processes, with the help of large amounts of observational data and various physical and empirical models. On one hand, observational data helps to validate or falsify physical models. On the other hand, these models can guide us to devise surveys that can settle down controversies and deepen our understanding in the most eﬃcient way, which is the focus of this talk.
+In this talk, I will introduce diﬀerent models for generating galaxy populations, in terms of their physical properties and spatial clustering. To begin with, I will introduce cosmological hydrodynamical simulations, which are the most physical and computationally expensive methods. To reduce the computational cost, alternatives like semi-analytical and empirical models are introduced, which are built on our understanding of galaxy formation and evolution processes and their relation with underlying dark matter. Finally, I will end up with some techniques of creating mock surveys for forecasting future galaxy surveys.
+
+Reference: • Vogelsberger et al. 2020, Nature Reviews Physics, 2, 42–66. • Baugh et al. 2006, Reports on Progress in Physics, 69, 12. • Wechsler et al. 2017, ARAA, 56:435–87. • Pillepich et al. 2018, MNRAS, 472, 4077-4106. • Pakmor et al. 2022, arXiv:2210.10060. • Moster et al. 2010, ApJ, 710:903–923. • Zheng et al. 2005, ApJ, 633:791–809. • Lu et al. 2014, MNRAS, 439, 1294–1312. • Lu et al. 2015, MNRAS, 450, 1604–1617. • Kravtsov et al. 2004, ApJ, 609:35–49. • Chen et al. 2021, MNRAS, 507, 2510-2530. • Lu et al. 2011, MNRAS, 416, 1949–1964. • Gerke et al. 2013, ApJS, 208:1. • Shimono et al. 2016, SPIE (2016) 9913-88.
+
+#### Dingyi Zhao
+Title: Dark matter halo-galaxy connection in simulations
+
+In the current concordance ΛCDM paradigm, galaxies form and evolve in dark matter haloes, so the halo-galaxy connection is crucial for understanding the underlying physical processes and constraining cosmological models. However, due to the dissipationless nature of dark matter, it is extremely hard to directly observe it. Nevertheless, cosmological numerical simulations enable us to study the formation and evolution of dark matter under pure gravity. Meanwhile, the incorporation with baryonic physics can also let us study the impact of dark matter halos on galaxy populations. In this talk, I will present the occupation distribution of galaxies in dark matter halos and the relation between their masses, which are the most fundamental properties for galaxies and halos. Then, I will take a step further to discuss the secondary halo - galaxy connection, which is still under debate.
+
+Reference: • Artale et al. 2018, MNRAS, 480, 3978. • Cui et al. 2021, NatAs, 5, 1069. • Matthee et al. 2017, MNRAS, 465, 2381. • Zehavi et al. 2018, APJ, 853, 84.
+
+#### Xingye Zhu
+Title: Gas in simulations
+
+The gas in the Universe is in multi-phase. Some gas dissipates its internal energy through various cooling processes and eventually forms stars, while some is hotter than 10 7 K and remain in the surrounding of galaxies. Gas not only interacts with itself, but also with gravity, radiation, stars, AGN, and magnetic ﬁeld. To deal with the gas component in simulation is thus challenging both to our understanding of the underlying physical processes on diﬀerent scales, and to the computational techniques. In this talk, I will brieﬂy summarize various approches used in simulations to handle gas in diﬀerent phases, including the cold gas, CGM and ICM. Then I show some recent results from simulations, both globally and locally, and compare them with observations. I will show what we can reproduce and what are still challanges, and what we can possibly learn from those discrepancies.
+
+#### Ruancun Li
+Title: Black hole formation and evolution in numerical simulations
+
+Observations suggest that there is a supermassive black hole (SMBH) at the center of each galaxy. On the theoretical part, SMBHs are also required to explain the low eﬃciency of converting baryons into stars for massive galaxies. However, the formation and growth of SMBHs is still unresolved, especially for those observed in the early Universe. In this talk, I will ﬁrst review the formation of seed black holes in simulations. Then, I will discuss the growth of SMBHs through gas accretion and mergering with other SMBHs. Finally, I will discuss the coevolution of SMBHs with host galaxies.
+
+Reference: • Hopkins & Quataert et al. 2010, MNRAS, 407, 1529. • Inayoshi et al. et al. 2020, ARAA, 58, 1. • Inayoshi et al. et al. 2022, ApJ, 927, 237.
 
 #### XXX
-Title: XXXX
-
-This is the abstract.
+Title: XXX
+Abstract
