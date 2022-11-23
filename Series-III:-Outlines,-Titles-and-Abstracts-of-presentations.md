@@ -14,10 +14,10 @@
   - [xxxxx (speaker)](#speaker) on 22/12/13
   - [xxxxx (speaker)](#speaker) on 22/12/27
 - [4. Simulations with different scales](#Simulations-with-different-scales)
-  - [xxxxx (speaker)](#speaker) on 22/11/22
-  - [xxxxx (speaker)](#speaker) on 22/12/06
-  - [xxxxx (speaker)](#speaker) on 22/12/20
-  - [xxxxx (speaker)](#speaker) on 23/01/03
+  - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai Wang) on 22/11/22
+  - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi Zhao) on 22/12/06
+  - [Gas in simulations (Xingye Zhu)](#Xingye Zhu) on 22/12/20
+  - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun Li) on 23/01/03
 
 
 
