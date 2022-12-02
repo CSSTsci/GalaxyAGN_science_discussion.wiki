@@ -22,6 +22,9 @@
 
 
 ## Latest JWST results
+SOC: Ruancun Li
+
+Captain: Lulu Zhang
 
 As the first topic review for the newest CSST Galaxy & AGN Science Discussion series, we will discuss about the latest JWST results, which is beneficial for CSST relevant sciences. Since the JWST Image Reveal in July 12, 2022, the astronomical community have posted over 100 (https://ui.adsabs.harvard.edu/public-libraries/-cFx990hTpyIv7SLrUQK7A) papers about analyses of real JWST data. Specifically, Lulu will give a detailed discussion in terms of the latest study that based on the JWST spectroscopy; Wen will discuss about the CEERS survey and relevant science that using images from the CEERS survey; Masafusa will talk about his JWST project for high-z quasars and relevant projects; Gaocheng and Kaiyuan will give an introduction for the approved JWST cycle 1 GO proposals that in the category of “Galaxies” while Huimei will give an introduction for the approved JWST cycle 1 GO proposals that in the category of “Supermassive Black Holes and AGN”, and Haoran will introduce some approved JWST cycle 1 GTO proposals that in the category of “Deep Field” and “High-redshift Quasars and Galaxy Assembly”.
 
