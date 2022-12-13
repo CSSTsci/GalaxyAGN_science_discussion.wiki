@@ -14,10 +14,10 @@
   - [HSC (Xuchen Lin)](#Xuchen-Lin) on 22/12/13
   - [GAMA (Xinkai Chen)](#Xinkai-Chen) on 22/12/27
 - [4. Simulations with different scales](#Simulations-with-different-scales)
-  - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai Wang) on 22/11/22
-  - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi Zhao) on 22/12/06
-  - [Gas in simulations (Xingye Zhu)](#Xingye Zhu) on 22/12/20
-  - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun Li) on 23/01/03
+  - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai-Wang) on 22/11/22
+  - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi-Zhao) on 22/12/13
+  - [Gas in simulations (Xingye Zhu)](#Xingye-Zhu) on 22/12/27
+  - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun-Li) on 23/01/10
 
 
 
@@ -117,6 +117,9 @@ GAMA
 The Galaxy And Mass Assembly Survey (GAMA), commenced in 2008 with the goal of building upon the legacy of the original 2dFGRS and SDSS surveys to produce a highly com- plete redshift survey with maximal multiwavelength data (xray-to-radio via eROSITA, GALEX, VST, VISTA, WISE, Herschel, SKAP, and MWA). GAMA covers five fields with highly complete spectroscopic coverage (>95%) to intermediate depths (r< 19.8), and collectively spans 250 deg2 of equatorial or southern sky, carried out using the AAOmega multi-object spectrograph on the Anglo- Australian Telescope (AAT). On the imaging side, complementary imaging extends from the UV to the far-IR, i.e. 20-band photometry extending from 0.2–500 μm. In this talk, I will firstly briefly introduce the history and data release of GAMA survey. Then I will review some science results, especially those on galaxy groups, the low-z Universe and galaxy stellar mass function. As CSST is expected to be deeper and wider than GAMA, these science results on GAMA can give us a hint of what we could do with CSST.
 
 ## Simulations with different scales
+SOC: Cheqiu Lyu
+
+Captain: Kai Wang
 
 Galaxy formation and evolution comprises many multiscale and multiphysics processes. On the large scale, where the perturbation is linear or mildly nonlinear, the analytical and semi-analytical formulation can provide us with accurate descriptions under some reasonable approximations. However, physical processes on small scales, on which galaxy formation and evolution mostly depend, are highly nonlinear and impossible to be described analytically.
 
