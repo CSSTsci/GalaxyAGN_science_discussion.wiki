@@ -71,6 +71,9 @@ With the instruments of extraordinary capabilities, the James Webb Space Telesco
 Reference: Böker, et al. 2022
 
 ## Lyman alpha and lyC from galaxies
+SOC: Yuxuan Pang
+
+Captain: Yuchen Liu
 
 The topic that our group focuses on is three similar types of galaxies: Lyman alpha emitters (LAEs), Lyman break galaxies (LBGs), and Lyman continuum (LyC) galaxies. We will mainly discuss about the surveys and science of these specific kinds of galaxies, which are very important objects especially at high-redshifts (eg. LyC photons contributed to the reionization process). Naturally, we will separate the topic into three parts. In the first talk, Weiyang will introduce the physics of Lyman alpha emission, talk about the surveys of LAEs, and also discuss about some recent results of LAE’s properties and LF. Then, Shuqi will give a short talk about LBG samples as a supplement in form of FREE TALK. At last, Yuchen will discuss about the selection methods of LyC galaxies and their particular properties. CSST ability of searching these galaxies will be discussed at the end of each talk.
 
