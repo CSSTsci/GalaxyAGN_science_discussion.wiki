@@ -23,10 +23,10 @@
   - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi-Zhao) on 22/12/13
   - [Gas in simulations (Xingye Zhu)](#Xingye-Zhu) on 23/02/07
   - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun-Li) on 23/02/21
-  - [XXX (Haojie Hu)](#XXX) on 23/03/07
-  - [XXX (Yuchen Wang)](#XXX) on 23/03/28
-  - [XXX (Zezhong Liang)](#XXX) on 23/04/18
-  - [XXX (Cheqiu Lyu)](#XXX) on 23/05/09
+  - [AGN feedback in simulations (Haojie Hu)](#XXX) on 23/03/07
+  - [The morphology, structure and kinematics of galaxies in cosmological hydrodynamical simulations (Yuchen Wang)](#XXX) on 23/03/28
+  - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#XXX) on 23/04/18
+  - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#XXX) on 23/05/09
 - [5. AGN torus](#AGN-torus)
   - [XXX (XXX)](#XXX) on 23/03/14
   - [XXX (XXX)](#XXX) on 23/04/04
