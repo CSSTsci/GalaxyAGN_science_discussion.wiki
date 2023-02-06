@@ -12,27 +12,27 @@
   - [SDSS-MaNGA (Dong Yang)](#Dong-Yang) on 22/11/15
   - [DESI (Zhiwei Pan)](#Zhiwei-Pan) on 22/11/29
   - [HSC (Xuchen Lin)](#Xuchen-Lin) on 22/12/27
-  - [GAMA (Xinkai Chen)](#Xinkai-Chen) on 23/02/14
-  - [XXX (Rui Zhu)](#XXX) on 23/02/28
-  - [XXX (Yuxi Duan)](#XXX) on 23/03/21
-  - [XXX (Qinyue Fei)](#XXX) on 23/04/11
-  - [XXX (Fengwei Xu)](#XXX) on 23/05/02
-  - [XXX (Shun Wang)](#XXX) on 23/05/23
+  - [GAMA (Xinkai Chen)](#Xinkai-Chen) on 23/02/28
+  - [XXX (Rui Zhu)](#XXX) on 23/03/14
+  - [XXX (Yuxi Duan)](#XXX) on 23/04/04
+  - [XXX (Qinyue Fei)](#XXX) on 23/04/25
+  - [XXX (Fengwei Xu)](#XXX) on 23/05/16
+  - [XXX (Shun Wang)](#XXX) on 23/06/06
 - [4. Simulations with different scales](#Simulations-with-different-scales)
   - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai-Wang) on 22/11/22
   - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi-Zhao) on 22/12/13
-  - [Gas in simulations (Xingye Zhu)](#Xingye-Zhu) on 23/02/07
-  - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun-Li) on 23/02/21
-  - [AGN feedback in simulations (Haojie Hu)](#XXX) on 23/03/07
-  - [The morphology, structure and kinematics of galaxies in cosmological hydrodynamical simulations (Yuchen Wang)](#XXX) on 23/03/28
-  - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#XXX) on 23/04/18
-  - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#XXX) on 23/05/09
+  - [Gas in simulations (Xingye Zhu)](#Xingye-Zhu) on 23/02/21
+  - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun-Li) on 23/03/07
+  - [AGN feedback in simulations (Haojie Hu)](#XXX) on 23/03/21
+  - [The morphology, structure and kinematics of galaxies in cosmological hydrodynamical simulations (Yuchen Wang)](#XXX) on 23/04/11
+  - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#XXX) on 23/05/02
+  - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#XXX) on 23/05/23
 - [5. AGN torus](#AGN-torus)
-  - [XXX (XXX)](#XXX) on 23/03/14
-  - [XXX (XXX)](#XXX) on 23/04/04
-  - [XXX (XXX)](#XXX) on 23/04/25
-  - [XXX (XXX)](#XXX) on 23/05/16
+  - [XXX (XXX)](#XXX) on 23/03/28
+  - [XXX (XXX)](#XXX) on 23/04/18
+  - [XXX (XXX)](#XXX) on 23/05/09
   - [XXX (XXX)](#XXX) on 23/05/30
+  - [XXX (XXX)](#XXX) on 23/06/13
 
 ## Latest JWST results
 SOC: Ruancun Li
