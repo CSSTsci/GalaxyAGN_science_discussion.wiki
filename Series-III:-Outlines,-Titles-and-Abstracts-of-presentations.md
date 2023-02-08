@@ -13,11 +13,11 @@
   - [DESI (Zhiwei Pan)](#Zhiwei-Pan) on 22/11/29
   - [HSC (Xuchen Lin)](#Xuchen-Lin) on 22/12/27
   - [GAMA (Xinkai Chen)](#Xinkai-Chen) on 23/02/28
-  - [XXX (Rui Zhu)](#XXX) on 23/03/14
-  - [XXX (Yuxi Duan)](#XXX) on 23/04/04
-  - [XXX (Qinyue Fei)](#XXX) on 23/04/25
-  - [XXX (Fengwei Xu)](#XXX) on 23/05/16
-  - [XXX (Shun Wang)](#XXX) on 23/06/06
+  - [CANDELS (Rui Zhu)](#Rui-Zhu) on 23/03/14
+  - [SKA Pathfinder (Yuxi Duan)](#Yuxi-Duan) on 23/04/04
+  - [CARMA-EDGE (Qinyue Fei)](#Qinyue-Fei) on 23/04/25
+  - [PHANGS-ALMA (Fengwei Xu)](#Fengwei-Xu) on 23/05/16
+  - [PHANGS-MUSE (Shun Wang)](#Shun-Wang) on 23/06/06
 - [4. Simulations with different scales](#Simulations-with-different-scales)
   - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai-Wang) on 22/11/22
   - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi-Zhao) on 22/12/13
@@ -128,6 +128,30 @@ The Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP) is a three-layered, mul
 GAMA
 
 The Galaxy And Mass Assembly Survey (GAMA), commenced in 2008 with the goal of building upon the legacy of the original 2dFGRS and SDSS surveys to produce a highly com- plete redshift survey with maximal multiwavelength data (xray-to-radio via eROSITA, GALEX, VST, VISTA, WISE, Herschel, SKAP, and MWA). GAMA covers five fields with highly complete spectroscopic coverage (>95%) to intermediate depths (r< 19.8), and collectively spans 250 deg2 of equatorial or southern sky, carried out using the AAOmega multi-object spectrograph on the Anglo- Australian Telescope (AAT). On the imaging side, complementary imaging extends from the UV to the far-IR, i.e. 20-band photometry extending from 0.2–500 μm. In this talk, I will firstly briefly introduce the history and data release of GAMA survey. Then I will review some science results, especially those on galaxy groups, the low-z Universe and galaxy stellar mass function. As CSST is expected to be deeper and wider than GAMA, these science results on GAMA can give us a hint of what we could do with CSST.
+
+#### Rui Zhu
+CANDELS
+
+Deep imaging surveys represent crucial information for our insights into galaxy evolu- tion. With the installation of the Wide Field Camera 3 (WFC3) on the Hubble Space Telescope (HST), deeper imaging can be observed, which enabled the comprehensive investigation of galaxy structural and morphological properties at z > 1 with unprecedented high resolution. The Cosmic Assembly Near-infrared Deep Extragalactic Legacy Survey (CANDELS) is a 902-orbit HST Multi- Cycle Treasury (MCT) program aimed at documenting the first third of galactic evolution and black holes from z ≈ 1.5 to 8, and investigating Type Ia supernovae at z > 1.5 to better constrain the nature of dark energy. The total database is rich when combined with many other ground-based and space-based surveys, and many science goals are enabled. Up to now, more than 1,000 papers related to CANDELS have been published. In this talk, I will first introduce a synopsis of the CANDELS survey. Then, I will focus on a couple of its primary scientific goals about galaxy sub-structures (i.e., Applying the 2D morphological decomposition technique to high spatial resolution HST images, to understand bulge formation and growth). The CSST will also provide a similar high-resolution but a wider optical survey in the future. At the end of this talk, I will show some ideas about utilizing the wide-field images of the CSST compared to the CANDELS.
+
+#### Yuxi Duan
+SKA Pathfinder
+
+The Square Kilometer Array (SKA) will be the next generation large radio telescope, and giving astronomers insight into the formation and evolution of the first stars and galaxies after the Big Bang, the role of cosmic magnetism, the nature of gravity, and possibly life beyond Earth. While the design and development of the SKA moves forward, a number of SKA pathfinders are currently operating and being built around the world. For example, the MeerKAT array consists of 64 receptors with 13.5 m diameter dishes and has a frequency range at 8 GHz - 14.5 GHz, designed to achieve high sensitivity and imaging dynamic range, while providing an array and functionality to provide for a wide range of science. The Australian SKA Pathfinder (ASKAP) is another important SKA pathfinder. It is a next-generation radio interferometer and will consist of 36 12-m antennas, each with a focal plane phased array. With ASKAP’s unique capabilities, surveys are designed to map the structure and evolution of the Universe by observing galaxies and the hydrogen gas that they contain, such as: GASKAP (Galactic ASKAP survey) – to study the 21-cm line of HI and the 18-cm lines of OH in the Galactic plane and Magellanic Clouds; WALLABY (Wide-field ASKAP L-band Legacy All-sky Blind surveY) – an all-sky HI survey to redshift of z=0.25 expected to detect 500,000 galaxies. With so many large surveys, SKA is also supported by an international community to create a shared, distributed data, computing and networking capability called the SKA Regional Centre Alliance. Therefore, The SKA will monitor the sky in unprecedented detail and map it hundreds of times faster than any current facility. We can expect that SKA can conduct groundbreaking science that will transform our understanding of the Universe and of the laws of fundamental physics.
+
+#### Qinyue Fei
+CARMA-EDGE
+
+The evolution of galaxies is fundamentally related to the rate and efficiency of star formation activity. Since star formation is active in cold molecular phase of the interstellar medium, it is essential to identify the physical processes that govern the molecular gas contents of galaxies and the rate at which gas is converted into stars. However, our conceptional understanding has been hampered by the difficulty of connecting the global properties with the spatially resolved results. Therefore, mappings of a large sample of galaxies are significant in studying galaxy evolution. The CARMA-EDGE survey, constituting the largest interferometric CO survey of galaxies in the nearby universe, provides a unique opportunity of investigating the role of molecular gas in galaxy evolution. In this talk, I will introduce the survey, the background, the motivation, the sample, and the data characteristics. I will address outstanding topics regarding gas and its role in star formation and galaxy evolution, by introducing some interesting papers. In particular, the combination of spatially resolved CO and optical observations provides good opportunity in studying the relation between properties of molecular gas and some local conditions, e.g., stellar mass surface density, star formation rate surface density, dynamical equilibrium pressure, and disk instability. Similar works can be considered for a larger and unbiased sample. The CSST optical survey and joint-up CO observations will expand our knowledge in galaxy evolution.
+
+#### Fengwei Xu
+PHANGS-ALMA
+People have been realizing that the intrinsic distribution of CO emission in galaxies is strongly clumped on scales of giant molecular clouds (GMCs), which is much smaller than the kilo- parsec resolution of the previous generation of large CO mapping surveys, e.g., CARMA-EDGE. In other words, high angular resolution is urgently needed: (1) to verify current models of star formation on individual GMCs; (2) to give access to the temporal domain of interstellar processes, building a picture of the evolutionary sequence of star formation. The dramatically faster survey speed of ALMA provides the first opportunity of surveying a large, representative sample of local galaxies at a high angular resolution and sensitivity. PHANGS–ALMA applies these capabilities to image CO(2-1) emission across almost all massive, nearby, southern, star-forming galaxies with resolution of ∼ 1′′ (i.e., ∼100pc), and sensitivity of ∼ 105 M⊙. These characteristics make PHANGS–ALMA ideally suited to measure the demographics, motions, and organization of molecular gas (clouds) in galaxies. In this talk, I’ll give a detailed introduction towards project PHANGS-ALMA, including its source selection, key science goals, and recent important publications. Since CSST is the next generation of optical space telescope, I’ll also show some prospects of the synergy between CSST and ALMA about the multi-phase of ISM.
+
+#### Shun Wang
+PHANGS-MUSE
+Gas is the main character of baryon inflow, star formation and feedback process, con- necting the entire galactic baryonic cycle. With the help of modern IFU instruments, we are able to probe gas properties (e.g., richness, morphology, kinematics and metallicity, etc.) in multiple phases and physical status in a spatially resolved way. We can also obtain critical information about the star formation activity, feedback processes and environmental effects of the galaxies. In this talk, I’ll introduce one of the most powerful IFU instruments, MUSE, and its (dis)advantages compared to other currently working IFU instruments. Specifically, I’d like to highlight its great power in resolving details and helping understand sub-kpc physics in PHANGS-MUSE survey. I’ll then talk about several recent work that made use of MUSE to reveal the gas properties and shed lights on galactic baryonic flow in strong ram pressure stripping system(s).
+
 
 ## Simulations with different scales
 SOC: Cheqiu Lyu
