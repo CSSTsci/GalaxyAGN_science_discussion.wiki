@@ -23,10 +23,10 @@
   - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi-Zhao) on 22/12/13
   - [Gas in simulations (Xingye Zhu)](#Xingye-Zhu) on 23/02/21
   - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun-Li) on 23/03/07
-  - [AGN feedback in simulations (Haojie Hu)](#XXX) on 23/03/21
-  - [The morphology, structure and kinematics of galaxies in cosmological hydrodynamical simulations (Yuchen Wang)](#XXX) on 23/04/11
-  - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#XXX) on 23/05/02
-  - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#XXX) on 23/05/23
+  - [AGN feedback in simulations (Haojie Hu)](#Haojie-Hu) on 23/03/21
+  - [The morphology, structure and kinematics of galaxies in cosmological hydrodynamical simulations (Yuchen Wang)](#Yuchen-Wang) on 23/04/11
+  - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#Zezhong-Liang) on 23/05/02
+  - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#Cheqiu-Lyu) on 23/05/23
 - [5. AGN torus](#AGN-torus)
   - [XXX (XXX)](#XXX) on 23/03/28
   - [XXX (XXX)](#XXX) on 23/04/18
@@ -167,6 +167,30 @@ Observations suggest that there is a supermassive black hole (SMBH) at the cente
 
 Reference: • Hopkins & Quataert et al. 2010, MNRAS, 407, 1529. • Inayoshi et al. et al. 2020, ARAA, 58, 1. • Inayoshi et al. et al. 2022, ApJ, 927, 237.
 
-#### XXX
-Title: XXX
-Abstract
+#### Haojie Hu
+Title: AGN feedback in simulations
+
+Observations on the existence of a supermassive black hole (SMBH) at the center of each galaxy, together with its tight relation to the host galaxy, places a great challenge for the physical modeling of galaxy formation and evolution. Meanwhile, it is widely believed that the feedback from the SMBH accretion, which is also called the active galactic nuclei (AGN) feedback, plays a vital role in recycling gas material and shaping the evolution of their host galaxies. This also leads to the co-evolution of SMBHs and their host galaxies. Along with the rapid development of computational power, current cosmological hydrodynamical simulations are able to simulate the formation and evolution of galaxies in a rather large box with ﬁne resolution, together with physically motivated subgrid modules. Such simulations include IllustrisTNG, EAGLE, FIRE, SIMBA, NIHAO and so on. These simulations commonly adopt two modes of AGN feedback: the kinetic mode is activated when the accretion rate is low and the thermal mode is activated when the accretion rate is high. It is noteworthy that the implementation of AGN feedback is one piece of the subgrid physics and varies among diﬀerent simulations.
+
+In this talk, I will summarise and compare diﬀerent AGN feedback implemntations in these simulations, as well as their physical motivations and implications. I will also discuss the impact of AGN feedback on the properties of host galaxies. Finally, I will discuss the potential role of CSST in revealing the underlying physics of AGN feedback.
+
+Reference: • Booth et al. 2009, MNRAS, 398, 53. • Crain et al. 2015, MNRAS, 450, 1937. • Angl´es-Alc´azar et al. 2017, MNRAS Lett., 472, L109. • C¸atmabacak et al. 2022, MNRAS, 511, 506.• Florez et al. 2021, MNRAS, 508, 762. • Habouzit et al. 2021, MNRAS, 503, 1940. • Thomas et al. 2019, MNRAS, 487, 5764. • Dav´e et al. 2019, MNRAS, 486, 2827. • Piotrowska et al. 2022, MNRAS, 512, 1052. • Ramesh et al. 2022, ApJ, 927, 189. • Zinger et al. 2020, MNRAS, 499, 768. • Ward et al. 2022, MNRAS, 514, 2936. • Li et al. 2020, ApJ, 895, 102. • Terrazas et al. 2020, MNRAS, 493, 1888. • Bustamante et al. 2018, MNRAS, 490, 4133. • Weinberger et al. 2017, MNRAS, 465, 3291.• Nelson et al. 2019, MNRAS, 490, 3234. • Macci`o et al. 2020, MNRAS Lett., 495, L46. • Blank et al. 2019, MNRAS, 487, 5476.
+
+#### Yuchen Wang
+Title: The morphology, structure and kinematics of galaxies in cosmological hydrodynamical simulations
+
+The matter distribution and dynamical state of a single galaxy can be fully described by a distribution function in the phase space. They can also be empirically characterized through its morphology, structure, and kinematics. Observations have identiﬁed many scaling relations, e.g. the mass-size relation, the Tully-Fisher relation, the Fiber-Jackson relation, and the fundanmental plane, indicating physical relation among morphology, structure, and kinematics. Meanwhile, current hydrodynamical simulations are able to resolve the detailed galaxy structures in a cosmological context, which enables us to perform a statistical investigation of their matter distribution and dynamical states. In this talk, I will brieﬂy review some of the scaling relations from the observational perspective, followed by a discussion about the inference of these scaling relations in simulations. Then, I will compare results in simulation with observation and present predictions of diﬀerent simulations, which can only be observed by the next generation surveys. I will also investigate the physical origins of these scaling relations from the simulation perspective. Finally, I will brieﬂy discuss how CSST can drive us toward better understanding of the galaxy morphology and structure with its high-quality wide-ﬁeld image survey.
+
+#### Zezhong Liang
+Title: Using Simulations to Understand the Role of Environmental Eﬀects in Galaxy Quenching
+
+It has been long proposed that the environmental eﬀects play an important role in shaping the evolution and properties of galaxies. Recent advancements in cosmological simulations (e.g, eagle, Illustristng) help us to gain better insights into signiﬁcance and details of various environmental eﬀects in aﬀecting star formation properties of galaxies in cosmological context. Inside cluster environments, ram pressure, i.e. interaction between hot intercluster medium (icm) and interstellar medium (ism), can strip galaxies from both hot halo gas and star forming cold gas subsequently, quenching most infalling galaxies immediately at or within a period of time after ﬁrst pericentric passage. Other mechanisms, such as tidal interaction with other satellites, may also perturb gas contents of galaxies. Outside cluster environment, galaxies experience preprocessing, leading a signiﬁcant fraction of galaxies being pre-processed in low-mass clusters, group analogous of the Local Group and circum-cluster ﬁlaments. In this talk I am to review some recent works utilising cosmological simulations to exploit environmental eﬀects in aﬀecting star forming properties of galaxies. Firstly, I am to brieﬂy introduce mechanisms and timescale related to galaxies quenching in dense environment; then, I am to introduce some works focusing on quiescent fractions in diﬀerent environments, highlighting locations and consequences of pre-processing. These simulations provide general pictures of galaxies quenching, which, upon comparing to observation data provided by, e.g, CSST, may oﬀer better understanding of galaxy evolution in a cosmological context.
+
+References: • Bah´e et al. 2015, MNRAS, 447, 969. • Lotz et al. 2019, MNRAS, 488, 5370. • Bluck et al. 2016, MNRAS, 462, 2559. • Pallero et al. 2019, MNRAS, 488, 847. • Samuel et al. 2022, MNRAS, 514, 5276. • Pallero et al. 2022, MNRAS, 511, 3210. • Kotecha et al. 2022, MNRAS, 512, 926. • Wright et al. 2022, MNRAS, 516, 2891. • Stevens et al. 2019, MNRAS, 483, 5334. • Oman et al. 2021, MNRAS, 501, 5073.
+
+#### Cheqiu Lyu
+Title: The chemical evolution and scaling relations in cosmological simulations
+
+Numerical simulations have become a signiﬁcant tool for understanding galaxy formation and evolution. Most cosmological models of galaxy formation now include a treatment of chemical evolution. As stars evolve and go into supernovae, they produce and distribute heavy elements throughout the gas that surrounds galaxies. In this review, I ﬁrst brieﬂy introduce how diﬀerent cosmological simulations treat chemical evolution. I will mainly review the scaling relations and chemical distribution of galaxies in diﬀerent simulations and comparison with observations, such as gas-phase and stellar mass-metallicity relation, fundamental metallicity relation, spatially resolved metallicity gradient, and their cosmological evolution. In addition, I will discuss the enlightenment from these simulations and prospects for future sky surveys (e.g. CSST).
+
+Reference: • Somerville et al. 2015, ARAA2015. 53:51–113. • Vogelsberger et al. 2013, MNRAS 436, 3031–3067. • Schaye et al. 2015, MNRAS 446, 521–554. • Hopkins et al. 2014, MNRAS 445, 581–603. • Hopkins et al. 2018, MNRAS 480, 800–863. • Torrey et al. 2014, MNRAS 438, 1985–2004. • Torrey et al. 2019, MNRAS 484, 5587–5607. • Dave et al. 2019, MNRAS 486, 2827–2849. • Yates et al. 2012, MNRAS 508, 3535–3550. • De Rossi et al. 2017, MNRAS 472, 3354–3377. • De Rossi et al. 2018, BAAA, 60, 2018. • Hemler et al. 2021, MNRAS 506, 3024–3048. • Collacchioni et al. 2020, MNRAS 495, 2827–2843.
