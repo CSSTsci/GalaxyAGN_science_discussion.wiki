@@ -13,8 +13,8 @@
   - [DESI (Zhiwei Pan)](#Zhiwei-Pan) on 22/11/29
   - [HSC (Xuchen Lin)](#Xuchen-Lin) on 22/12/27
   - [GAMA (Xinkai Chen)](#Xinkai-Chen) on 23/03/07
-  - [CANDELS (Rui Zhu)](#Rui-Zhu) on 23/03/28
-  - [SKA Pathfinder (Yuxi Duan)](#Yuxi-Duan) on 23/04/18
+  - [SKA Pathfinder (Yuxi Duan)](#Yuxi-Duan) on 23/03/28
+  - [CANDELS (Rui Zhu)](#Rui-Zhu) on 23/04/18
   - [CARMA-EDGE (Qinyue Fei)](#Qinyue-Fei) on 23/05/09
   - [PHANGS-ALMA (Fengwei Xu)](#Fengwei-Xu) on 23/05/30
   - [PHANGS-MUSE (Shun Wang)](#Shun-Wang) on 23/06/20
