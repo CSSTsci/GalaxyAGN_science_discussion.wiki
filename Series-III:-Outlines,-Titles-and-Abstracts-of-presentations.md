@@ -28,11 +28,11 @@
   - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#Zezhong-Liang) on 23/05/16
   - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#Cheqiu-Lyu) on 23/06/06
 - [5. AGN torus](#AGN-torus)
-  - [XXX (XXX)](#XXX) on 23/04/11
-  - [XXX (XXX)](#XXX) on 23/05/02
-  - [XXX (XXX)](#XXX) on 23/05/23
-  - [XXX (XXX)](#XXX) on 23/06/13
-  - [XXX (XXX)](#XXX) on 23/06/27
+  - [Introduction and Physical Explanation (Weibin Sun)](#Weibin Sun) on 23/04/11
+  - [Simulation Model (Fuxiang Xu)](#Fuxiang Xu) on 23/05/02
+  - [Multiband SED Observation (Bing Lyu)](#Bing Lyu) on 23/05/23
+  - [Reverberation Mapping (Qinchun Ma)](#Qinchun Ma) on 23/06/13
+  - [Revealing AGN torus through High-Spatial Resolution Observation (Yuxuan Pang)](#Yuxuan Pang) on 23/06/27
 
 ## Latest JWST results
 SOC: Ruancun Li
@@ -236,3 +236,46 @@ Title: The chemical evolution and scaling relations in cosmological simulations
 Numerical simulations have become a signiﬁcant tool for understanding galaxy formation and evolution. Most cosmological models of galaxy formation now include a treatment of chemical evolution. As stars evolve and go into supernovae, they produce and distribute heavy elements throughout the gas that surrounds galaxies. In this review, I ﬁrst brieﬂy introduce how diﬀerent cosmological simulations treat chemical evolution. I will mainly review the scaling relations and chemical distribution of galaxies in diﬀerent simulations and comparison with observations, such as gas-phase and stellar mass-metallicity relation, fundamental metallicity relation, spatially resolved metallicity gradient, and their cosmological evolution. In addition, I will discuss the enlightenment from these simulations and prospects for future sky surveys (e.g. CSST).
 
 Reference: • Somerville et al. 2015, ARAA2015. 53:51–113. • Vogelsberger et al. 2013, MNRAS 436, 3031–3067. • Schaye et al. 2015, MNRAS 446, 521–554. • Hopkins et al. 2014, MNRAS 445, 581–603. • Hopkins et al. 2018, MNRAS 480, 800–863. • Torrey et al. 2014, MNRAS 438, 1985–2004. • Torrey et al. 2019, MNRAS 484, 5587–5607. • Dave et al. 2019, MNRAS 486, 2827–2849. • Yates et al. 2012, MNRAS 508, 3535–3550. • De Rossi et al. 2017, MNRAS 472, 3354–3377. • De Rossi et al. 2018, BAAA, 60, 2018. • Hemler et al. 2021, MNRAS 506, 3024–3048. • Collacchioni et al. 2020, MNRAS 495, 2827–2843.
+
+## AGN Torus
+SOC: Qinyue Fei
+Captain: Fuxiang Xu
+
+This series provides a comprehensive exploration of the AGN torus, a crucial component in AGN unification models. Initially, an overview of the torus theory is presented, followed by a discussion of the evolution of torus models from simple dust distributions to complex, multiphase structures. Furthermore, the series addresses advancements in observational techniques, encompassing multi-wavelength studies, SED fitting methods, and the significant roles of X-ray and infrared observations. Of particular importance, dust reverberation mapping (DRM), a key technique for discerning torus geometry and kinematics, is thoroughly analyzed. In addition, recent findings that challenge conventional DRM interpretations are considered. High-spatial resolution imaging, facilitated by infrared and submillimeter interferometry, is also discussed, illustrating breakthroughs in understanding dust and molecular structures in circumnuclear regions. Consequently, the series scrutinizes well-studied AGNs and their multi-band image results. Lastly, the potential impacts of future missions, such as the James Webb Space Telescope, on advancing AGN torus research are explored, emphasizing their contributions to the broader context of AGN studies. Following below is the abstract of each specific talk.
+
+#### Weibin Sun
+Title: Introduction and Physical Explanation
+
+Torus is an important structure through which the major differences between type-I and type- II AGNs can be explained in the original AGN unification scheme. There are different models assuming a certain geometry and dust composition, including continuous models, clumpy models, and composite models. But they all face some observational challenges. The studies on the X-ray reflection features such as Fe K𝛼 line and Compton hump, and the IR SED and spectral feature have got many important results on the nuclear obscuration properties. In the field of time-domain astronomy, variations of the obscuring material in the torus have been found, which is evidence of clumpy torus. From the near- and mid-IR reverberation Mapping, the inner size of the obscuring torus can be measured and a tight correlation with AGN luminosity is obtained. Observations of the outer regions of the torus have come from mid-IR interferometry imaging. The polar dust has also been found in many local AGN using high resolution observations. The ALMA sub-mm observations also lead to a better understanding of the properties of the dusty molecular tori, their connection to the host galaxy and the feedback mechanisms. In this talk, I will give a brief introduce about how is our current picture of the torus formed and some observational evidences.
+
+Reference: • Robert Antonucci 1993, ARA&A, 31, 473 • Hagai Netzer 2015, ARA&A, 53, 365 • Cristina Ramos Almeida & Claudio Ricci 2017, Nature Astronomy, 1, 679 • Ryan C. Hickox & David M. Alexander 2018 ARA&A, 56, 1 • S. García-Burillo et al. 2021, A&A, 652, 98
+
+#### Fuxiang Xu
+Title: Simulation Model
+
+The dusty torus model of active galactic nuclei (AGN) is a crucial aspect of our understanding of the central engine of these objects. The AGN torus model has evolved over time from simple uniform dust distributions to more complex, clumpy geometries. The clumpy formalism is now commonly used in torus models to prevent dust destruction. Additionally, several hydrodynamical simulations predict that the torus is a multiphase structure, containing a combination of smooth and clumpy dust distributions. Recent observations using IR interferometry have shown evidence for a polar dust component, leading to the development of clumpy disc+wind models. In this talk, we will describe the dust geometries and compositions, sublimation temperatures, and main parameters of different models, and then compare the various torus models to assess how well they fit the observed data.
+
+Reference: • Fritz, Franceschini, et al. 2006. MNRAS. 366(3):767–86 • García-Bernete, González-Martín, et al. 2022. A&A. 667:A140 • García-González, Alonso-Herrero, et al. 2017. MNRAS. 470(3):2578–98 • Hickox, Alexander. 2018. ARA&A. 56(1):625–71 • Hönig, Beckert, et al. 2006. A&A. 452(2):459–71 • Hönig, Kishimoto. 2010. A&A. 523:A27 • Hönig, Kishimoto. 2017. ApJ. 838(2):L20 • Krolik. 2007. ApJ. 661(1):52– 59 • Lyu, Rieke. 2021. ApJ. 912(2):126 • Nenkova, Sirocky, et al. 2008a. ApJ 685(1):147–59 • Nenkova, Sirocky, et al. 2008b. ApJ. 685(1):160–80 • Netzer. 2015. ARA&A. 53(1):365–408 • Nikutta, Lopez- Rodriguez, et al. 2021. ApJ. 919(2):136 • Schartmann, Meisenheimer, et al. 2008. A&A. 482(1):67–80 • Siebenmorgen, Heymann, et al. 2015. A&A. 583:A120 • Stalevski, Fritz, et al. 2012. MNRAS. 420(4):2756–72 • Zhuang, Ho, et al. 2018. ApJ. 862(2):118
+
+#### Bing Lyu
+Title: Multiband SED Observation
+
+Multi-wavelength studies have been dedicated to exploring the properties of the obscuring material in active galactic nuclei (AGN). Various models have been developed to describe the structure and distribution of this material and constrain its physical and geometrical parameters through spectral fitting techniques. The various torus models make specific predictions about the emitted SED which can be compared with NIR-MIR observations and X-ray observations. I will briefly introduce recent works on the multi-wavelength SED fitting methods/packages of AGNs from X-ray to infrared band and compare the main parameters (e.g., size/scale, distribution of clouds, inclination angle, cover factor, dust temperature, clump optical depths...) of torus in different AGN samples through SED fitting.
+
+Reference: • Hagai Netzer 2015, ARA&A, 53, 365 • Yamada et al. 2023, ApJS, 265, 37 • Sokol et al. 2023, MNRAS, 521, 818 • Lyu & Rieke et al. 2022, ApJL, 940, L31 • Yamada et al. 2023, ApJS, 265, 37 • Kumar et al. 2023, MNRAS, 519, 3656 • Guo et al. 2023, PASP, 135, 014102 • Lyu & Rieke et al. 2022, ApJL, 940, L31 • Efstathiou et al. 2022, cosp, 44, 1836 • Yan 2022, AAS, 54, 112.05 • Efstathiou et al. 2022, MNRAS, 512, 5183 • Son et al. 2022, ApJ, 927, 107• Lyu & Rieke et al. 2022, Univ, 8, 304 • Yang et al. 2020, MNRAS, 491, 740 • Hickox & Alexander et al. 2018, ARA&A, 56, 625
+
+#### Qinchun Ma
+Title: Reverberation Mapping
+
+Dust reverberation mapping (DRM) is a powerful technique that we can use the time lags between the optical light curves and the infrared light curves to determine the geometry and kinematics of the dust torus. The larger size scale of the dusty torus compared to the disk and BLR leads to longer lags and slower and weaker variability, affording lower cadence monitoring but requiring longer campaigns.
+In the last 20 years, a number of dedicated dust reverberation campaigns have substantially increased the sample of lags and established the relation between the torus size and luminosity $R_{\rm torus} \propto L^{0.5}$. On average the dust lags are ∼4 times longer than H$\beta$
+lags. But recent observation shows that the torus sizes measured from interferometric observations are always larger than that found from DRM. Some papers tried to use the anisotropic bowl-shaped dust torus to explain it. From the high-cadence DRM observations, the NIR echo was found, which means that the varying hot dust is essentially located at the edge rather than along the entire bowl rim. I will introduce the theory and observation results of the DRM, and use some well-studied AGNs to introduce the details.
+
+Reference: • Suganuma et al., 2006; ApJ, 639, 46–63 • Koshida et al. 2014, ApJ, 788, 159 • Kishimoto et al. 2011, A&A, 527, A121 • Kawaguchi, T., & Mori, M. 2010, ApJL, 724, L183 • Minezaki T. et al., 2019, ApJ, 886, 150 • Pozo Nuñez et al. 2014, A&A, 561, L8 • Sobrino Figaredo et al. 2020, AJ, 159, 259 • Mandal et al. 2021, MNRAS, 501, 3905 • Landt et al. 2023, ApJ, 945, 62L
+
+#### Yuxuan Pang
+Title: Revealing AGN torus through High-Spatial Resolution Observation
+
+The spatial resolution has been revolutionary increased since interferometer application in Infrared and Submillimeter bands. Using the reconstruction image with a resolved scale of milli-arcsec, for the first time could people construct the nearby AGN circumnuclear regions in parsec-scale. Recent observations given by Gravity, ALMA, and other infrared interferometers have obtained the size, distribution, shape, and dynamical properties of the ‘torus’ and their relation to other parts of the modern AGN structure. These results changed our understanding of the dust and molecular structure in the circumnuclear region, i.e., the discovery of the polar dust and its relationship to the disk winds. Since the restriction of the observation bands and resolutions, those results were mainly carried out by a few nearby typical Type2 AGNs (such as the Circinus Galaxy) and Seyfert galaxies (such as NGC 1068). In this talk, several standard studied sources will be discussed through multi-band image results, as well as typical studies in low redshift AGNs. I will also give a brief prospect of the how JWST mission could do to help us further understand the ‘torus’ region of AGN.
+
+Reference: • Sebastian F. Hönig 2019, APJ, 884, 171 • Hagai Netzer 2015, ARA&A, 53, 365 • N. López- Gonzaga et al. 2016, A&A, 591, 47 • D. Asmus et al. 2014, MNRAS, 439, 1648 • D. Asmus et al. 2015, MNRAS, 454, 766 • D. Asmus et al. 2016, APJ, 822, 109 • Jacob W. Isbell et al. 2021, APJ, 910, 104 • GRAVITY Collaboration 2020, A&A, 634, 1 • GRA VITY Collaboration 2021, A&A, 648, 117 • Marko Stalevski et al. 2017, MNRAS, 472, 3854 • Marko Stalevski et al. 2019, MNRAS, 484, 3334 • Marko Stalevski et al. 2023, MNRAS, 519,3237 •Takuma Izumi et. al.2018,APJ,867,48•Keiichi Wada et. al. 2018,APJ,867,49 • Jack F. Gallimore et al. 2016, APJ, 829, 7 • Masatoshi Imanishi et al. 2018, APJ, 853, 25 • A. Alonso-Herrero et al. 2018, APJ, 859, 144 • S. García-Burillo et al. 2019, A&A, 632, 61 • S. García-Burillo et al. 2021, A&A, 652, 98 • A. Alonso- Herrero et al. 2021, A&A, 652, 99
