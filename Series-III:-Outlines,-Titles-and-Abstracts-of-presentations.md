@@ -28,11 +28,11 @@
   - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#Zezhong-Liang) on 23/05/16
   - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#Cheqiu-Lyu) on 23/06/06
 - [5. AGN torus](#AGN-torus)
-  - [Introduction and Physical Explanation (Weibin Sun)](#Weibin Sun) on 23/04/11
-  - [Simulation Model (Fuxiang Xu)](#Fuxiang Xu) on 23/05/02
-  - [Multiband SED Observation (Bing Lyu)](#Bing Lyu) on 23/05/23
-  - [Reverberation Mapping (Qinchun Ma)](#Qinchun Ma) on 23/06/13
-  - [Revealing AGN torus through High-Spatial Resolution Observation (Yuxuan Pang)](#Yuxuan Pang) on 23/06/27
+  - [Introduction and Physical Explanation (Weibin Sun)](#Weibin-Sun) on 23/04/11
+  - [Simulation Model (Fuxiang Xu)](#Fuxiang-Xu) on 23/05/02
+  - [Multiband SED Observation (Bing Lyu)](#Bing-Lyu) on 23/05/23
+  - [Reverberation Mapping (Qinchun Ma)](#Qinchun-Ma) on 23/06/13
+  - [Revealing AGN torus through High-Spatial Resolution Observation (Yuxuan Pang)](#Yuxuan-Pang) on 23/06/27
 
 ## Latest JWST results
 SOC: Ruancun Li
