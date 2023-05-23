@@ -15,9 +15,9 @@
   - [GAMA (Xinkai Chen)](#Xinkai-Chen) on 23/03/07
   - [SKA Pathfinder (Yuxi Duan)](#Yuxi-Duan) on 23/03/28
   - [CANDELS (Rui Zhu)](#Rui-Zhu) on 23/04/18
-  - [CARMA-EDGE (Qinyue Fei)](#Qinyue-Fei) on 23/05/16
-  - [PHANGS-ALMA (Fengwei Xu)](#Fengwei-Xu) on 23/06/06
-  - [PHANGS-MUSE (Shun Wang)](#Shun-Wang) on 23/06/27
+  - [CARMA-EDGE (Qinyue Fei)](#Qinyue-Fei) on 23/05/23
+  - [PHANGS-ALMA (Fengwei Xu)](#Fengwei-Xu) on 23/06/13
+  - [PHANGS-MUSE (Shun Wang)](#Shun-Wang) on 23/07/04
 - [4. Simulations with different scales](#Simulations-with-different-scales)
   - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai-Wang) on 22/11/22
   - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi-Zhao) on 22/12/13
@@ -25,14 +25,14 @@
   - [Black hole formation and evolution in numerical simulations (Ruancun Li)](#Ruancun-Li) on 23/03/14
   - [AGN feedback in simulations (Haojie Hu)](#Haojie-Hu) on 23/04/04
   - [The morphology, structure and kinematics of galaxies in cosmological hydrodynamical simulations (Yuchen Wang)](#Yuchen-Wang) on 23/04/25
-  - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#Zezhong-Liang) on 23/05/23
-  - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#Cheqiu-Lyu) on 23/06/13
+  - [Using Simulations to Understand the Role of Environmental Effects in Galaxy Quenching (Zezhong Liang)](#Zezhong-Liang) on 23/05/30
+  - [The chemical and scaling relations in cosmological simulations (Cheqiu Lyu)](#Cheqiu-Lyu) on 23/06/20
 - [5. AGN torus](#AGN-torus)
   - [Introduction and Physical Explanation (Weibin Sun)](#Weibin-Sun) on 23/04/11
   - [Simulation Model (Fuxiang Xu)](#Fuxiang-Xu) on 23/05/09
-  - [Multiband SED Observation (Bing Lyu)](#Bing-Lyu) on 23/05/30
-  - [Reverberation Mapping (Qinchun Ma)](#Qinchun-Ma) on 23/06/20
-  - [Revealing AGN torus through High-Spatial Resolution Observation (Yuxuan Pang)](#Yuxuan-Pang) on 23/07/04
+  - [Multiband SED Observation (Bing Lyu)](#Bing-Lyu) on 23/06/06
+  - [Reverberation Mapping (Qinchun Ma)](#Qinchun-Ma) on 23/06/27
+  - [Revealing AGN torus through High-Spatial Resolution Observation (Yuxuan Pang)](#Yuxuan-Pang) on 23/07/11
 
 ## Latest JWST results
 SOC: Ruancun Li
