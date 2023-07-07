@@ -17,7 +17,7 @@
   - [CANDELS (Rui Zhu)](#Rui-Zhu) on 23/04/18
   - [CARMA-EDGE (Qinyue Fei)](#Qinyue-Fei) on 23/05/23
   - [PHANGS-ALMA (Fengwei Xu)](#Fengwei-Xu) on 23/06/13
-  - [PHANGS-MUSE (Shun Wang)](#Shun-Wang) on 23/07/04
+  - [PHANGS-MUSE (Shun Wang)](#Shun-Wang) on 23/07/11
 - [4. Simulations with different scales](#Simulations-with-different-scales)
   - [Generate galaxy populations to forecast galaxy surveys (Kai Wang)](#Kai-Wang) on 22/11/22
   - [Dark matter halo-galaxy connection in simulations (Dingyi Zhao)](#Dingyi-Zhao) on 22/12/13
