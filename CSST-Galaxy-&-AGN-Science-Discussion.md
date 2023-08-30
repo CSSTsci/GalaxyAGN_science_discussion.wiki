@@ -2,7 +2,7 @@
 
 ## Time of the discussion
 
-It happens **TBD**, starting from **TBD** via Hybrid mode (in-person and Tecent Meeting):
+It happens **every Thursday 9:30-11:00 am**, starting from **Sept. 28th, 2023** via Hybrid mode (in-person and Tecent Meeting):
 **TBD**
 
 The screen recordings:
@@ -75,9 +75,9 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 > Aug. 31st, students/postdocs sign for topics
 
-> Sept. 14th, SOC-J of topic 1 submits outlines.
+> Sept. 21th, SOC-J of topic 1 submits outlines.
 
-> Sept. 21th, Series IV officially starts.
+> Sept. 28th, Series IV officially starts.
 
 
 
