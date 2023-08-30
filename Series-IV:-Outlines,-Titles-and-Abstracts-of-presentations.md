@@ -23,12 +23,14 @@ Outline:
 
 #### speaker-1
 Title: 
+
 Abstract:
 
 Reference: 
 
 #### speaker-2
 Title: 
+
 Abstract:
 
 Reference:  
@@ -43,6 +45,7 @@ Outline:
 
 #### speaker-3
 Title: 
+
 Abstract:
 
 Reference: 
@@ -57,6 +60,7 @@ Outline:
 
 #### 
 Title: 
+
 Abstract:
 
 Reference: 
@@ -71,6 +75,7 @@ Outline:
 
 #### 
 Title: 
+
 Abstract:
 
 Reference: 
@@ -85,6 +90,7 @@ Outline:
 
 #### 
 Title: 
+
 Abstract:
 
 Reference: 
@@ -99,6 +105,7 @@ Outline:
 
 #### 
 Title: 
+
 Abstract:
 
 Reference: 
