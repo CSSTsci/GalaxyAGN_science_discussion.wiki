@@ -23,7 +23,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
    1.  Topic 1----Euclid (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [speaker](mailto:yyy@pku.edu.cn), [XXX](XXX@XXX),)
    2.  Topic 2----Roman (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [speaker](mailto:yyy@pku.edu.cn), [XXX](XXX@XXX), )
    3.  Topic 3----Rubin (LSST) (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [speaker](mailto:yyy@pku.edu.cn), [XXX](XXX@XXX),)
-   4.  Topic 4----DESI (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [speaker](mailto:yyy@pku.edu.cn), [XXX](XXX@XXX),)
+   4.  Topic 4----DESI (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [XXX](XXX@XXX),)
    5.  Topic 5----PFS (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[speaker](mailto:yyy@pku.edu.cn), [XXX](XXX@XXX), )
    6.  Topic 6----MOONS (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [XXX](XXX@XXX), )
 
