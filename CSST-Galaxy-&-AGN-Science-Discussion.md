@@ -13,12 +13,12 @@ https://disk.pku.edu.cn/link/3EF4405BD7D78295F59FAA3B8776AB7F
 Every discussion has two sections (**We encourage every student and postdoc give at least one topic review or sharing during one series.**): 
 
 1. Topic Review [~30 mins review + discussion] (no more than 1 hr)
-2. Free Talk [~5 mins free talk + discussion]  (no more than 15 mins)
+2. Free Talk [~5 mins talk + discussion]  (no more than 15 mins)
 
 
 
 * ### Topic Review
-  * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7th, 2023**):
+  * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7, 2023**):
 
    1.  Topic 1----Euclid (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [speaker](mailto:yyy@pku.edu.cn), [XXX](XXX@XXX),)
    2.  Topic 2----Roman (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [speaker](mailto:yyy@pku.edu.cn), [XXX](XXX@XXX), )
