@@ -71,7 +71,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 
-## Key timelines for starting Series IV: (preliminary)
+## Key timelines for starting Series IV:
 
 > Aug. 31st, students/postdocs sign for topics
 
