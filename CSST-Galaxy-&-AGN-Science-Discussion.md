@@ -2,7 +2,7 @@
 
 ## Time of the discussion
 
-It happens **every Thursday 9:30-11:00 am**, starting from **Sept. 28th, 2023** via Hybrid mode (in-person and Tecent Meeting):
+It happens **every Thursday 9:30-11:00 am**, starting from **Sept. 28, 2023** via Hybrid mode (in-person and Tecent Meeting):
 **TBD**
 
 The screen recordings:
