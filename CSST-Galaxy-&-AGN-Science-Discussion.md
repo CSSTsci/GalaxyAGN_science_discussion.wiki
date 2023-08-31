@@ -2,10 +2,10 @@
 
 ## Time of the discussion
 
-It happens **every Thursday 9:30-11:00 am**, starting from **Sept. 28, 2023** via Hybrid mode (in-person and Tecent Meeting):
+It happens **every Thursday 9:30-11:00 am**, starting from **Sept. 28, 2023** via Hybrid mode (in-person and online). Below is the online meeting link:
 **TBD**
 
-The screen recordings:
+The screen recordings can be found here:
 https://disk.pku.edu.cn/link/3EF4405BD7D78295F59FAA3B8776AB7F
 
 ## Form of the discussion
@@ -73,11 +73,11 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 ## Key timelines for starting Series IV:
 
-> Aug. 31st, students/postdocs sign for topics
+> Aug. 31, students/postdocs sign for topics
 
-> Sept. 21th, captain of topic 1 submits outlines.
+> Sept. 21, captain of topic 1 submits outlines.
 
-> Sept. 28th, Series IV officially starts.
+> Sept. 28, Series IV officially starts.
 
 
 
@@ -111,7 +111,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 ## Organizers:
 
 ### **SOC-Junior members:** 
-[Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Wen Sun](mailto:sunwen@stu.pku.edu.cn) (PKU, KIAA), [Ruancun Li](mailto:liruancun@pku.edu.cn), [XXX](mailto:xxx@pku.edu.cn) (xxx),
+[Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Wen Sun](mailto:sunwen@stu.pku.edu.cn) (PKU, KIAA), [Zhiwei Pan](mailto:1901110222@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn)
 
 ### **SOC-Senior members:** 
 Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA) and Xuebing Wu (PKU, KIAA).
