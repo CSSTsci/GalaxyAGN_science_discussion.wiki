@@ -20,15 +20,15 @@ Every discussion has two sections (**We encourage every student and postdoc give
 * ### Topic Review
   * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7, 2023**):
 
-   1.  Topic 1----Euclid (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX),)
-   2.  Topic 2----Roman (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX), )
-   3.  Topic 3----Rubin (LSST) (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX),)
-   4.  Topic 4----DESI (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [XXX](XXX@XXX),)
-   5.  Topic 5----PFS (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX), )
-   6.  Topic 6----MOONS (SOC-J: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [XXX](XXX@XXX), )
+   1.  Topic 1----Euclid (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX),)
+   2.  Topic 2----Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX), )
+   3.  Topic 3----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX),)
+   4.  Topic 4----DESI (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [XXX](XXX@XXX),)
+   5.  Topic 5----PFS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX), )
+   6.  Topic 6----MOONS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [XXX](XXX@XXX), )
 
   * Details:
-   1.  Topic 1----SOC-J please fill details here
+   1.  Topic 1----
    2.  Topic 2----
    3.  Topic 3----
    4.  Topic 4----
@@ -48,11 +48,11 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 1) The "AGN" and "Galaxy" oriented topics are no long separated into parallel sessions, but interleave with each other. The major goal is to enhance conversation between the two directions. 
 
-2) Each topic is presented by a team with a captain selected by team members (SOC-J acts as a captain if they can not find a capatin to help you). The captain of each week need to prepare their outlline, titles and abstracts 2 weeks in advance and send them to the SOC-J members. The captain is expected to **collaborate closely with the SOC-J (who are experienced organizers), and discuss actively with the SOC-S in advance**, to ensure a fruitful session.
+2) Each topic is presented by a team with a captain selected by team members. The captain of each week need to prepare their outline, titles and abstracts 2 weeks in advance and send them to the SOC-J members. The captain is expected to **collaborate closely with the SOC-J (who are experienced organizers), and discuss actively with the SOC-S in advance**, to ensure a fruitful session.
 
 3) We will emphasize the quality of the outline of each session to be given by the captain at the beginning of the session. This outline should be ~1 page in length (including figure) and needs be submitted with the abstracts by the captain. So that the SOC-S can better identify important but missing pieces. 
 
-4) SOC-J should help the group collaborate better and lead more discussions in order to enhence the logical relationship between each subtopic within a group. When giving a presentation, please follow and clearly show the logical structure.
+4) SOC-J should help the group collaborate better and lead more discussions in order to enhance the logical relationship between each subtopic within a group. When giving a presentation, please follow and clearly show the logical structure.
 
 4) We expect more latest reference in a review. Capatins should list some core reference with the submitted outlines.
 
@@ -75,7 +75,7 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 > Aug. 31st, students/postdocs sign for topics
 
-> Sept. 21th, SOC-J of topic 1 submits outlines.
+> Sept. 21th, captain of topic 1 submits outlines.
 
 > Sept. 28th, Series IV officially starts.
 
