@@ -21,8 +21,8 @@ Every discussion has two sections (**We encourage every student and postdoc give
   * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7, 2023**):
 
    1.  Topic 1----Euclid (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [XXX](XXX@XXX),)
-   2.  Topic 2----Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX), )
-   3.  Topic 3----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Xuchen Lin](mailto:linxc@pku.edu.cn), [Ruancun Li](liruancun@pku.edu.cn), [XXX](XXX@XXX),)
+   2.  Topic 2----Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), )
+   3.  Topic 3----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Xuchen Lin](mailto:linxc@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [XXX](XXX@XXX),)
    4.  Topic 4----DESI (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [XXX](XXX@XXX),)
    5.  Topic 5----PFS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [XXX](XXX@XXX), )
    6.  Topic 6----MOONS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [XXX](XXX@XXX), )
