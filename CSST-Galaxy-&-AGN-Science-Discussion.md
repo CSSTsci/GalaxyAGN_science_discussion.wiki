@@ -18,6 +18,8 @@ Every discussion has two sections (**We encourage every student and postdoc give
 
 
 * ### Topic Review
+
+The major theme for this new semester is to systematically study and report on the key science goals and key projects of other related projects, both space-based and ground-based, as suggested by Luis and other SOC members. The discussion topics are (1) Euclid, (2) Roman, (3) Rubin (LSST), (4) DESI, (5) PFS, and (6) MOONS. The time of discussion is preliminarily determined to be every Thursday morning 9:30 - 11:00 (start from Sept. 28). We will send a notice every Monday and a reminder earlier in the morning before the discussion. Recordings of the discussions will be provided as PKUdisk links later.
   * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7, 2023**):
 
    1.  Topic 1----Euclid (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [XXX](XXX@XXX),)
