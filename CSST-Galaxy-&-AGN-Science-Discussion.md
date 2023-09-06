@@ -114,4 +114,4 @@ Every discussion has two sections (**We encourage every student and postdoc give
 [Shun Wang](mailto:s.wang@pku.edu.cn) (PKU, KIAA), [Wen Sun](mailto:sunwen@stu.pku.edu.cn) (PKU, KIAA), [Zhiwei Pan](mailto:1901110222@pku.edu.cn) (PKU, KIAA), [Ruancun Li](mailto:liruancun@pku.edu.cn) (PKU, KIAA)
 
 ### **SOC-Senior members:** 
-Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA) and Xuebing Wu (PKU, KIAA).
+Lulu Fan (USTC), Luis C. Ho (PKU, KIAA), Song Huang (THU), Linhua Jiang (PKU, KIAA), Yingjie Peng (PKU, KIAA), Yong Shi (NJU), Ran Wang (PKU, KIAA), Jing Wang (PKU, KIAA), Xuebing Wu (PKU, KIAA), and Kohei Inayoshi (PKU, KIAA).
