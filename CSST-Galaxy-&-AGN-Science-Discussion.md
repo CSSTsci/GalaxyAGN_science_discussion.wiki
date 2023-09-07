@@ -23,7 +23,7 @@ The major theme for this new semester is to systematically study and report on t
   * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7, 2023**):
 
    1.  Topic 1----Euclid (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [XXX](XXX@XXX),)
-   2.  Topic 2----Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), [Changhao Chen](mailto:cchen_louis@stu.pku.edu.cn))
+   2.  Topic 2----Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), [Changhao Chen](mailto:cchen_louis@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com))
    3.  Topic 3----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Xuchen Lin](mailto:linxc@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [XXX](XXX@XXX),)
    4.  Topic 4----DESI (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Shengxiu Sun](sxsun@stu.pku.edu.cn),[Gaocheng Yin](ygc@stu.pku.edu.cn), [Song Huang](shuang@tsinghua.edu.cn))
    5.  Topic 5----PFS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Song Huang](shuang@tsinghua.edu.cn), [Qinyue Fei](qyfei@pku.edu.cn))
