@@ -22,12 +22,11 @@ Every discussion has two sections (**We encourage every student and postdoc give
 The major theme for this new semester is to systematically study and report on the key science goals and key projects of other related projects, both space-based and ground-based, as suggested by Luis and other SOC members. The discussion topics are (1) Euclid, (2) Roman, (3) Rubin (LSST), (4) DESI, (5) PFS, and (6) MOONS. The time of discussion is preliminarily determined to be every Thursday morning 9:30 - 11:00 (start from Sept. 28). We will send a notice every Monday and a reminder earlier in the morning before the discussion. Recordings of the discussions will be provided as PKUdisk links later.
   * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and **3-8** presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series IV; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 7, 2023**):
 
-   1.  Topic 1----Euclid (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Chao Ma](machao@pku.edu.cn),[XXX](XXX@XXX),)
-   2.  Topic 2----Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), [Changhao Chen](mailto:cchen_louis@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com))
-   3.  Topic 3----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Xuchen Lin](mailto:linxc@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Yuxuan Pang](mailto:pyx_s2@pku.edu.cn), [Xingye Zhu](mailto:tonyzhu77@126.com), [Huimei Wang](mailto:wang_hm@pku.edu.cn),[XXX](XXX@XXX),)
-   4.  Topic 4----DESI (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Shengxiu Sun](sxsun@stu.pku.edu.cn),[Gaocheng Yin](ygc@stu.pku.edu.cn), [Song Huang](shuang@tsinghua.edu.cn), [Zhiwei Pan](1901110222@pku.edu.cn), [Zijian Zhang](zijianzhang.kiaa@stu.pku.edu.cn))
-   5.  Topic 5----PFS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Song Huang](shuang@tsinghua.edu.cn), [Qinyue Fei](qyfei@pku.edu.cn), [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Weiyang Liu](liuweiyang@pku.edu.cn))
-   6.  Topic 6----MOONS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [Cheqiu Lyu](lyucq@pku.edu.cn), [Zeyu Gao](zygao@stu.pku.edu.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Fuxiang Xu](xufx@stu.pku.edu.cn))
+   1.  Topic 1----Euclid and Roman (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Chao Ma](machao@pku.edu.cn); [Zezhong Liang](mailto:zezhongliang@pku.edu.cn), [Changhao Chen](mailto:cchen_louis@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com))
+   2.  Topic 2----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Xuchen Lin](mailto:linxc@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Yuxuan Pang](mailto:pyx_s2@pku.edu.cn), [Xingye Zhu](mailto:tonyzhu77@126.com), [Huimei Wang](mailto:wang_hm@pku.edu.cn),[XXX](XXX@XXX),)
+   3.  Topic 3----DESI (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Shengxiu Sun](sxsun@stu.pku.edu.cn),[Gaocheng Yin](ygc@stu.pku.edu.cn), [Song Huang](shuang@tsinghua.edu.cn), [Zhiwei Pan](1901110222@pku.edu.cn), [Zijian Zhang](zijianzhang.kiaa@stu.pku.edu.cn))
+   4.  Topic 4----PFS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Song Huang](shuang@tsinghua.edu.cn), [Qinyue Fei](qyfei@pku.edu.cn), [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Weiyang Liu](liuweiyang@pku.edu.cn))
+   5.  Topic 5----MOONS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [Cheqiu Lyu](lyucq@pku.edu.cn), [Zeyu Gao](zygao@stu.pku.edu.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Fuxiang Xu](xufx@stu.pku.edu.cn))
 
   * Details:
    1.  Topic 1----
@@ -35,7 +34,6 @@ The major theme for this new semester is to systematically study and report on t
    3.  Topic 3----
    4.  Topic 4----
    5.  Topic 5----
-   6.  Topic 6----
 
 
 
