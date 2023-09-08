@@ -27,7 +27,7 @@ The major theme for this new semester is to systematically study and report on t
    3.  Topic 3----Rubin (LSST) (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Xuchen Lin](mailto:linxc@pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Yuxuan Pang](mailto:pyx_s2@pku.edu.cn), [Xingye Zhu](mailto:tonyzhu77@126.com), [Huimei Wang](mailto:wang_hm@pku.edu.cn),[XXX](XXX@XXX),)
    4.  Topic 4----DESI (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Shun Wang](mailto:s.wang@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Shengxiu Sun](sxsun@stu.pku.edu.cn),[Gaocheng Yin](ygc@stu.pku.edu.cn), [Song Huang](shuang@tsinghua.edu.cn), [Zhiwei Pan](1901110222@pku.edu.cn), [Zijian Zhang](zijianzhang.kiaa@stu.pku.edu.cn))
    5.  Topic 5----PFS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers: [Song Huang](shuang@tsinghua.edu.cn), [Qinyue Fei](qyfei@pku.edu.cn), [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Weiyang Liu](liuweiyang@pku.edu.cn))
-   6.  Topic 6----MOONS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [Cheqiu Lyu](lyucq@pku.edu.cn), [Zeyu Gao](zygao@stu.pku.edu.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [XXX](XXX@XXX))
+   6.  Topic 6----MOONS (Captain: [TBD](mailto:xxx@pku.edu.cn)) (Speakers:[Wen Sun](sunwen@stu.pku.edu.cn), [Cheqiu Lyu](lyucq@pku.edu.cn), [Zeyu Gao](zygao@stu.pku.edu.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Fuxiang Xu](xufx@stu.pku.edu.cn))
 
   * Details:
    1.  Topic 1----
