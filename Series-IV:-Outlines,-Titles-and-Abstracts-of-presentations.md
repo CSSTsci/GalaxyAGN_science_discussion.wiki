@@ -32,11 +32,11 @@ Abstract: Already launched in July 1 this year, Euclid is a 1.2m-diameter space 
 Reference: Scaramella et al. 2022; Merlin et al. 2022; Desprez et al. 2020; Bretonnière et al. 2022
 
 #### speaker-2
-Title: 
+Title: Euclid's view of massive galaxy growth from cosmic noon to the present day
 
-Abstract:
+Abstract: In the coming years, Euclid will provide us with high-quality imaging and slitless spectroscopy that cover around 15,000 deg^2 of extragalactic sky. Thanks to the unprecedented combination of survey area, spatial resolution, and depth, Euclid can resolve the stellar populations of all galaxies within ~5 Mpc and explore the nearby universe under a surface brightness limit of ~29.5 mag/arcsec^2. At higher redshift (z~2), Euclid will significantly increase the sample size of galaxies and deliver their morphologies, masses, and star-formation rates. These features will facilitate studies on the assembly of galaxies over a large portion of cosmic time. In this talk, I will focus on the contribution of galaxy mergers to the growth of massive galaxies and how Euclid will take a role. I will start with an overview of Euclid's instrumentation and its capabilities. Then, I will introduce the observable signatures of galaxy mergers before and after the coalescence, followed by a summary of how these signatures can be identified and characterized. Finally, I will discuss the connections between galaxy interactions and the star formation activity within galaxies.
 
-Reference:  
+Reference: Scaramella et al. 2022; Borlaff et al. 2022; Euclid galaxy evolution workshop 2022
 
 
 ## Roman
