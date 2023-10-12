@@ -3,7 +3,9 @@
   - [talk-2 (speaker-2)](#speaker-2) on 23/10/19
   - [()]
 - [2. Roman](#Roman)
-  - [talk-3 (speaker-3)](#speaker-3) on xx/xx/xx
+  - [talk-3 (speaker-3)](#speaker-3) on 23/10/26
+  - [talk-4 (speaker-4)](#speaker-4) on 23/11/2
+  - [talk-5 (speaker-5)](#speaker-5) on 23/11/9
   - [()]
 - [3. Rubin (LSST)](#Rubin)
   - [()]
