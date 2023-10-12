@@ -24,7 +24,8 @@ Outline:
 #### speaker-1
 Title: Probing  galaxy morphology evolution with Euclid multi-band wide imaging survey
 
-Abstract:
+Abstract: Already launched in July 1 this year, Euclid is a 1.2m-diameter space telescope providing high-quality visible and near-infrared imaging, and slitless spectroscopy. During its six-year nominal mission Euclid will carry out a wide imaging and spectroscopy survey covering approximately 15,000 deg^2 of extragalactic sky. Beyond the cosmological core science, Euclid will greatly advance our understanding of galaxy formation and evolution, thanks to its catalog of billions of galaxies and a massive legacy of deep images and spectra. In this talk, I start with giving a brief overview of Euclid instruments. Then I will focus on introducing its multi-wavelength (I+Y+J+H) wide imaging survey, data properties, photometric pipeline for catalog assembly, and phot-z measurements. Finally, I will discuss various applications of these tremendous data resources to galaxy research, focusing mainly on morphology evolution in clusters. The content includes how cluster dense environment affects galaxy morphology transformation (i.e., Morphology-density relation and Butcher-Oemler effects), and correlations with host cluster properties. I will also introduce ICL physics that Euclid could probe, involving formation mechanism, redshift evolution, and coevolution with BCGs.
+
 
 Reference: 
 
