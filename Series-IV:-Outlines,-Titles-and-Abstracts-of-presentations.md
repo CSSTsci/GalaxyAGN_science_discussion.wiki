@@ -1,6 +1,6 @@
 - [1. Euclid](#Euclid)
   - [talk-1 (speaker-1)](#speaker-1) on 23/10/12
-  - [talk-2 (speaker-2)](#speaker-2) on xx/xx/xx
+  - [talk-2 (speaker-2)](#speaker-2) on 23/10/19
   - [()]
 - [2. Roman](#Roman)
   - [talk-3 (speaker-3)](#speaker-3) on xx/xx/xx
