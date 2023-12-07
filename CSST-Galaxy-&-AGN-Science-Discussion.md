@@ -3,10 +3,10 @@
 ## Time of the discussion
 
 It happens **every Thursday 9:30-11:00 am**, starting from **Oct. 12, 2023** via Hybrid mode (in-person and online). Below is the online meeting link:
-**TBD**
+https://us02web.zoom.us/j/87944396019?pwd=WXpuenBkK2ttSzZGbTg4RHJjd1RMZz09
 
 The screen recordings can be found here:
-https://disk.pku.edu.cn/link/3EF4405BD7D78295F59FAA3B8776AB7F
+https://disk.pku.edu.cn/link/94A77B63032A6BBF75FDEF8B249573DA
 
 ## Form of the discussion
 
