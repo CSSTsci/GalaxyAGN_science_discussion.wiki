@@ -6,7 +6,7 @@ It happens **every Thursday 9:30-11:00 am**, starting from **Oct. 12, 2023** via
 https://us02web.zoom.us/j/87944396019?pwd=WXpuenBkK2ttSzZGbTg4RHJjd1RMZz09
 
 The screen recordings can be found here:
-https://disk.pku.edu.cn/link/94A77B63032A6BBF75FDEF8B249573DA
+https://disk.pku.edu.cn/link/AAD5CE33CA0A3C41C38A551279B6DA471E
 
 ## Form of the discussion
 
