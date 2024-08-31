@@ -20,8 +20,7 @@ It is organized in Series. Roughly one series per year, 5-7 topics per series, a
 
 The major theme for this new semester is to systematically discuss multiple issues on galaxies and AGNs, prioritizing topics that are of immediate relevance to your ongoing projects. The discussion topics are (1) AGN population at high-z in JWST-era
 , (2) BH-host scaling relations and their evolution, (3) Formation and evolution of the Hubble Sequence
-, (4) Spectra and SED modeling, (5) The multiphase nature and connection of ISM/CGM/IGM
-, and (6) Galaxies and their dark matter halos
+, (4) Spectra and SED modeling, (5) The multiphase nature and connection of ISM/CGM/IGM, and (6) Galaxies and their dark matter halos
 , as suggested by the SOJ-S members. The time of discussion is preliminarily determined to be every Thursday morning 10:00 - 11:30 (starting from Oct. 10). We will send a notice every Monday and a reminder earlier in the morning before the discussion. Recordings of the discussions will be provided as PKUdisk links later.
 
 ### Sign-In
@@ -31,7 +30,7 @@ The major theme for this new semester is to systematically discuss multiple issu
    2.  Topic 2----BH-host scaling relations and their evolution (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    3.  Topic 3----Formation and evolution of the Hubble Sequence (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    4.  Topic 4----Spectra and SED modeling (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
-   5.  Topic 5----The multiphase nature and connection of ISM/CGM/IGM (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
+   5.  Topic 5----The multiphase nature and connection of ISM/CGM/IGM (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    6.  Topic 6----Galaxies and their dark matter halos (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    
 
