@@ -10,21 +10,22 @@ https://disk.pku.edu.cn/link/AAD5CE33CA0A3C41C38A551279B6DA471E
 
 ## Form of the discussion
 
-Every discussion has two sections (**We encourage every student and postdoc give at least one topic review or sharing during one series.**): 
+It is organized in Series. Roughly one series per year, 5-7 topics per series, and 3-8 presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series V; you can find a record of past series from the sidebar. Every discussion has two sections (**We encourage every student and postdoc to give at least one topic review or sharing during one series.**): 
 
 1. Topic Review [~30 mins review + discussion] (no more than 1 hr)
 2. Free Talk [~5 mins talk + discussion]  (no more than 15 mins)
 
 
+## Topic Review
 
-* ### Topic Review
-
-The major theme for this new semester is to systematically discuss multiple issues on galaxies and AGNs, prioritizing on topics that are of immediate relevance to our (your) ongoing projects. The discussion topics are (1) AGN population at high-z in JWST-era
+The major theme for this new semester is to systematically discuss multiple issues on galaxies and AGNs, prioritizing topics that are of immediate relevance to your ongoing projects. The discussion topics are (1) AGN population at high-z in JWST-era
 , (2) BH-host scaling relations and their evolution, (3) Formation and evolution of the Hubble Sequence
 , (4) Spectra and SED modeling, (5) The multiphase nature and connection of ISM/CGM/IGM
 , (6) Galaxies and their dark matter halos, and (7) Chemical enrichment and evolution at high-z
-, as suggested by the SOJ-S members. The time of discussion is preliminarily determined to be every Thursday morning 10:00 - 11:30 (start from Oct. 10). We will send a notice every Monday and a reminder earlier in the morningbefore the discussion. Recordings of the discussions will be provided as PKUdisk links later.
-  * **Sign-In**. It is organized in Series. Roughly one series per year, 5-7 topics per series, and 3-8 presentations per topic. The topics are decided at least one month before the Series starts. We are currently in Series V; you can find a record of past series from the sidebar. The topics proposed by the SOC-S for this series are (**please sign in your name together with email address by directly editing this page before 24:00 Sept. 8, 2024**):
+, as suggested by the SOJ-S members. The time of discussion is preliminarily determined to be every Thursday morning 10:00 - 11:30 (starting from Oct. 10). We will send a notice every Monday and a reminder earlier in the morning before the discussion. Recordings of the discussions will be provided as PKUdisk links later.
+
+### Sign-In
+  * **Please sign in your name together with email address by directly editing this page before 24:00 Sept. 8, 2024.** The topics proposed by the SOC-S for this series are :
 
    1.  Topic 1----AGN population at high-z in JWST-era (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    2.  Topic 2----BH-host scaling relations and their evolution (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
@@ -34,33 +35,34 @@ The major theme for this new semester is to systematically discuss multiple issu
    6.  Topic 6----Galaxies and their dark matter halos (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Speaker 1](mailto:xxx@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    
 
-  * **Highlighted sub-topics**
-    * Topic 1-----AGN population at high-z in JWST-era
-      * Observation
-      * Theory and simulation: 
-        * Status of accretion disk simulation in particular relating to the disk wind, ultrafast outflow and the broad-line region
-        * How to understand multiphase and multiscale outflows in observations and simulations?
+### Highlighted sub-topics:
+  * Topic 1-----AGN population at high-z in JWST-era
+    * Observation
+    * Theory and simulation: 
+      * Status of accretion disk simulation in particular relating to the disk wind, ultrafast outflow and the broad-line region
+      * How to understand multiphase and multiscale outflows in observations and simulations?
 
-    * Topic 2----BH-host scaling relations and their evolution
+  * Topic 2----BH-host scaling relations and their evolution
     
-    * Topic 3----Formation and evolution of the Hubble Sequence
-      * Galaxy structure evolution linked to star formation and galaxy quenching in particular with new insights from JWST for high-z galaxies
-      * Galaxy ISM mass and spatial distribution evolution
-      * Galaxy kinematics and dynamics
+  * Topic 3----Formation and evolution of the Hubble Sequence
+    * Galaxy structure evolution linked to star formation and galaxy quenching in particular with new insights from JWST for high-z galaxies
+    * Galaxy ISM mass and spatial distribution evolution
+    * Galaxy kinematics and dynamics
 
-    * Topic 4----Spectra and SED modeling
-      * Multi-wavelength scientific synergy with new HI data
-      * Slitless spectroscopy
-      * The full complexity of integrated and spatially resolved SED fitting
+  * Topic 4----Spectra and SED modeling
+    * Multi-wavelength scientific synergy with new HI data
+    * Slitless spectroscopy
+    * The full complexity of integrated and spatially resolved SED fitting
 
-    * Topic 5----The multiphase nature and connection of ISM/CGM/IGM
-    * Topic 6----Galaxies and their dark matter halos    
-      * Small-scale structures (including Milky Way and Local Group)
-      * Lensing for substructure detection and for measuring galaxy environments
-      * Galaxy-dark-matter mutual interactions
+  * Topic 5----The multiphase nature and connection of ISM/CGM/IGM
+  * Topic 6----Galaxies and their dark matter halos
+    * Small-scale structures (including Milky Way and Local Group)
+    * Lensing for substructure detection and for measuring galaxy environments
+    * Galaxy-dark-matter mutual interactions
 
 
-* ### Free Talk
+
+### Free Talk
   * Interesting ideas/questions/tools/websites sharing
   * The sharing does not have to be relevant to the topic review, but generally about the science of AGN and galaxies.
   * Attendees can volunteer to lead a free discussion about CSST and the major science topics.
@@ -79,11 +81,12 @@ The major theme for this new semester is to systematically discuss multiple issu
 
 5) SOC-J should help the group collaborate better and lead more discussions to enhance the logical relationship between each subtopic within a group. When giving a presentation, please follow and clearly show the logical structure.
 
+
  
 [**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 ### Responsibility
-* SOC-J: organize and host discussion, send email, screen recording, and edit GitHub.
+* SOC-J: organize and host discussions, send emails, screen recording, and edit GitHub.
 
 * Captain: lead discussions within a group and write the outline.
 
