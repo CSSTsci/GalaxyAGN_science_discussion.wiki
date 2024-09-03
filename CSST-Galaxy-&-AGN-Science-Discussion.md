@@ -28,8 +28,8 @@ The major theme for this new semester is to systematically discuss multiple issu
 
    1.  Topic 1----AGN population at high-z in JWST-era (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Zijian Zhang](mailto:zjz.kiaa@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    2.  Topic 2----BH-host scaling relations and their evolution (Captain:) [Speakers:] (Speakers: [Jie Chen](mailto:jiechen@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
-   3.  Topic 3----Formation and evolution of the Hubble Sequence (Captain:) (Speakers:)
-   4.  Topic 4----Spectra and SED modeling (Captain:) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn))
+   3.  Topic 3----Formation and evolution of the Hubble Sequence (Captain:) (Speakers:)( [Speaker 1](xxx@pku.edu.cn), ... )
+   4.  Topic 4----Spectra and SED modeling (Captain:) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn), [Speaker 2](xxx@pku.edu.cn), ... )
    5.  Topic 5----The multiphase nature and connection of ISM/CGM/IGM (Captain:) (Speakers: [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Ze-zhong Liang](mailto:zezhongliang@pku.edu.cn))
    6.  Topic 6----Galaxies and their dark matter halos (Captain:) (Speakers:)
    
