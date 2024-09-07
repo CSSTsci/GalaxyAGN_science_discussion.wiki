@@ -31,7 +31,7 @@ The major theme for this new semester is to systematically discuss multiple issu
    3.  Topic 3----Formation and evolution of the Hubble Sequence (Captain:) (Speakers:)( [Speaker 1](xxx@pku.edu.cn), ... )
    4.  Topic 4----Spectra and SED modeling (Captain:) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn), [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), ... )
    5.  Topic 5----The multiphase nature and connection of ISM/CGM/IGM (Captain:) (Speakers: [Ze-zhong Liang](mailto:zezhongliang@pku.edu.cn), [Xuchen Lin](mailto:linxc@pku.edu.cn))
-   6.  Topic 6----Galaxies and their dark matter halos (Captain:) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn), [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn)), [Peng Xu](mailto:xup21@mails.tsinghua.edu.cn)
+   6.  Topic 6----Galaxies and their dark matter halos (Captain:) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn, [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn)), [Peng Xu](mailto:xup21@mails.tsinghua.edu.cn))
    
 
 ### Highlighted sub-topics:
