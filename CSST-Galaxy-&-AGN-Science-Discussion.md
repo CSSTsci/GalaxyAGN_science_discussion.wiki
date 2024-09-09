@@ -21,17 +21,15 @@ It is organized in Series. Roughly one series per year, 5-7 topics per series, a
 The major theme for this new semester is to systematically discuss multiple issues on galaxies and AGNs, prioritizing topics that are of immediate relevance to your ongoing projects. The discussion topics are (1) AGN population at high-z in JWST-era
 , (2) BH-host scaling relations and their evolution, (3) Formation and evolution of the Hubble Sequence
 , (4) Spectra and SED modeling, (5) The multiphase nature and connection of ISM/CGM/IGM, and (6) Galaxies and their dark matter halos
-, as suggested by the SOJ-S members. The time of discussion is preliminarily determined to be every Thursday morning 10:00 - 11:30 (starting from Oct. 10). We will send a notice every Monday and a reminder earlier in the morning before the discussion. Recordings of the discussions will be provided as PKUdisk links later.
+, as suggested by the SOJ-S members. Due to the limited number of participants, topic 1&2, 3&5 are merged. The time of discussion is preliminarily determined to be every Thursday morning 10:00 - 11:30 (starting from Oct. 10). We will send a notice every Monday and a reminder earlier in the morning before the discussion. Recordings of the discussions will be provided as PKUdisk links later.
 
 ### Sign-In
   * **Please sign in your name together with email address by directly editing this page before 24:00 Sept. 8, 2024.** The topics proposed by the SOC-S for this series are :
 
-   1.  Topic 1----AGN population at high-z in JWST-era (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Zijian Zhang](mailto:zjz.kiaa@stu.pku.edu.cn), [Jie Chen](jiechen@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com), [Danyang Jiang](jiangdy@stu.pku.edu.cn) ... )
-   2.  Topic 2----BH-host scaling relations and their evolution (Captain:) [Speakers:] ([Changhao Chen](cchen_louis@stu.pku.edu.cn), [Jiwei Liao](jiweiliao@stu.pku.edu.cn), ... )
-   3.  Topic 3----Formation and evolution of the Hubble Sequence (Captain:) (Speakers: [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn), ... )
-   4.  Topic 4----Spectra and SED modeling (Captain:) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn), [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Huimei Wang](mailto:wang_hm@pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn), ... )
-   5.  Topic 5----The multiphase nature and connection of ISM/CGM/IGM (Captain:) (Speakers: [Ze-zhong Liang](mailto:zezhongliang@pku.edu.cn), [Xuchen Lin](mailto:linxc@pku.edu.cn))
-   6.  Topic 6----Galaxies and their dark matter halos (Captain:) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn), [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Peng Xu](mailto:xup21@mails.tsinghua.edu.cn))
+   1.  Topic 1----AGN population and BH-host scaling relations (Captain: [Captain name](mailto:xxx@pku.edu.cn)) (Speakers: [Zijian Zhang](mailto:zjz.kiaa@stu.pku.edu.cn), [Jie Chen](jiechen@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com), [Danyang Jiang](jiangdy@stu.pku.edu.cn), [Changhao Chen](cchen_louis@stu.pku.edu.cn), [Jiwei Liao](jiweiliao@stu.pku.edu.cn) )
+   2.  Topic 2----The components of galaxies along the Hubble sequence (Captain:) (Speakers: [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn), [Ze-zhong Liang](mailto:zezhongliang@pku.edu.cn), [Xuchen Lin](mailto:linxc@pku.edu.cn))
+   3.  Topic 3----Spectra and SED modeling (Captain:) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn), [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Huimei Wang](mailto:wang_hm@pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn) )
+   4.  Topic 4----Galaxies and their dark matter halos (Captain:) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn), [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Peng Xu](mailto:xup21@mails.tsinghua.edu.cn))
    
 
 ### Highlighted sub-topics:
@@ -41,7 +39,8 @@ The major theme for this new semester is to systematically discuss multiple issu
       * Status of accretion disk simulation in particular relating to the disk wind, ultrafast outflow and the broad-line region
       * How to understand multiphase and multiscale outflows in observations and simulations?
 
-  * Topic 2----BH-host scaling relations and their evolution
+  * Topic 2----BH-host scaling relations and their evolution (merged with Topic 1)
+
     
   * Topic 3----Formation and evolution of the Hubble Sequence
     * Galaxy structure evolution linked to star formation and galaxy quenching in particular with new insights from JWST for high-z galaxies
@@ -53,7 +52,7 @@ The major theme for this new semester is to systematically discuss multiple issu
     * Slitless spectroscopy
     * The full complexity of integrated and spatially resolved SED fitting
 
-  * Topic 5----The multiphase nature and connection of ISM/CGM/IGM
+  * Topic 5----The multiphase nature and connection of ISM/CGM/IGM (merged with Topic 3)
   * Topic 6----Galaxies and their dark matter halos
     * Small-scale structures (including Milky Way and Local Group)
     * Lensing for substructure detection and for measuring galaxy environments
@@ -81,8 +80,10 @@ The major theme for this new semester is to systematically discuss multiple issu
 5) SOC-J should help the group collaborate better and lead more discussions to enhance the logical relationship between each subtopic within a group. When giving a presentation, please follow and clearly show the logical structure.
 
 
- 
-[**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
+### Suggestions from the SOC-S  
+Given limited time and energy, we suggest placing higher priority on topics that are of immediate relevance to our (your) ongoing projects, with special emphasis on those that involve more technical aspects. In the end, we want to learn how to *do* the work, not only to talk about it. We need to master the techniques, understand their limitations, and, if necessary, improve them. Please bear this in mind.
+
+
 
 ### Responsibility
 * SOC-J: organize and host discussions, send emails, screen recording, and edit GitHub.
@@ -135,7 +136,8 @@ The major theme for this new semester is to systematically discuss multiple issu
    4.  PFS
    5.  MOONS
 
-
+## CSST Summary
+[**CSST Summary**](https://github.com/CSSTsci/GalaxyAGN_science_discussion/wiki/CSST-Summary)
 
 ## Organizers:
 
