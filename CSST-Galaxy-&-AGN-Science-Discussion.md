@@ -6,7 +6,7 @@ It happens **every Thursday 10:00 am**, starting from **Oct. 10, 2024** via Hybr
 https://us02web.zoom.us/j/87944396019?pwd=WXpuenBkK2ttSzZGbTg4RHJjd1RMZz09
 
 The screen recordings can be found here:
-https://disk.pku.edu.cn/link/AAD5CE33CA0A3C41C38A551279B6DA471E
+https://disk.pku.edu.cn/link/AA770DFC0713E94910B6F7B2BA85D05DB5
 
 ## Form of the discussion
 
