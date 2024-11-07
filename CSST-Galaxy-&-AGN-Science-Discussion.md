@@ -26,10 +26,19 @@ The major theme for this new semester is to systematically discuss multiple issu
 ### Sign-In
   * **Please sign in your name together with email address by directly editing this page before 24:00 Sept. 8, 2024.** The topics proposed by the SOC-S for this series are :
 
-   1.  Topic 1----AGN population and BH-host scaling relations (Captain: [Changhao Chen](cchen_louis@stu.pku.edu.cn)) (Speakers: [Zijian Zhang](mailto:zjz.kiaa@stu.pku.edu.cn), [Jie Chen](jiechen@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com), [Danyang Jiang](jiangdy@stu.pku.edu.cn), [Changhao Chen](cchen_louis@stu.pku.edu.cn), [Jiwei Liao](jiweiliao@stu.pku.edu.cn) )
-   2.  Topic 2----Formation and evolution of the Hubble sequence: stellar and gaseous views (Captain:) (Speakers: [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn), [Ze-zhong Liang](mailto:zezhongliang@pku.edu.cn), [Xuchen Lin](mailto:linxc@pku.edu.cn))
-   3.  Topic 3----Spectra and SED modeling (Captain:) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn), [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Huimei Wang](mailto:wang_hm@pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn) )
-   4.  Topic 4----Galaxies and their dark matter halos (Captain: [Haonan Zheng](mailto:hnzheng@nao.cas.cn)) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn), [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Peng Xu](mailto:xup21@mails.tsinghua.edu.cn))
+--------------------------------
+`CALL FOR REVIEWS OF EACH TOPIC:`
+--------------------------------    
+At the end of each topic, we will need a 30-40 minute summary from a participant who has listened carefully to all the talks on that topic (everyone is welcome to sign up, regardless of whether you are a speaker).  The summary will cover the main points of each talk, briefly outline key issues to be solved in this field, and include a discussion.  If you are interested in the talks on this topic, please sign up on whis website to give the summary. 
+
+   1.  Topic 1----AGN population and BH-host scaling relations (Captain: [Changhao Chen](cchen_louis@stu.pku.edu.cn)) (Speakers: [Zijian Zhang](mailto:zjz.kiaa@stu.pku.edu.cn), [Jie Chen](jiechen@stu.pku.edu.cn), [Kohei Inayoshi](inayoshi0328@gmail.com), [Danyang Jiang](jiangdy@stu.pku.edu.cn), [Changhao Chen](cchen_louis@stu.pku.edu.cn), [Jiwei Liao](jiweiliao@stu.pku.edu.cn) )  
+   Review of Topic 1: [TBD](email@pku.edu.cn)
+   2.  Topic 2----Formation and evolution of the Hubble sequence: stellar and gaseous views (Captain:) (Speakers: [Bingcheng Jin](bc.jin@stu.pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn), [Ze-zhong Liang](mailto:zezhongliang@pku.edu.cn), [Xuchen Lin](mailto:linxc@pku.edu.cn))  
+   Review of Topic 2: [TBD](email@pku.edu.cn)
+   3.  Topic 3----Spectra and SED modeling (Captain:) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn), [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Siqi Liu](mailto:liusiqi_647@pku.edu.cn), [Huimei Wang](mailto:wang_hm@pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn) )  
+   Review of Topic 3: [TBD](email@pku.edu.cn)
+   4.  Topic 4----Galaxies and their dark matter halos (Captain: [Haonan Zheng](mailto:hnzheng@nao.cas.cn)) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn), [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Peng Xu](mailto:xup21@mails.tsinghua.edu.cn))  
+   Review of Topic 4: [TBD](email@pku.edu.cn)
    
 
 ### Highlighted sub-topics:
