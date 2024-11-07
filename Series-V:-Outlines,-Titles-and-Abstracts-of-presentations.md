@@ -1,7 +1,9 @@
 - [1. AGN population at high-z in JWST-era](#Topic-1)
   - [talk-1 (Zijian Zhang)](#talk-1) on Oct 10, 2024
   - [talk-2 (Changhao Chen)](#talk-2) on Oct 17, 2024
-  - [talk-3 (Kohei Inayoshi)](#talk-3) on Oct 24, 2024
+  - [talk-3 (Jiwei Liao)](#talk-3) on Oct 24, 2024
+  - [talk-4 (Kohei Inayoshi)](#talk-4) on Oct 31, 2024
+  - [talk-5 (Jie Chen)](#talk-5) on On Nov 7, 2024
 - [2. BH-host scaling relations and their evolution](#2)
   - [()]
 - [3. Formation and evolution of the Hubble Sequence](#3)
@@ -38,5 +40,14 @@ and their implications for black hole seeding and AGN physics. Finally, I will t
 measuring host galaxy stellar mass for a peculiar type of AGN newly discovered at z>4.
 
 ### talk-3
+  - Title: The Black Hole Mass and Dynamical Mass Scaling Relation of Galaxies at Low and High Redshift
+  - Abstract:  The tight correlation between supermassive black holes (BHs) and their host galaxies bulge mass in the local Universe suggests that BHs and their host galaxies likely co-evolve. Many studies have attempted to extend this relationship to the more distant Universe by measuring BH mass and the properties of host galaxies in active galactic nuclei (AGN) host galaxies. Due to the AGN's overshining, it is challenging to directly measure the stellar mass, so these studies tend to estimate the dynamical mass (Mdyn) of the host galaxies through gas observations. However, the Mdyn-BH relation in high-redshift AGNs shows significant differences from that in low-redshift AGNs. In this talk, I will review the methods and main results regarding the measurement of galaxy rotation curves and dynamics at both low and high redshifts. I will discuss the key findings and issues in current studies of the Mdyn-BH relation at high redshift. Finally, I will conclude with a discussion on how to properly estimate Mdyn and the potential for future research in this area.
+
+### talk-4
   - Title: Extremely Dense Gas around Little Red Dots and High-redshift AGNs
   - Abstract: The James Webb Space Telescope (JWST) observations have revolutionized extragalactic research, particularly with the discovery of low-luminosity active galactic nuclei (AGNs) at high redshifts, powered by accreting black holes (BHs) with masses of 10^6-8 Msun. One remarkable distinction of these JWST-identified AGNs, compared to their low-redshift counterparts, is that at least ~20% of them present H \alpha and/or H \beta absorption, which must be associated with extremely dense gas along the line of sight. In this talk, I'll review these observation results and give physical insights into the thermal and dynamical properties of inflow/outflow gas in these highz AGN. I will also briefly mention a relationship between these absorption features and other characteristics of JWST-identified AGNs, such as X-ray weakness.
+
+
+### talk-5
+  - Title: Bolometric Luminosity Estimation from Multi-band Data in SDSS Quasars
+  - Abstract: Bolometric luminosity is the integrated emission of the spectral energy distribution (SED), defined as the total energy radiated per second by an object across all wavelengths in all directions. The bolometric luminosity of the quasar serves two crucial purposes: representing the mass accretion rate of the supermassive black hole (SMBH) and, when combined with black hole mass, determining the Eddington ratio. Thus, bolometric luminosity is vital for understanding SMBH accretion history. However, measuring it poses significant challenges. A common approach relies on just one monochromatic luminosity. I'll introduce bolometric methods from the past decade and their limitations. Finally, I'll present our latest findings on improving bolometric measurement accuracy basing larger quasar samples with multi-band data. Our method is based on an unsupervised neural network Self-Organizing Map (SOM) and can significantly reduce systematic errors in bolometric luminosity calculations. This approach applies to quasar populations across a wide range of luminosities and redshifts even with limited data. Additionally, I will discuss how CSST, a next-generation optical space telescope, can enhance the bolometric luminosity of quasars.
