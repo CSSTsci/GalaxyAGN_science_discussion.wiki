@@ -3,7 +3,8 @@
   - [talk-2 (Changhao Chen)](#talk-2) on Oct 17, 2024
   - [talk-3 (Jiwei Liao)](#talk-3) on Oct 24, 2024
   - [talk-4 (Kohei Inayoshi)](#talk-4) on Oct 31, 2024
-  - [talk-5 (Jie Chen)](#talk-5) on On Nov 7, 2024
+  - [talk-5 (Jie Chen)](#talk-5) on Nov 7, 2024
+  - [talk-6 (Danyang Jiang)](#talk-6) on Nov 14, 2024
 - [2. BH-host scaling relations and their evolution](#2)
   - [()]
 - [3. Formation and evolution of the Hubble Sequence](#3)
@@ -51,3 +52,7 @@ measuring host galaxy stellar mass for a peculiar type of AGN newly discovered a
 ### talk-5
   - Title: Bolometric Luminosity Estimation from Multi-band Data in SDSS Quasars
   - Abstract: Bolometric luminosity is the integrated emission of the spectral energy distribution (SED), defined as the total energy radiated per second by an object across all wavelengths in all directions. The bolometric luminosity of the quasar serves two crucial purposes: representing the mass accretion rate of the supermassive black hole (SMBH) and, when combined with black hole mass, determining the Eddington ratio. Thus, bolometric luminosity is vital for understanding SMBH accretion history. However, measuring it poses significant challenges. A common approach relies on just one monochromatic luminosity. I'll introduce bolometric methods from the past decade and their limitations. Finally, I'll present our latest findings on improving bolometric measurement accuracy basing larger quasar samples with multi-band data. Our method is based on an unsupervised neural network Self-Organizing Map (SOM) and can significantly reduce systematic errors in bolometric luminosity calculations. This approach applies to quasar populations across a wide range of luminosities and redshifts even with limited data. Additionally, I will discuss how CSST, a next-generation optical space telescope, can enhance the bolometric luminosity of quasars.
+
+### talk-6
+  - Title: Revisiting the AGN contribution to cosmic reionization in JWST era
+  - Abstract: The Epoch of Reionization (EoR) is one of the major cosmic phase transitions, when the Lyman continuum (LyC) photons turned the Universe from neutral to highly ionized. The major sources of LyC photons at the EoR have been long debated. High-redshift galaxies and quasars (also referring to active galactic nuclei, hereafter AGNs) are thought to be two plausible candidates, with unclear individual contributions. Owing to the intergalactic medium absorption, the contribution of high-redshift galaxies is unconstrained. The average escape fraction of LyC photons from galaxies is small and uncertain at high redshift. Instead, quasars are known to have higher escape fraction, close to unity. Previous studies of bright quasars indicate that their low number density at high redshift results in a negligible role in reionization. Recently, JWST observations reveal numerous faint AGNs, in excess of a hundred times compared to previously expected. In this talk, I will review previous studies on the high-redshift quasar luminosity function and AGN contribution to reionization, as well as the recent discoveries of faint AGNs by JWST. I will also introduce our recent work, which strongly re-constrains the faint end of the AGN UV luminosity function and the role of AGNs in cosmic reionization.
