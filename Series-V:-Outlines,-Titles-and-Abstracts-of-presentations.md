@@ -1,19 +1,16 @@
-- [1. AGN population at high-z in JWST-era](#Topic-1)
+- [1. AGN Population and BH-Host Scaling Relations](#Topic-1)
   - [talk-1 (Zijian Zhang)](#talk-1) on Oct 10, 2024
   - [talk-2 (Changhao Chen)](#talk-2) on Oct 17, 2024
   - [talk-3 (Jiwei Liao)](#talk-3) on Oct 24, 2024
   - [talk-4 (Kohei Inayoshi)](#talk-4) on Oct 31, 2024
   - [talk-5 (Jie Chen)](#talk-5) on Nov 7, 2024
   - [talk-6 (Danyang Jiang)](#talk-6) on Nov 14, 2024
-- [2. BH-host scaling relations and their evolution](#2)
+  - [talk-7 (Zijian Zhang)](#talk-7) on Nov 28, 2024
+- [2. Formation and evolution of the Hubble Sequence](#3)
+  - [talk-1 (Xuchen Lin)](#talk-1) on Dec 12, 2024
+- [3. Spectra and SED modeling](#4)
   - [()]
-- [3. Formation and evolution of the Hubble Sequence](#3)
-  - [()]
-- [4. Spectra and SED modeling](#4)
-  - [()]
-- [5. The multiphase nature and connection of ISM/CGM/IGM](#5)
-  - [()]
-- [6. Galaxies and their dark matter halos](#6)
+- [4. Galaxies and their dark matter halos](#6)
   - [()]
 
 ## Topic-1
@@ -56,3 +53,14 @@ measuring host galaxy stellar mass for a peculiar type of AGN newly discovered a
 ### talk-6
   - Title: Revisiting the AGN contribution to cosmic reionization in JWST era
   - Abstract: The Epoch of Reionization (EoR) is one of the major cosmic phase transitions, when the Lyman continuum (LyC) photons turned the Universe from neutral to highly ionized. The major sources of LyC photons at the EoR have been long debated. High-redshift galaxies and quasars (also referring to active galactic nuclei, hereafter AGNs) are thought to be two plausible candidates, with unclear individual contributions. Owing to the intergalactic medium absorption, the contribution of high-redshift galaxies is unconstrained. The average escape fraction of LyC photons from galaxies is small and uncertain at high redshift. Instead, quasars are known to have higher escape fraction, close to unity. Previous studies of bright quasars indicate that their low number density at high redshift results in a negligible role in reionization. Recently, JWST observations reveal numerous faint AGNs, in excess of a hundred times compared to previously expected. In this talk, I will review previous studies on the high-redshift quasar luminosity function and AGN contribution to reionization, as well as the recent discoveries of faint AGNs by JWST. I will also introduce our recent work, which strongly re-constrains the faint end of the AGN UV luminosity function and the role of AGNs in cosmic reionization.
+
+### talk-7
+  - Title: Summary talk on Topic 1
+  - Abstract: The James Webb Space Telescope (JWST) has opened a new window into the early universe, providing unparalleled insights into the population of high-redshift, low-luminosity active galactic nuclei (AGNs), including a new class of objects known as Little Red Dots (LRDs). These objects have significant implications for a range of topics, from the formation mechanisms of supermassive black holes (BHs) and BH-galaxy coevolution to cosmic reionization and beyond. However, measuring the basic properties (e.g., bolometric luminosity, black hole mass, and host mass) of high-redshift AGNs remains a challenging task. Through the six talks within Topic 1: AGN Population and BH-Host Scaling Relations, we delved deeply into these subjects, highlighting key advancements and ongoing issues. In this talk, I will summarize the main points of these talks and discuss the unresolved challenges. Finally, I will discuss how forthcoming surveys with instruments like the China Space Station Telescope (CSST) can help to address these issues.
+
+
+## Topic-2
+
+### talk-1
+  - Title: Galaxy evolution in dense environments: the gaseous view
+  - Abstract: The environment where galaxies reside largely determines their evolution. In denser environments, galaxies generally have redder colour and more quiescent star-formation activity. As the major ingredient of star formation and a sensitive tracer of both feedback and environmental processes, the gas in galaxy can provide valuable information on the galaxy evolution. In this talk, I will review recent surveys that trace the galaxy evolution in dense environments by observing gaseous component in different phases, such as VESTIGE, GASP, and the MeerKAT Fornax Survey. High-quality and abundant data provide interesting individual cases. Most importantly, statistical studies on the galaxies in a single structure with a rather simple source selection become possible. It has been confirmed that ram-pressure stripping has dominating roles in high-density clusters; in less- massive groups, however, the details of the quenching processes are still unclear due to the entanglement between different possible mechanisms, such as tidal stripping (harassment), thermal evaporation, and starvation. Several studies have managed to model the gas- stripping process and estimate the relevant time scales in individual clusters or groups, but a larger sample is required for concrete conclusions.
