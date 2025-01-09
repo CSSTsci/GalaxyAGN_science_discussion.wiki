@@ -7,9 +7,10 @@ Scaling Relations Starting From Cosmic Dawn (Changhao Chen)](#talk-2) on Oct 17,
   - [Bolometric Luminosity Estimation from Multi-band Data in SDSS Quasars (Jie Chen)](#talk-5) on Nov 7, 2024
   - [Revisiting the AGN contribution to cosmic reionization in JWST era (Danyang Jiang)](#talk-6) on Nov 14, 2024
   - [Summary talk on Topic 1 (Zijian Zhang)](#talk-7) on Nov 28, 2024
-- [2. Formation and evolution of the Hubble Sequence](#3)
-  - [Galaxy evolution in dense environments: the gaseous view (Xuchen Lin)](#talk-1) on Dec 12, 2024
-  - [How Is Cold Gas and Star Formation Affected by Disc Galaxy Stellar Structures? (Zezhong Liang)](#talk-2) on Dec 19, 2024
+- [2. Formation and evolution of the Hubble Sequence](#Topic-2)
+  - [Galaxy evolution in dense environments: the gaseous view (Xuchen Lin)](#talk-8) on Dec 12, 2024
+  - [How Is Cold Gas and Star Formation Affected by Disc Galaxy Stellar Structures? (Zezhong Liang)](#talk-9) on Dec 19, 2024
+  - [ISM mass and spatial distribution over galaxy’s Hubble sequence (Jinyi Shangguan)](#talk-10) on Dec 26, 2024
 - [3. Spectra and SED modeling](#4)
   - [()]
 - [4. Galaxies and their dark matter halos](#6)
@@ -63,10 +64,14 @@ measuring host galaxy stellar mass for a peculiar type of AGN newly discovered a
 
 ## Topic-2
 
-### talk-1
+### talk-8
   - Title: Galaxy evolution in dense environments: the gaseous view
   - Abstract: The environment where galaxies reside largely determines their evolution. In denser environments, galaxies generally have redder colour and more quiescent star-formation activity. As the major ingredient of star formation and a sensitive tracer of both feedback and environmental processes, the gas in galaxy can provide valuable information on the galaxy evolution. In this talk, I will review recent surveys that trace the galaxy evolution in dense environments by observing gaseous component in different phases, such as VESTIGE, GASP, and the MeerKAT Fornax Survey. High-quality and abundant data provide interesting individual cases. Most importantly, statistical studies on the galaxies in a single structure with a rather simple source selection become possible. It has been confirmed that ram-pressure stripping has dominating roles in high-density clusters; in less- massive groups, however, the details of the quenching processes are still unclear due to the entanglement between different possible mechanisms, such as tidal stripping (harassment), thermal evaporation, and starvation. Several studies have managed to model the gas- stripping process and estimate the relevant time scales in individual clusters or groups, but a larger sample is required for concrete conclusions.
 
-### talk-2
+### talk-9
   - Title: How Is Cold Gas and Star Formation Affected by Disc Galaxy Stellar Structures?
   - Abstract: In the local Universe, the existing galactic stellar structures (bulge, bar, spiral arms) may play a role in affecting the disc cold gas distribution and properties, thus the star formation (SF) activity therein. Various physical mechanisms have been proposed to be at play, which include shear, streaming motion, gas compression and shocks associated with the disc non-axisymmetric structures, to name a few. As a result, mixed results regarding connection between cold gas and SF, and stellar structures properties and dynamics, have emerged from recent observations. Combining physically motivated characterisation of (non-)axisymmetric structures and observations of cold gas and SF provides us opportunities to study the interweaved, intricate mechanisms in behind. In this talk, I would like to give a brief review of how recent observations contribute to unravel the connection between stellar structures, disc cold gas distribution, SF, and the corresponding efficiency. Then, I will talk about our work in characterising the stellar structures through torque forces, and how this method might be extended to investigate the intricate physical mechanisms at play in behind.
+
+### talk-10
+  - Title: ISM mass and spatial distribution over galaxy’s Hubble sequence
+  - Abstract: Galaxies are intricate ecosystems where the cold interstellar medium forms stars, regulated by energy feedback from stars and the central black hole and replenished by accretion from the intergalactic medium. How does the interstellar medium connect to their galaxy’s morphology, stellar mass, star formation, and other global properties? How do these dependencies fit in the galaxy evolution framework throughout cosmic time? The nearby Universe offers an invaluable laboratory for investigating these key questions. In this talk, I will review recent observational advancements in various projects like the xCOLD GASS, DustPedia, EDGE-CALIFA, etc. These projects measure both the integrated quantities and spatial distributions of cold gas and dust in hundreds of local galaxies across the Hubble Sequence. They study the correlations of the interstellar medium with the stellar mass, star formation rate, and the environment. I will end the talk by discussing ideas of using spectral energy distribution analysis to reveal the amount and distribution of the interstellar medium and consider its potential applications for studying galaxies in the high-redshift Universe.
