@@ -12,8 +12,9 @@ Scaling Relations Starting From Cosmic Dawn (Changhao Chen)](#talk-2) on Oct 17,
   - [How Is Cold Gas and Star Formation Affected by Disc Galaxy Stellar Structures? (Zezhong Liang)](#talk-9) on Dec 19, 2024
   - [ISM mass and spatial distribution over galaxy’s Hubble sequence (Jinyi Shangguan)](#talk-10) on Dec 26, 2024
   - [The Early Evolution of Galaxy Structure Across Cosmic Time: Demography and Case-Specific Context (Bingcheng Jin)](#talk-11) on Jan 9, 2025
+  - [Summary talk on Topic 2 (Xuchen Lin)](#talk-12) on Feb 27, 2025
 - [3. Spectra and SED modeling](#4)
-  - [()]
+  - [Spatially resolved SED fitting of nearby galaxies (Qifeng Huang)](#talk-13) on Mar 6, 2025
 - [4. Galaxies and their dark matter halos](#6)
   - [()]
 
@@ -80,3 +81,11 @@ measuring host galaxy stellar mass for a peculiar type of AGN newly discovered a
 ### talk-11
   - Title: The Early Evolution of Galaxy Structure Across Cosmic Time: Demography and Case-Specific Context
   - Abstract: Understanding the formation and evolution of galaxies has remained a fundamental challenge since the early 20th century. Though morphological observables extracted from 2D images are static, the evolutionary pattern can be discerned through statistical studies of galaxies at different stages of their life. Meanwhile, large-scale surveys enable us to identify specific cases that might challenge the classic paradigm or help refine our current grasp of galaxy structural evolution. In this talk, I’ll discuss topics that concern galaxy morphological evolution in the JWST era, including (1) The statistical strategy to trace the morphological evolution across cosmic time; (2) New perspectives of substructure formation (bulge, disc, bar, etc) from recent high-z studies; (3) How the simulation counterparts (or not) at different cosmic epoch help us understand the processes that govern the assembly of galaxies into the Hubble sequence. By embracing the tremendously large imaging datasets with CSST and other future projects, we’ll be ready to reveal the internal and external processes that govern the structural assembly of galaxies across cosmic time.
+
+### talk-12
+  - Title: Summary talk on Topic 2
+  - Abstract: not available.
+
+### talk-13
+  - Title: Spatially resolved SED fitting of nearby galaxies
+  - Abstract: Multi-wavelength imaging data, ranging from the far-UV to the far-infrared, can provide powerful constraints on the stellar populations and dust properties of galaxies, and mitigate the infamous age-dust-metallicity degeneracy. In recent years, advances in stellar population synthesis codes and computational techniques have enabled the spatially resolved modeling of the full broadband spectral energy distribution (SED) of nearby galaxies on the kiloparsec scale. As the first talk on "Spectra and SED modeling", I'll briefly introduce the basic concepts of SED fitting and the related codes and models. I will then focus on the state-of-the-art methods for spatially resolved SED fitting, emphasizing their differences from the global fitting approach in terms of techniques and assumptions adopted. I will also discuss the applications of the method, in particular how the combination of SED data with gas observations can reveal the processes of star formation and dust evolution in galaxies.
