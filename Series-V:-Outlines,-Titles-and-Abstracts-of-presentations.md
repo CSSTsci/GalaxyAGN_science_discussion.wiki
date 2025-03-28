@@ -17,6 +17,7 @@ Scaling Relations Starting From Cosmic Dawn (Changhao Chen)](#talk-2) on Oct 17,
   - [Spatially resolved SED fitting of nearby galaxies (Qifeng Huang)](#talk-13) on Mar 6, 2025
   - [Decoding Galaxy SEDs: Advances and Challenges in Recovering Star Formation Histories (Zeyu Gao)](#talk-14) on Mar 13, 2025
   - [Unveiling Galaxy Properties and Evolution with Slitless Spectroscopy: From HST and JWST to Future Missions (Shuqi Fu)](#talk-15) on Mar 20, 2025
+  - [Unveiling AGN Accretion Properties Through SED Fitting (Huimei Wang)](#talk-16) on Mar 27, 2025
 - [4. Galaxies and their dark matter halos](#6)
   - [()]
 
@@ -99,3 +100,8 @@ measuring host galaxy stellar mass for a peculiar type of AGN newly discovered a
 ### talk-15
   - Title: Unveiling Galaxy Properties and Evolution with Slitless Spectroscopy: From HST and JWST to Future Missions 
   - Abstract: Slitless spectroscopy is an effective tool for systematically studying galaxies. Unlike slit-based spectroscopy, which targets pre-selected sources, slitless spectroscopy provides a complete spectroscopic sample across a wide field of view. This talk reviews recent advancements using HST and JWST, demonstrating how slitless spectroscopy, combined with multiwavelegth photometric data and SED-modeling techniques, efficiently collects unbiased galaxy samples over a wide range of redshift, enabling systematic studies of their physical properties, evolution, and environments. It also provides spatially resolved data for low-redshift galaxies, such as metallicity gradients, star formation, excitation states, and dust extinction. Although powerful, slitless spectroscopy requires specialized analysis techniques compared to standard imaging or spectroscopy. Future space telescopes like CSST, Euclid, and Roman, equipped with slitless spectroscopy capabilities, will further advance our understanding in these fields.
+
+
+### talk-16
+  - Title: Unveiling AGN Accretion Properties Through SED Fitting
+  - Abstract: The spectral energy distribution (SED) of active galactic nuclei (AGNs) provides crucial insights into their physical properties and accretion processes. AGN SEDs span a broad wavelength range, from radio to X-ray, with different components originating from distinct physical regions: the synchrotron emission from jets in radio bands, the thermal emission from the accretion disk in the optical and ultraviolet (UV), the inverse Compton scattering in the X-ray from the hot corona, and the infrared (IR) emission from dust torus. Understanding the shape and variability of AGN SEDs is essential for constraining black hole accretion and emission mechanisms. In this talk, I will introduce the principles of AGN SED fitting, including commonly used fitting packages and the key physical parameters that can be derived, such as bolometric luminosity, accretion rate, and Eddington ratio. I will also discuss some scientific usage of SED fitting, particularly in changing-look AGNs (CLAGNs). Through this discussion, I aim to highlight how SED fitting serves as a powerful tool for understanding AGN physics and evolution.
