@@ -18,8 +18,9 @@ Scaling Relations Starting From Cosmic Dawn (Changhao Chen)](#talk-2) on Oct 17,
   - [Decoding Galaxy SEDs: Advances and Challenges in Recovering Star Formation Histories (Zeyu Gao)](#talk-14) on Mar 13, 2025
   - [Unveiling Galaxy Properties and Evolution with Slitless Spectroscopy: From HST and JWST to Future Missions (Shuqi Fu)](#talk-15) on Mar 20, 2025
   - [Unveiling AGN Accretion Properties Through SED Fitting (Huimei Wang)](#talk-16) on Mar 27, 2025
+  - [AGN-Host galaxy SED decomposition (Ruancun Li)](#talk-17) on Apr 7, 2025
 - [4. Galaxies and their dark matter halos](#6)
-  - [()]
+  - [New Insights into the Milky Way’s Dynamics and Archeology——Recent Results from Gaia (Haiyang Xing)](#talk-18) on Apr 15, 2025
 
 ## Topic-1
 
@@ -105,3 +106,11 @@ measuring host galaxy stellar mass for a peculiar type of AGN newly discovered a
 ### talk-16
   - Title: Unveiling AGN Accretion Properties Through SED Fitting
   - Abstract: The spectral energy distribution (SED) of active galactic nuclei (AGNs) provides crucial insights into their physical properties and accretion processes. AGN SEDs span a broad wavelength range, from radio to X-ray, with different components originating from distinct physical regions: the synchrotron emission from jets in radio bands, the thermal emission from the accretion disk in the optical and ultraviolet (UV), the inverse Compton scattering in the X-ray from the hot corona, and the infrared (IR) emission from dust torus. Understanding the shape and variability of AGN SEDs is essential for constraining black hole accretion and emission mechanisms. In this talk, I will introduce the principles of AGN SED fitting, including commonly used fitting packages and the key physical parameters that can be derived, such as bolometric luminosity, accretion rate, and Eddington ratio. I will also discuss some scientific usage of SED fitting, particularly in changing-look AGNs (CLAGNs). Through this discussion, I aim to highlight how SED fitting serves as a powerful tool for understanding AGN physics and evolution.
+
+### talk-17
+  - Title: AGN-Host galaxy SED decomposition
+  - Abstract: The decomposition of the spectral energy distribution (SED) of active galactic nuclei (AGN) and their host galaxies offers critical insights into the physical processes governing both components. AGN SEDs span a wide range of wavelengths, encompassing synchrotron emission from jets, thermal emission from the accretion disk, and infrared radiation from the dust torus. In contrast, host galaxy SEDs are shaped by stellar population processes and interstellar dust, which complicates the interpretation of the AGN-host system as a whole. This talk will review the current methods used for AGN-host galaxy SED decomposition, focusing on both imaging and spectral techniques. I will highlight recent advancements in these methods, with particular emphasis on their ability to constrain the accretion and star formation histories of AGN and their host galaxies. Additionally, I will discuss key scientific questions, including the evolution of the AGN-host relationship, the contribution of star formation to AGN activity, and the role of dust in shaping AGN emission. Finally, I will outline future directions in AGN-host galaxy SED decomposition, focusing on the integration of multiwavelength datasets from upcoming surveys and space telescopes.
+
+### talk-18
+  - Title: New Insights into the Milky Way’s Dynamics and Archeology——Recent Results from Gaia 
+  - Abstract: Recent advances in Galactic surveys, especially Gaia, have transformed our understanding of the Milky Way’s internal structure and evolutionary history. This talk presents key observational signatures of disc and halo components, including their morphology, kinematics, and the imprints of ancient accretion events. Together, these results help reconstruct the Galaxy’s formation and offer a refined picture of its present-day dynamics.
