@@ -37,8 +37,8 @@ At the end of each topic, we will need a 30-40 minute summary from a participant
    **Review of Topic 2:** [Xuchen Lin](linxc@pku.edu.cn)
    3.  Topic 3----Spectra and SED modeling (Captain: [Ruancun Li](mailto:liruancun@pku.edu.cn)) (Speakers: [Shuqi Fu](mailto:fushuqi@stu.pku.edu.cn), [Qifeng Huang](mailto:qfhuang@stu.pku.edu.cn), [Ruancun Li](mailto:liruancun@pku.edu.cn), [Huimei Wang](mailto:wang_hm@pku.edu.cn), [Jinyi Shangguan](shangguan@pku.edu.cn), [Zeyu Gao](mailto:zygao@stu.pku.edu.cn))  
    **Review of Topic 3:** [Jinyi Shangguan](shangguan@pku.edu.cn)
-   4.  Topic 4----Galaxies and their dark matter halos (Captain: [Haonan Zheng](mailto:hnzheng@nao.cas.cn)) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn), [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Peng Xu](mailto:xup21@mails.tsinghua.edu.cn))  
-   **Review of Topic 4:** [TBD](email@pku.edu.cn)
+   4.  Topic 4----Galaxies and their dark matter halos (Captain: [Haonan Zheng](mailto:hnzheng@nao.cas.cn)) (Speakers: [Zixiang Jia](mailto:2100011614@stu.pku.edu.cn), [Haiyang Xing](mailto:2100011604@stu.pku.edu.cn), [Haonan Zheng](mailto:hnzheng@nao.cas.cn), [Yu-Chen Wang](mailto:ycwang-astro@stu.pku.edu.cn), [Xiaoyue Cao](mailto:xycao@nao.cas.cn))  
+   **Review of Topic 4:** [Fangzhou Jiang](fangzhou.jiang@pku.edu.cn)
    
 
 ### Highlighted sub-topics:
