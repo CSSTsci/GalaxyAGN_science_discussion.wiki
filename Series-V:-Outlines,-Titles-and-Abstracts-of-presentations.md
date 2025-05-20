@@ -19,8 +19,10 @@ Scaling Relations Starting From Cosmic Dawn (Changhao Chen)](#talk-2) on Oct 17,
   - [Unveiling Galaxy Properties and Evolution with Slitless Spectroscopy: From HST and JWST to Future Missions (Shuqi Fu)](#talk-15) on Mar 20, 2025
   - [Unveiling AGN Accretion Properties Through SED Fitting (Huimei Wang)](#talk-16) on Mar 27, 2025
   - [AGN-Host galaxy SED decomposition (Ruancun Li)](#talk-17) on Apr 7, 2025
+  - [Summary talk on Topic 3 (Qifeng Huang)](#talk-19) on May 8, 2025
 - [4. Galaxies and their dark matter halos](#6)
   - [New Insights into the Milky Way’s Dynamics and Archeology——Recent Results from Gaia (Haiyang Xing)](#talk-18) on Apr 15, 2025
+  - [The Co-evolution of Dwarf/Dark Galaxies and Dark Matter Haloes in ΛCDM Simulations (Haonan Zheng)](#talk-20) on May 15, 2025
 
 ## Topic-1
 
@@ -111,6 +113,14 @@ measuring host galaxy stellar mass for a peculiar type of AGN newly discovered a
   - Title: AGN-Host galaxy SED decomposition
   - Abstract: The decomposition of the spectral energy distribution (SED) of active galactic nuclei (AGN) and their host galaxies offers critical insights into the physical processes governing both components. AGN SEDs span a wide range of wavelengths, encompassing synchrotron emission from jets, thermal emission from the accretion disk, and infrared radiation from the dust torus. In contrast, host galaxy SEDs are shaped by stellar population processes and interstellar dust, which complicates the interpretation of the AGN-host system as a whole. This talk will review the current methods used for AGN-host galaxy SED decomposition, focusing on both imaging and spectral techniques. I will highlight recent advancements in these methods, with particular emphasis on their ability to constrain the accretion and star formation histories of AGN and their host galaxies. Additionally, I will discuss key scientific questions, including the evolution of the AGN-host relationship, the contribution of star formation to AGN activity, and the role of dust in shaping AGN emission. Finally, I will outline future directions in AGN-host galaxy SED decomposition, focusing on the integration of multiwavelength datasets from upcoming surveys and space telescopes.
 
+### talk-19
+  - Title: Summary talk on Topic 3
+  - Abstract: not available.
+
 ### talk-18
   - Title: New Insights into the Milky Way’s Dynamics and Archeology——Recent Results from Gaia 
   - Abstract: Recent advances in Galactic surveys, especially Gaia, have transformed our understanding of the Milky Way’s internal structure and evolutionary history. This talk presents key observational signatures of disc and halo components, including their morphology, kinematics, and the imprints of ancient accretion events. Together, these results help reconstruct the Galaxy’s formation and offer a refined picture of its present-day dynamics.
+
+### talk-20
+  - Title: The Co-evolution of Dwarf/Dark Galaxies and Dark Matter Haloes in ΛCDM Simulations
+  - Abstract: Dwarf galaxies, as systems dominated by dark matter, are regarded as one of the most sensitive laboratories for testing dark matter and galaxy formation models. In this talk, I plan to take a few historical and current challenges with ΛCDM at the dwarf galaxy scale as a narrative thread (e.g., missing satellites, core-cusp problem etc.), discussing possible solutions suggested by cosmological simulations within the ΛCDM framework, and how these studies may enlighten us about the co-evolution between dwarfs (including dark galaxies) and dark matter haloes, as well as the nature of dark matter.
