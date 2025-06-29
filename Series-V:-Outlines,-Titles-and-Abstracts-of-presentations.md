@@ -23,6 +23,9 @@ Scaling Relations Starting From Cosmic Dawn (Changhao Chen)](#talk-2) on Oct 17,
 - [4. Galaxies and their dark matter halos](#6)
   - [New Insights into the Milky Way’s Dynamics and Archeology——Recent Results from Gaia (Haiyang Xing)](#talk-18) on Apr 15, 2025
   - [The Co-evolution of Dwarf/Dark Galaxies and Dark Matter Haloes in ΛCDM Simulations (Haonan Zheng)](#talk-20) on May 15, 2025
+  - [Mapping Dark Matter and Cosmic Structure via Gravitational Lensing (Xiaoyue Cao)](#talk-21) on May 22, 2025
+  - [Alternative Dark Matter Model: One Way to Solve Small Scale Problems (Zixiang Jia)](#talk-22) on May 29, 2025
+  - [Frontiers of galaxy-halo connections and cosmological small-scale puzzles (Fangzhou Jiang)](#talk-23) on Jun 26, 2025
 
 ## Topic-1
 
